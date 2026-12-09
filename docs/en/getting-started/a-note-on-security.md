@@ -12,6 +12,12 @@ As a general note: Zettlr gives you large amounts of freedom when it comes to wo
 Zettlr is constantly vetted by security researchers who audit the app for any ways in which malicious actors could execute code where you would not expect it. If we receive notification of such a security-critical issue, we will rectify the issue as soon as possible, and inform you on our social media channels. So please make sure to follow Zettlr on [Mastodon](https://fosstodon.org/@zettlr) or [Bluesky](https://bsky.app/profile/zettlr.com), or join our [Discord](https://go.zettlr.com/discord).
 :::
 
+## Cloud File-Sharing (OneDrive, Nextcloud, Google Drive, Dropbox, etc.)
+
+An easy way for potential malicious actors to harm you and/or your computer can be cloud file-sharing services such as OneDrive, Nextcloud, Google Drive, Dropbox etc. When you open a folder in Zettlr that is synchronized via such a file-sharing cloud service, there is a potential risk for attacks to happen. Therefore, be careful which folders you open within Zettlr. The app gives you a lot of freedom to construct documents with rich content, but this can also be an attack vector for malicious actors. They could, for example, share with you a Markdown document that includes a malicious iframe element that loads another document in this very folder that can execute malicious code. There are many potential ways to use such cloud file-sharing services to infiltrate your computer. By design, Zettlr trusts folders you import and many security vulnerability reports that we have received over the past years require this precise attack vector.
+
+Our tip: Only open files and folders from cloud file-sharing providers in Zettlr where the people that have access to this are people you trust. Even then, however, tread carefully, as they may unknowingly add malicious files there as well. Make sure you trust every individual file present on such shared folders.
+
 ## Code Execution while Reading and Writing Markdown Documents
 
 Markdown is a perfectly safe format because it consists only of source code. In other words, Markdown can be read as-is, just by taking notice of the various formatting characters contained in the document.
