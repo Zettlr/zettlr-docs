@@ -18,9 +18,9 @@ Acesse o cronômetro Pomodoro clicando no círculo no canto superior direito da 
 - Após cada fase, um **efeito sonoro** é reproduzido, que pode ser escolhido no menu suspenso (vidro, alarme digital e campainha).
 - Ajuste o **volume** com o controle deslizante (esquerda significa silenciado). Quando você alterar isso, o som selecionado será reproduzido para indicar o volume.
 
-**Observação:**
-
-    Este não é o volume do seu sistema, portanto, se o volume do seu sistema estiver apenas em 20%, mesmo um volume de 100% dentro do Zettlr soará apenas 20%.
+::: note
+Este não é o volume do seu sistema, portanto, se o volume do seu sistema estiver apenas em 20%, mesmo um volume de 100% dentro do Zettlr soará apenas 20%.
+:::
 
 ![Exibição inicial do cronômetro Pomodoro](../img/pomodoro_init.png)
 

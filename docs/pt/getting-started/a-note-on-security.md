@@ -8,9 +8,9 @@ Nesta página, descrevemos as várias maneiras pelas quais trabalhar com o Zettl
 
 Como observação geral: Zettlr oferece grande liberdade quando se trata de trabalhar com seus arquivos Markdown. Portanto, a capacidade do Zettlr de executar código arbitrário ao importar, visualizar e exportar documentos Markdown não é uma falha de segurança, mas uma decisão consciente de design. Se impedirmos a execução de qualquer código arbitrário, trabalharemos com Markdown e exportaremos seus documentos iriam restringi-lo injustificadamente. Para citar um velho ditado: “Com grandes poderes vêm grandes responsabilidades”.
 
-**Observação:**
 
-    O Zettlr é constantemente examinado por pesquisadores de segurança que auditam o aplicativo em busca de formas pelas quais atores mal-intencionados podem executar código onde você não esperaria. Se recebermos uma notificação sobre um problema crítico de segurança, corrigiremos o problema o mais rápido possível e informaremos você em nossos canais de mídia social. Portanto, comprove-se de seguir Zettlr no Mastodon ou Bluesky, ou junte-se ao nosso Discord.
+> [!info]
+>O Zettlr é constantemente examinado por pesquisadores de segurança que auditam o aplicativo em busca de formas pelas quais atores mal-intencionados podem executar código onde você não esperaria. Se recebermos uma notificação sobre um problema crítico de segurança, corrigiremos o problema o mais rápido possível e informaremos você em nossos canais de mídia social. Portanto, comprove-se de seguir Zettlr no Mastodon ou Bluesky, ou junte-se ao nosso Discord.
 
 ## Execução de código durante a leitura e gravação de documentos Markdown
 
@@ -26,9 +26,8 @@ Se você abrir apenas arquivos de fontes confiáveis, isso não será um problem
 
 Ao desabilitar todos os renderizadores, o Zettlr não executará acidentalmente nenhum código inseguro contido nos arquivos Markdown. Você pode alternar rapidamente entre o modo de visualização do Zettlr e o modo bruto do Zettlr usando a alternância da barra de status. Caso contrário, você poderá usar a configuração correspondente.
 
-**Observação:**
-
-    Este conselho também se aplica a colar algo: assim que você colar algum texto em um documento com modo de visualização ativo, o Zettlr tentará renderizá-lo imediatamente. Se contiver algum código prejudicial, será executado imediatamente. Portanto, fique atento ao copiar textos aparentemente inofensivos.
+>[!tip]
+>Este conselho também se aplica a colar algo: assim que você colar algum texto em um documento com modo de visualização ativo, o Zettlr tentará renderizá-lo imediatamente. Se contiver algum código prejudicial, será executado imediatamente. Portanto, fique atento ao copiar textos aparentemente inofensivos.
 
 ## Documentos Markdown baixados da Internet
 
@@ -40,9 +39,9 @@ Se você ativar o modo bruto, também é seguro abrir esse documento diretamente
 
 Dessa forma, mesmo que exista uma maneira de pessoas mal-intencionadas comprometerem seu computador via Zettlr que ainda não conhece (a chamada “exploração de dia zero”), não funcionará porque você removeu o código ambiental prejudicial de antemão.
 
-**Observação:**
-
-**Regra geral**: se um documento Markdown contiver quase exclusivamente código HTML, isso deve levantar sua suspeita. A sintaxe Markdown não é muito útil para agentes mal-intencionados, então eles tentam inserir HTML em seu código.
+::: tip Rule of thumb
+Se um documento Markdown contiver quase exclusivamente código HTML, isso deve levantar sua suspeita. A sintaxe Markdown não é muito útil para agentes mal-intencionados, então eles tentam inserir HTML em seu código.
+:::
 
 ## Modelos baixados da Internet
 
@@ -54,9 +53,9 @@ Como os modelos não são escritos em Markdown, recomendamos cautela ao baixar m
 
 Se você realmente deseja baixar um modelo da Internet, **certifique-se de que alguém em quem você confia e com experiência técnica verifique se o documento é seguro antes de usá-lo**!
 
-**Observação:**
-
-**Regra geral**: mesmo que um colega lhe envie um modelo, verifique-o novamente, pois seu colega pode ter prejutipdo um modelo prejudicial e ignorado o código malicioso.
+::: tip Rule of thumb
+Mesmo que um colega lhe envie um modelo, verifique-o novamente, pois seu colega pode ter prejutipdo um modelo prejudicial e ignorado o código malicioso.
+:::
 
 ## Execução de código durante importação e exportação
 
@@ -74,6 +73,6 @@ As importações e exportações são sempre facilitadas com a ajuda do Pandoc. 
 
 Zettlr permite especificar comandos arbitrários para exportação nas configurações. Isso é útil quando você, por exemplo, usa um contêiner Docker pré-fabricado que contém uma instalação especializada do Pandoc, ou quando deseja, por exemplo, fazer upload do arquivo em algum lugar. No entanto, isso significa que você precisa confiar em qualquer comando executado. Nunca, sob nenhuma circunstância, adicione ou execute um comando personalizado nas configurações nas quais você não confia totalmente.
 
-**Observação:**
-
-**Regra prática**: sempre trate todas as exportações e, ocasionais, como potencialmente inseguras.
+::: tip Rule of thumb
+Sempre trate todas as exportações e, ocasionais, como potencialmente inseguras.
+:::

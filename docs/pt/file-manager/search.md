@@ -24,13 +24,13 @@ A captura da tela acima mostra um exemplo dessa pesquisa de texto completo. No t
 
 Finalmente, na parte inferior, você pode ver alguns dos resultados da pesquisa. Os resultados da pesquisa serão sempre classificados por relevância.
 
-##Os resultados da pesquisa
+## Os resultados da pesquisa
 
 À medida que o Zettlr encontra mais correspondências em seus arquivos, ele preenche a lista de resultados da pesquisa abaixo dos controles. Cada arquivo no qual o Zettlr encontrou uma correspondência é um resultado.
 
-**Dica:**
-
-    Muitos resultados? Você pode alternar a exibição de todos os resultados usando o botão correspondente e, em seguida, expandir apenas aqueles que merecem uma segunda olhada.
+::: tip
+Muitos resultados? Você pode alternar a exibição de todos os resultados usando o botão correspondente e, em seguida, expandir apenas aqueles que merecem uma segunda olhada.
+:::
 
 Cada resultado tem dois depósitos. Na parte superior você pode ver o nome do arquivo. a propriedade `title` ou o primeiro título do nível 1, dependendo de suas configurações. Abaixo dele você verá, em cinza, o **caminho relativo** da raiz do espaço de trabalho para este arquivo. O Zettlr não mostra o caminho completo para o arquivo em seu computador para remover a desordem desnecessária e tornar esses caminhos curtos, mas mantém os longos o suficiente para saber onde o arquivo está localizado em espaços de trabalho carregados.
 
@@ -61,9 +61,9 @@ Zettlr utiliza uma pesquisa booleana. Você pode usar vários operadores para es
 * **Operador de correspondência exata:** Coloque sua consulta entre aspas (por exemplo, `“Barco Navio”`) para pesquisar essa frase exata nos seus arquivos.
 * **Operador NOT:** Digite `!Barco` para pesquisar apenas arquivos que *não* contenham esse termo. Também funciona com correspondências exatas: `!“Barco Navio”` excluiria todos os arquivos que contivessem a frase exata “Barco Navio”.
 
-**Aviso:**
-
-    Enquanto os operadores `AND`, `OR` e `Correspondência exata` funcionam atribuindo pesos (um arquivo que atenda a todos os critérios de pesquisa será considerado muito relevante, enquanto arquivos que não correspondam a todos os termos de pesquisa são considerados menos relevantes), o operador `NOT` exclui definitivamente os arquivos. Assim, enquanto uma pesquisa por `barco navio` também incluiria arquivos contendo apenas um dos dois termos (embora com uma pontuação de relevância muito menor), uma pesquisa por `!barco navio` excluirá definitivamente todos os arquivos que contenham a palavra barco.
+::: warning
+Enquanto os operadores `AND`, `OR` e `Correspondência exata` funcionam atribuindo pesos (um arquivo que atenda a todos os critérios de pesquisa será considerado muito relevante, enquanto arquivos que não correspondam a todos os termos de pesquisa são considerados menos relevantes), o operador `NOT` exclui definitivamente os arquivos. Assim, enquanto uma pesquisa por `barco navio` também incluiria arquivos contendo apenas um dos dois termos (embora com uma pontuação de relevância muito menor), uma pesquisa por `!barco navio` excluirá definitivamente todos os arquivos que contenham a palavra barco.
+:::
 
 É claro que você pode encadear todos esses operadores. Assim, você poderia pesquisar por `“Barco Navio” |
 

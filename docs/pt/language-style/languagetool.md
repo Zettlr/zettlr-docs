@@ -6,11 +6,11 @@ Além de uma simples verificação ortográfica usando dicionários, o Zettlr ta
 
 LanguageTool é um serviço semelhante ao Grammarly. No entanto, ao contrário do Grammarly, é possível configurar o LanguageTool localmente. O Zettlr integra-se a ele, já que a solução em si é oferecida como uma ferramenta Open Source.
 
-**Aviso:**
-
+::: danger
 Por padrão, o Zettlr usa os servidores oficiais do LanguageTool. Isso significa que seus textos serão transmitidos pela internet para o LanguageTool.org para verificação de problemas, ficando o uso sujeito à [política de privacidade do LanguageTool](https://languagetool.org/legal/privacy). Para evitar isso, você precisará configurar o LanguageTool no seu computador. [Descrevemos como fazer isso em nosso guia](../guides/languagetool-local.md).
 
 Outro benefício de instalar o LanguageTool localmente é que ele também funcionará offline, em trens ou aviões.
+:::
 
 ## Ativando o LanguageTool
 
@@ -34,15 +34,15 @@ Em seguida, você pode selecionar suas variantes preferidas, o que é útil para
 
 A terceira seção permite que você escolha entre os servidores oficiais do LanguageTool ou seu próprio servidor personalizado.
 
-**Dica:**
-
+::: tip
 Recomendamos fortemente a configuração do LanguageTool localmente. Fornecemos um [guia extenso](../guides/languagetool-local.md) para isso.
+:::
 
 A última seção da configuração principal do LanguageTool permite que você insira seu nome de usuário e chave API do LanguageTool, se você atualizar o LanguageTool Premium.
 
-**Aviso:**
-
-    Deixe esses campos vazios se você executar o LanguageTool localmente. Assim que você inserir qualquer texto em qualquer um desses dois campos, o Zettlr mudará automaticamente para os servidores do LanguageTool Premium, porque não consegue distinguir letras consultadas de uma combinação válida de nome de usuário/tecla.
+::: warning
+Deixe esses campos vazios se você executar o LanguageTool localmente. Assim que você inserir qualquer texto em qualquer um desses dois campos, o Zettlr mudará automaticamente para os servidores do LanguageTool Premium, porque não consegue distinguir letras consultadas de uma combinação válida de nome de usuário/tecla.
+:::
 
 A outra seção do LanguageTool em “Regras ignoradas” lista qualquer regra que você desativou no LanguageTool. Remova a regra desta lista para reativá-la.
 
@@ -86,8 +86,8 @@ O controle pode ter três estados diferentes:
 
 Você também pode clicar no controle para visualizar uma lista de todos os idiomas suportados pela ferramenta. Por padrão, a ferramenta detectará automaticamente o idioma, mas você pode substituí-lo aqui.
 
-**Dica:**
-
-    A lista de idiomas disponíveis é fornecida pelo próprio servidor. Dependendo da versão do LanguageTool que você usa ou do serviço Premium, esta lista pode ser diferente.
+::: tip
+A lista de idiomas disponíveis é fornecida pelo próprio servidor. Dependendo da versão do LanguageTool que você usa ou do serviço Premium, esta lista pode ser diferente.
+:::
 
 Todas as sugestões produzidas pelo LanguageTool são coletadas no painel de diagnóstico. Você pode ver uma contagem de todos os diversos problemas no controle de diagnóstico, que também pode abrir o painel.

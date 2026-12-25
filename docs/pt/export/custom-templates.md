@@ -4,11 +4,11 @@ Embora os perfis fornecidos pelo Zettlr sejam suficientes para muitos casos de u
 
 Independentemente de qual seja o seu caso de uso, você precisará adotar um modelo existente para funcionar como o Pandoc.
 
-**Observação:**
-
-  Usaremos dois termos nesta seção: “modelo” e “documento de referência”. Um modelo é um arquivo que contém a sintaxe do modelo do Pandoc para permitir que o Pandoc insira seus documentos Markdown nesse modelo. Um documento de referência é apenas isso: uma *referência* da qual o Pandoc pode *copiar* estilos para preencher um novo arquivo.
+::: note
+Usaremos dois termos nesta seção: “modelo” e “documento de referência”. Um modelo é um arquivo que contém a sintaxe do modelo do Pandoc para permitir que o Pandoc insira seus documentos Markdown nesse modelo. Um documento de referência é apenas isso: uma *referência* da qual o Pandoc pode *copiar* estilos para preencher um novo arquivo.
 
 Quase todos os formatos de exportação usam modelos, com exceção dos formatos binários complexos. Atualmente, isso inclui arquivos do Word, arquivos do LibreOffice e apresentações do Powerpoint. Leia mais na [documentação do modelo](https://pandoc.org/MANUAL.html#templates) do Pandoc.
+:::
 
 ## Sobre modelos personalizados e documentos de referência
 
@@ -28,9 +28,9 @@ Cada modelo personalizado consiste aproximadamente em pelo menos dois, às vezes
 2. Um perfil que usa este modelo.
 3. Opcional: especialmente se você definir muitas variáveis ​​personalizadas para um modelo, é uma boa ideia criar um snippet para acompanhar o modelo.
 
-**Dica:**
-
+::: tip
 Para obter um guia completo sobre como pegar um modelo existente e adaptá-lo para uso no Zettlr, consulte nosso [guia de modelos para envio de periódicos](../guides/journal-latex-template.md).
+:::
 
 Vamos escrever seu primeiro modelo LaTeX, que pode ser feito diretamente no Zettlr. Quando concluído, seu arquivo de modelo será passado para Zettlr, Citeproc (se aplicável), Pandoc e, finalmente, LaTeX.
 
@@ -64,9 +64,9 @@ You can even insert the contents of the variable by typing $my-variable$.
 $endif$
 ```
 
-**Observação:**
-
+::: note 
 Observe que isto é apenas um exemplo. Um exemplo mais completo que sem dúvida leva o princípio das variáveis ​​ao máximo, consulte [este modelo de curriculum vitae](https://github.com/nathanlesage/cv).
+:::
 
 Embora muitas variáveis ​​sejam independentes, há uma variável Pandoc que precisa estar presente o tempo todo:
 
@@ -86,9 +86,9 @@ $common.latex()$
 
 Esta cláusula diz ao Pandoc para incluir algum código que garanta que seu conteúdo será exportado sem erros.
 
-**Aviso:**
-
+::: warning 
 Com as novas atualizações do Pandoc, as etapas necessárias para garantir que seu modelo funcione com o Pandoc podem mudar. Sempre consulte o [modelo Pandoc LaTeX padrão atual](https://github.com/jgm/pandoc/blob/main/data/templates/default.latex) se algo parecer errado.
+:::
 
 ### Crie um perfil para seu modelo
 
@@ -107,9 +107,9 @@ template: "/path/to/your/template.tex" # <-- new
 
 Coloque o caminho para o seu modelo entre aspas, apenas para garantir. Claro, dependendo do necessário para que o modelo funcione bem, você pode querer adaptar outras configurações.
 
-**Alerta**
-
+::: danger 
 Assim que você especificar `template` em um perfil, não especifique um modelo nas propriedades do seu projeto e não use esse perfil com um projeto que requer um modelo personalizado! Se você especificar um modelo de projeto personalizado nas propriedades do projeto, isso substituirá o modelo definido em seu perfil. Isso significa que o Zettlr usará as configurações do seu perfil personalizado, mas sem o modelo que o acompanha, ou que trará resultados inesperados.
+:::
 
 ### Opcional: Defina um novo snippet para este modelo
 
@@ -173,9 +173,9 @@ pandoc -o custom-reference.pptx --print-default-data-file reference.pptx
 
 Então, você pode abrir esses arquivos e adaptar os estilos conforme explicado acima.
 
-**Dica:**
-
+::: tip
 Se você estiver usando o Microsoft Word como processador de texto e quiser exportar usando a folha de estilos padrão do Word, você pode abrir o arquivo `custom-reference.docx` no Word e selecionar a divisa apontando para baixo (⌄) que aparece ao lado da paleta de estilos. Isso gerará um menu suspenso que inclui um submenu intitulado “Gerenciar estilos padrão”. Navegue até este submenu e escolha “Redefinir documento para estilos padrão do Word”. Isso aplicará todos os estilos padrão do Microsoft Word ao seu documento de referência.
+:::
 
 ![Localização do menu da opção para aplicar os estilos padrão do MS Word.](../img/word-default-styles.png)
 
@@ -193,10 +193,10 @@ reference-doc: /path/to/your/custom-reference.docx
 
 Você pode alterar quaisquer configurações adicionais conforme desejar e conforme necessário para sua exportação personalizada.
 
-**Observação:**
-
+::: note
 Os usuários do Windows precisam ter certeza de duas coisas. Primeiro, certifique-se de usar barras (`/`) em vez de barras invertidas (`\`) ao especificar o local do seu documento de referência. Os usuários do Windows também devem colocar o arquivo local entre aspas, assim:
-    
+:::   
+
 ```
 	reference-doc: "C:/Users/user/Documents/Custom Templates/custom-reference.docx"
 	```

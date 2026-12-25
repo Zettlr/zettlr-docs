@@ -30,27 +30,30 @@ Em vez de usar uma aparência de árvore para exibir seus arquivos, a lista de a
 
 Imagine que você tem a seguinte estrutura de pastas:
 
+::: file-tree
 * Artigos
-    *Trabalho do primeiro semestre
+    * Trabalho do primeiro semestre
         * Introdução.md
         * Plano de fundo.md
         * Resultados.md
         * Conclusão.md
         * Notas.md
-    *Trabalho do segundo semestre
+    * Trabalho do segundo semestre
         * Notas.md
     * Trabalho de terceiro semestre
         * Notas.md
-*Cursos
-    *Ciência Política 101
+* Cursos
+    * Ciência Política 101
         * Notas da aula.md
         * Lista de Literatura.md
     * Sociologia 201
         * Notas da aula.md
         * Lista de Literatura.md
+:::
 
 A lista de arquivos basicamente **exibe esta mesma estrutura, mas como uma lista**. Isso significa que as subpastas (como os trabalhos de conclusão de curso e as pastas do curso) serão realizadas uma após a outra no mesmo nível:
 
+::: file-tree
 * Artigos
 *Trabalho do primeiro semestre
 * Introdução.md
@@ -58,17 +61,18 @@ A lista de arquivos basicamente **exibe esta mesma estrutura, mas como uma lista
 * Resultados.md
 * Conclusão.md
 * Notas.md
-*Trabalho do segundo semestre
+* Trabalho do segundo semestre
 * Notas.md
 * Trabalho de terceiro semestre
 * Notas.md
-*Cursos
-*Ciência Política 101
+* Cursos
+* Ciência Política 101
 * Notas da aula.md
 * Lista de Literatura.md
 * Sociologia 201
 * Notas da aula.md
 * Lista de Literatura.md
+:::
 
 ## Navegando na lista de arquivos
 
@@ -76,15 +80,18 @@ Isso pode ser difícil de navegar. É por isso que você pode **restringir cada 
 
 Se você, além disso, clicar na pasta “Primeiro trabalho final” em sua lista de arquivos, isso instruirá a lista de arquivos a exibir apenas o conteúdo dessa pasta, que se parece com isto:
 
-*Trabalho do primeiro semestre
+::: file-tree
+* Trabalho do primeiro semestre
 * Introdução.md
 * Plano de fundo.md
 * Resultados.md
 * Conclusão.md
 * Notas.md
+:::
 
 Se agora você quiser exibir **todos** seus documentos, você pode **manter os botões <kbd>Alt</kbd> para navegar para cima, em vez de para baixo** ao clicar em uma pasta. Então, clique com <kbd>Alt</kbd> no nome da pasta “Primeiro trabalho final” sobe um nível e exibe o conteúdo da pasta “Papers”:
 
+::: file-tree
 * Artigos
 *Trabalho do primeiro semestre
 * Introdução.md
@@ -96,10 +103,11 @@ Se agora você quiser exibir **todos** seus documentos, você pode **manter os b
 * Notas.md
 * Trabalho de terceiro semestre
 * Notas.md
+:::
 
-**Dica:**
-
-    Como você pode ver, navegar na lista de arquivos se assemelha a uma forma de “filtragem”. Se precisar se concentrar em um tipo específico de trabalho, você pode navegar "para baixo" na lista de arquivos até que apenas os arquivos de seu interesse sejam exibidos. Ao mesmo tempo, se precisar de uma visão geral mais ampla de seus projetos, você pode navegar "para cima" até ver todos os arquivos necessários.
+::: tip
+Como você pode ver, navegar na lista de arquivos se assemelha a uma forma de “filtragem”. Se precisar se concentrar em um tipo específico de trabalho, você pode navegar "para baixo" na lista de arquivos até que apenas os arquivos de seu interesse sejam exibidos. Ao mesmo tempo, se precisar de uma visão geral mais ampla de seus projetos, você pode navegar "para cima" até ver todos os arquivos necessários.
+:::
 
 ## Como a lista de arquivos é complexa
 
@@ -116,17 +124,17 @@ A lista de arquivos mostra todos os diretórios e arquivos dentro do diretório 
 
 Se você desejar as metainformações, os diretórios e os arquivos serão mostrados como linhas únicas. Se você exibir as *informações do arquivo*, verá informações adicionais: os diretórios mostrarão a quantidade de arquivos e pastas que eles contêm. Os arquivos, por outro lado, mostram os dados da última modificação, quaisquer tags, um ID e muito mais.
 
-**Dica:**
-
+::: tip
 Você pode alternar as informações do arquivo através do menu "Exibir", pressionando `Cmd/Ctrl+Alt+S`, ou a configuração relevante na caixa de diálogo de preferências no guia Geral
+:::
 
 ![As possíveis meta informações dos arquivos](../img/file_meta.png)
 
 Além disso, você pode navegar pela árvore de diretórios na lista de arquivos clicando em nossos diretórios. Basta clicar para selecionar o diretório e avançar na árvore, enquanto `Alt+Click` selecionará seu diretório pai. Isso é útil se você precisar alternar de diretório com frequência, mas o modo preferir até a barra lateral e não deseja alternar para visualização em árvore repetidamente.
 
-**Observação:**
-
-    Dentro do gerenciador de arquivos, você pode executar a maioria das ações que também podem ser realizadas no Explorer/Finder/navegador de arquivos conforme esperado, como abrir, duplicar, criar e remover arquivos, arrastá-los e muito mais.
+::: note
+Dentro do gerenciador de arquivos, você pode executar a maioria das ações que também podem ser realizadas no Explorer/Finder/navegador de arquivos conforme esperado, como abrir, duplicar, criar e remover arquivos, arrastá-los e muito mais.
+:::
 
 ### Propriedades de arquivos e pastas
 
@@ -140,9 +148,9 @@ Além disso, você pode selecionar um ícone de diretório que facilita a identi
 
 ![Contador de alvos de escrita](../img/writing_targets.png)
 
-**Nota:**
-
-    Para remover o alvo de gravação de um arquivo, basta definir o contador de gravação como zero.
+::: tip
+Para remover o alvo de gravação de um arquivo, basta definir o contador de gravação como zero.
+:::
 
 Os popovers de propriedades de arquivos e pastas mostram algumas informações gerais, como a hora da última modificação, a hora de criação e o tamanho.
 
@@ -150,9 +158,9 @@ Os popovers de propriedades de arquivos e pastas mostram algumas informações g
 
 Cada vez que você selecionar um diretório, uma lista de arquivos exibirá _todos_ os arquivos e pastas neste diretório. Simplificando, ele nivela todos os seus diferentes subdiretórios e arquivos da estrutura em forma de árvore que são semelhantes à árvore de arquivos em uma lista unidimensional. A lista sempre mudará seu conteúdo sempre que você selecionar um diretório diferente na visualização em árvore.
 
-**Dica:**
-
+::: tip
 A lista exibe apenas todos os diretórios e arquivos _dentro_ do diretório atualmente selecionado. Portanto, funciona um pouco como uma função de pesquisa muito rápida. Você só vê os arquivos em um diretório específico e, quando você desce nível por nível, cada vez menos arquivos ficam visíveis até que apenas um diretório e seus arquivos ficam visíveis. Dada uma boa estrutura dentro de sua raiz, esta é uma maneira poderosa de ter na lista apenas os arquivos que você realmente precisa.
+:::
 
 À medida que a lista de arquivos nivela sua complexa árvore de diretórios, é necessário fazer algumas suposições sobre como _exibir_ os arquivos relevantes. Portanto, as regras a seguir ajudam a distinguir onde os arquivos estão realmente presentes no disco:
 
@@ -163,6 +171,6 @@ A lista exibe apenas todos os diretórios e arquivos _dentro_ do diretório atua
 
 Então o que é importante lembrar é: Todos os diretórios serão listados como se residissem no mesmo nível; como se não estivessem aninhados. Para identificar quais diretórios contêm quais, consulte a visualização em árvore.
 
-**Dica:**
-
-    Se você não gosta da classificação "natural" do Zettlr (para que 10 venha depois de 2), você pode mudar para a classificação "ASCII" na guia Geral da caixa de diálogo de configurações (para que 2 venha depois de 10).
+::: tip
+Se você não gosta da classificação "natural" do Zettlr (para que 10 venha depois de 2), você pode mudar para a classificação "ASCII" na guia Geral da caixa de diálogo de configurações (para que 2 venha depois de 10).
+:::

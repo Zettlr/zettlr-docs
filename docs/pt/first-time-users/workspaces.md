@@ -2,11 +2,9 @@
 
 O Zettlr foi projetado em torno do conceito de “espaços de trabalho”. Os espaços de trabalho são simplesmente pastas em algum lugar do seu computador designado para armazenar todos os seus documentos e notas.
 
-**Observação:**
-
-    Definição
-
-    Um **espaço de trabalho** é uma pasta normal em seu computador designado para trabalhar com seus documentos Markdown. Ao carregar uma pasta no Zettlr como um espaço de trabalho, você informa ao Zettlr que deseja armazenar principalmente seus documentos nesta pasta.
+::: info Definition
+Um **espaço de trabalho** é uma pasta normal em seu computador designado para trabalhar com seus documentos Markdown. Ao carregar uma pasta no Zettlr como um espaço de trabalho, você informa ao Zettlr que deseja armazenar principalmente seus documentos nesta pasta.
+:::
 
 ## Por que há espaço de trabalho?
 
@@ -20,9 +18,9 @@ No entanto, as pastas do seu computador geralmente contêm muito mais coisas e n
 
 E tudo, sem dependência de fornecedor: se você quiser mover seus arquivos, basta movê-los.
 
-**Aviso:**
-
-    **Recomendamos fortemente** que você faça backup regularmente de seus espaços de trabalho. O método mais simples é usar um provedor de armazenamento em nuvem (como Dropbox, Google Drive, OneDrive ou iCloud) e criar os espaços de trabalho nele. Dessa forma, todos os seus arquivos serão copiados automaticamente. Além disso, você também deve fazer backup dos arquivos em um dispositivo de armazenamento externo de tempos em tempos.
+::: warning
+**Recomendamos fortemente** que você faça backup regularmente de seus espaços de trabalho. O método mais simples é usar um provedor de armazenamento em nuvem (como Dropbox, Google Drive, OneDrive ou iCloud) e criar os espaços de trabalho nele. Dessa forma, todos os seus arquivos serão copiados automaticamente. Além disso, você também deve fazer backup dos arquivos em um dispositivo de armazenamento externo de tempos em tempos.
+:::
 
 ## Adicionando espaços de trabalho
 
@@ -32,9 +30,9 @@ Adicionar espaços de trabalho no Zettlr requer duas etapas. Primeiro, você pre
 
 Para adicionar uma pasta como espaço de trabalho ao Zettlr, selecione “Arquivo” → “Abrir espaço de trabalho…” ou clique no ícone da pasta na barra de ferramentas. Isso abrirá uma caixa de diálogo que permite selecionar uma pasta. Navegue até a pasta desejada e confirme sua escolha.
 
-**Aviso:**
-
-    Se você precisar de um espaço de trabalho existente que já contenha documentos, demorará um pouco para carregá-lo. O Zettlr primeiro precisa coletar alguns metadados para cada documento para que o aplicativo possa ajudá-lo a vincular arquivos, mostrar os títulos reais dos arquivos ou calcular algumas estatísticas. Assim que o processo de indexação para conclusão, uma pasta do espaço de trabalho aparecerá.
+::: info
+Se você precisar de um espaço de trabalho existente que já contenha documentos, demorará um pouco para carregá-lo. O Zettlr primeiro precisa coletar alguns metadados para cada documento para que o aplicativo possa ajudá-lo a vincular arquivos, mostrar os títulos reais dos arquivos ou calcular algumas estatísticas. Assim que o processo de indexação para conclusão, uma pasta do espaço de trabalho aparecerá.
+:::
 
 ## Conceituando seus espaços de trabalho
 
@@ -50,9 +48,9 @@ No entanto, não existe uma solução certa para pensar sobre como você trabalh
 
 Abaixo você pode encontrar algumas sugestões **subjetivas** nossas que você pode usar como inspiração inicial, com base naquilo que você precisa do Zettlr.
 
-**Observação:**
-
-    É muito importante reconhecer que seus espaços de trabalho pessoais devem seguir o funcionamento do seu cérebro. Todo mundo pensa diferente, e use um sistema que não “clique” para você tornar seu trabalho lento. Comece com um dos princípios existentes ou com uma de nossas sugestões, mas reflita sobre quais partes dele funcionam para você e quais não.
+::: tip
+É muito importante reconhecer que seus espaços de trabalho pessoais devem seguir o funcionamento do seu cérebro. Todo mundo pensa diferente, e use um sistema que não “clique” para você tornar seu trabalho lento. Comece com um dos princípios existentes ou com uma de nossas sugestões, mas reflita sobre quais partes dele funcionam para você e quais não.
+:::
 
 ### Para estudantes
 
@@ -63,9 +61,9 @@ Se você é estudante de um programa de graduação ou pós-graduação (nível 
 * **Notas de aula**: Como estudante, você assistirá frequentemente a palestras fora de seu currículo básico. Este poderia ser um lugar para coletar todas as notas deste. Isso também inclui workshops, etc.
 * **Campus**: Se você participa ativamente da vida estudantil de sua universidade ou faculdade (o que recomendamos;), você pode criar um espaço de trabalho no campus com subpastas para cada atividade (por exemplo, para rádio estudantil, clube esportivo, círculos de leitura e assim por diante).
 
-**Dica:**
-
-    O que queremos dizer com “namespacing” é que seu computador e o Zettlr serão classificados como pastas com base em seus nomes. Isso torna a classificação dos projetos que você realiza ao longo do tempo muito simples se você seguir uma regra simples. Se você anexar os dados do seu projeto à sua pasta no formato ano-mês-dia (ou ano-1/2 para semestres), isso significa que todos os projetos do mesmo ano aparecerão juntos, depois todos do mesmo mês (ou semestre) e assim por diante. Isso pode parecer estranho no início, você nos agradecerá mais tarde quando tiver algumas bolsas de projetos e puder, quase sem procurar, encontrar a pasta correta ao procurá-la.
+::: info Namespacing
+O que queremos dizer com “namespacing” é que seu computador e o Zettlr serão classificados como pastas com base em seus nomes. Isso torna a classificação dos projetos que você realiza ao longo do tempo muito simples se você seguir uma regra simples. Se você anexar os dados do seu projeto à sua pasta no formato ano-mês-dia (ou ano-1/2 para semestres), isso significa que todos os projetos do mesmo ano aparecerão juntos, depois todos do mesmo mês (ou semestre) e assim por diante. Isso pode parecer estranho no início, você nos agradecerá mais tarde quando tiver algumas bolsas de projetos e puder, quase sem procurar, encontrar a pasta correta ao procurá-la.
+:::
 
 ### Para estudantes de doutorado
 

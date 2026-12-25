@@ -8,6 +8,6 @@ Esta lista consiste em qualquer elemento citado em algum lugar do seu documento,
 
 Para saber mais sobre como citar literatura com Zettlr, dê uma olhada na página da documentação de [citações](../editor/citations.md).
 
-**Observação:**
-
-    Observe que as referências serão exibidas usando o estilo CSL integrado. Se você especificou um estilo CSL personalizado, o Pandoc o usará durante uma exportação. As referências na barra lateral são para fins de visualização.
+::: note
+Observe que as referências serão exibidas usando o estilo CSL integrado. Se você especificou um estilo CSL personalizado, o Pandoc o usará durante uma exportação. As referências na barra lateral são para fins de visualização.
+:::

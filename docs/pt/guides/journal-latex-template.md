@@ -24,9 +24,9 @@ Inspecionando a pasta de modelos, você verá que ela **não contém um único m
 
 Iremos duplicar o arquivo "sample-xelatex.tex", mas pode ser necessário escolher outro. Consulte uma conferência se você enfrentar esta situação e pergunte qual modelo seria o mais seguro para usar. Em seguida, mova o arquivo duplicado da pasta “samples” para a pasta principal. Isto é importante porque o LaTeX espera os arquivos auxiliares na mesma pasta do seu modelo.
 
-**Observação:**
-
-seção, os arquivos LaTeX contêm comentários úteis. Por exemplo, o modelo ACM informa que, "[f]ou submissão e revisão do seu manuscrito, altere o comando para \documentclass[manuscript, screen, review]{acmart}." Tome nota destes comentários, pois eles podem conter informações importantes para o seu próprio envio.
+::: note
+Frequentemente, os arquivos LaTeX contêm comentários úteis. Por exemplo, o modelo ACM informa que, "[f]ou submissão e revisão do seu manuscrito, altere o comando para \documentclass[manuscript, screen, review]{acmart}." Tome nota destes comentários, pois eles podem conter informações importantes para o seu próprio envio.
+:::
 
 Agora que temos um modelo “mestre”, temos que garantir que ele funcione com o Pandoc. Para isso, temos que colocar uma variável `$body$` em algum lugar entre os comandos `\begin{document}` e `\end{document}`. Muitos modelos LaTeX fornecem alguns exemplos para mostrar como o modelo deve ser usado.
 
@@ -48,9 +48,9 @@ Portanto, vamos primeiro abrir o gerenciador de ações pressionando <kbd>Cmd/Ct
 
 Na lista, adquira o modelo “XeLaTeX PDF”, digite um novo nome no campo de texto do nome do arquivo e clique em “Renomear arquivo”. Para nossos propósitos, escolhemos o nome “FaCCT Submission”.
 
-**Observação:**
-
-  Como o modelo XeLaTeX PDF é um perfil protegido, o Zettlr ou recria assim que você o renomeou. Porém, observe que o arquivo recriado conterá apenas as configurações de fábrica. **Se você personalizou seu modelo, agora você deve copiar todo o conteúdo do perfil "FaCCT Submission" e copiá-lo de volta para o perfil "XeLaTeX PDF" para não perdê-lo**.
+::: note
+Como o modelo XeLaTeX PDF é um perfil protegido, o Zettlr ou recria assim que você o renomeou. Porém, observe que o arquivo recriado conterá apenas as configurações de fábrica. **Se você personalizou seu modelo, agora você deve copiar todo o conteúdo do perfil "FaCCT Submission" e copiá-lo de volta para o perfil "XeLaTeX PDF" para não perdê-lo**.
+:::
 
 Agora podemos adaptar o perfil para funcionar com nosso novo modelo. A única etapa necessária é fornecer um link para nosso modelo para que o Pandoc o encontre. Portanto, copie o **caminho absoluto** para o modelo e aponte o perfil para ele, por exemplo assim:
 
@@ -62,9 +62,9 @@ template: /Users/<username>/Documents/Zettlr Workspace/templates/acmart-primary/
 # ... more contents ...
 ```
 
-**Observação:**
-
-  É importante que você utilize o caminho absoluto, pois o Pandoc sempre funcionará no diretório do arquivo que você está exportando, que pode mudar dependendo do arquivo.
+::: note 
+É importante que você utilize o caminho absoluto, pois o Pandoc sempre funcionará no diretório do arquivo que você está exportando, que pode mudar dependendo do arquivo.
+:::
 
 ## Teste o novo perfil
 
@@ -81,9 +81,9 @@ zettlr:
     pandoc_working_dir: /Users/<username>/Documents/Zettlr Workspace/templates/acmart-primary
 ```
 
-**Observação:**
-
+::: note
 Observe que você pode receber alguns erros ao tentar exportar, incluindo pacotes ausentes. [Leia isto para saber como corrigi-los](../getting-started/installing-latex.md#installing-additional-packages).
+:::
 
 Depois disso, seu PDF deverá abrir com o conteúdo, mas você poderá notar que ainda há muitos exemplos de código nele. Isto é o que precisamos chegar agora:
 
@@ -93,9 +93,9 @@ Depois disso, seu PDF deverá abrir com o conteúdo, mas você poderá notar que
 
 Como você pode ver, ainda há um exemplo de código na seção de resumo, exemplos de autores e um exemplo de título. Agora que o modelo funciona, é hora de aprimorá-lo e garantir que você possa definir todas as informações diferentes para cada envio da maneira adequada.
 
-**Observação:**
-
+::: note
 A seguir, não explicaremos muito sobre o que estamos fazendo, pois o básico é explicado detalhadamente em nossa [documentação sobre modelos personalizados](../export/custom-templates.md). Aqui simplesmente aplicamos essas diretrizes para transformar o modelo estático em um modelo Pandoc dinâmico.
+:::
 
 Primeiro, vamos transformar o título em uma variável. Para isso, procuramos pela convenção `\title` e substituímos por uma variável de estilo Pandoc:
 
@@ -158,9 +158,9 @@ author:
     email: last.author@example.com
 ```
 
-**Observação:**
-
-  Observe que os modelos ACM desativam um país variável. Nestes casos, o LaTeX fornecerá uma mensagem de erro. Outros modelos podem ser mais simples e permitir que você obtenha menos informações. Certifique-se de se familiarizar com o modelo.
+::: note
+Observe que os modelos ACM desativam um país variável. Nestes casos, o LaTeX fornecerá uma mensagem de erro. Outros modelos podem ser mais simples e permitir que você obtenha menos informações. Certifique-se de se familiarizar com o modelo.
+:::
 
 As últimas coisas que adaptaremos aqui são resumo e palavras-chave. Existem algumas outras coisas, como os conceitos CCS ou o DOI, que estão fora do escopo deste tutorial. Com o conhecimento deste guia, você será capaz de lidar com eles da maneira adequada.
 

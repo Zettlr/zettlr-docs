@@ -20,9 +20,9 @@ E então aceite ou altere o nome do arquivo sugerido:
 
 ![create_file_input.png](../img/create_file_input.png)
 
-**Dica:**
-
-    Novas massas podem ser criadas exatamente da mesma maneira e recomendamos fazê-lo desta forma.
+::: tip
+Novas massas podem ser criadas exatamente da mesma maneira e recomendamos fazê-lo desta forma.
+:::
 
 ## 2. Através do menu ou atalho
 
@@ -75,6 +75,6 @@ Zettlr é um editor Markdown e, como tal, criará arquivos Markdown por padrão.
 * `.json`: Isso criará um arquivo de dados JSON (eles serão usados para bibliografias se você conectar seu gerenciador de referências; eles serão introduzidos posteriormente)
 * `.yaml`: Isso criará um arquivo de dados YAML (usado, por exemplo, para configurar como o Zettlr exporta seus arquivos)
 
-**Dica:**
-
+::: tip
 Você também pode criar arquivos Markdown usando outras extensões de nome de arquivo além de `.md`. Por exemplo, você pode criar arquivos `.Rmd`, arquivos `.qmd` ou arquivos `.txt`. Você viu isso corretamente: o Zettlr pode abrir e exibir facilmente os arquivos RMarkdown e Quarto. Além disso, se você tiver arquivos de texto simples, eles serão, por definição, interpretados como Markdown.
+:::

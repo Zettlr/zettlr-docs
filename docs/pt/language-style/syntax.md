@@ -12,10 +12,10 @@ O selecionador de estilo Markdown utiliza o mesmo mecanismo de verificação ort
 
 Ao contrário de outras ferramentas, o estilo Markdown geralmente envolve blocos inteiros de texto. Portanto, ele utiliza sua própria calha para exibir pequenos sinais de alerta sempre que encontra um problema.
 
-**Observação:**
+::: note
+A seleção de estilo é opinativa. Acreditamos que as regras que garantem que seus documentos estejam bem formatados. No entanto, o estilo pode ser subjetivo. É por isso que a ferramenta nunca usará linhas vermelhas para marcar problemas. Além disso, você pode desativar a ferramenta caso discorde dela.
+:::
 
-    A seleção de estilo é opinativa. Acreditamos que as regras que garantem que seus documentos estejam bem formatados. No entanto, o estilo pode ser subjetivo. É por isso que a ferramenta nunca usará linhas vermelhas para marcar problemas. Além disso, você pode desativar a ferramenta caso discorde dela.
-
-**Dica:**
-
+::: tip
 Os problemas de estilo são encontrados junto com quaisquer erros ortográficos e anotações do LanguageTool no controle de diagnóstico na barra de status.
+:::

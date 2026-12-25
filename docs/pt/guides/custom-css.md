@@ -2,9 +2,9 @@
 
 Zettlr permite que você personalize totalmente a aparência do aplicativo usando CSS personalizado ([Cascading Style Sheets](https://en.wikipedia.org/wiki/Cascading_Style_Sheets)). Você pode encontrar o editor CSS personalizado em [gerenciador de ativos](../export/assets-manager.md).
 
-**Aviso:**
-
-  CSS personalizado é um recurso apenas para usuários avançados. Não há suporte oficial para personalizações e você realiza qualquer personalização por sua conta e risco. Usar CSS personalizado requer conhecimento de HTML e CSS.
+::: warning
+CSS personalizado é um recurso apenas para usuários avançados. Não há suporte oficial para personalizações e você realiza qualquer personalização por sua conta e risco. Usar CSS personalizado requer conhecimento de HTML e CSS.
+:::
 
 Se você não está familiarizado com CSS, recomendamos que siga um breve [tutorial sobre CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS). Existem muitos guias na internet, e uma pesquisa rápida no Google também pode fornecer tutoriais em vídeo, se você preferir.
 
@@ -30,9 +30,9 @@ Abaixo do elemento `body`, você encontrará primeiro um contêiner `<div>` com 
 
 Então, dependendo de qual janela você está direcionando, existem vários conteúdos dentro deste contêiner de conteúdo. Para encontrá-los, você precisará das ferramentas do desenvolvedor.
 
-**Observação:**
-
-  Como o CSS do Zettlr pode mudar a qualquer momento, não fornecemos nenhum exemplo específico da aparência desses conteúdos e, em vez disso, informaremos como identificar o que mudar abaixo.
+::: note
+Como o CSS do Zettlr pode mudar a qualquer momento, não fornecemos nenhum exemplo específico da aparência desses conteúdos e, em vez disso, informaremos como identificar o que mudar abaixo.
+:::
 
 ## Encontrando-se seletivo com as ferramentas do desenvolvedor
 
@@ -48,9 +48,9 @@ Agora, o aplicativo deve ficar assim:
 
 No lado esquerdo você pode ver o conteúdo da janela, enquanto no lado direito você pode ver a aba de elementos. Você verá que há dois trechos abaixo (dependendo do tamanho das ferramentas do desenvolvedor, essas duas novidades podem ser empilhadas verticalmente): Primeiro, a estrutura HTML, começando com `<!DOCTYPE html>`, e depois os estilos. À medida que você navega pela estrutura HTML e clica nos elementos, uma seção de estilo será atualizada para refletir os estilos do elemento atualmente selecionados.
 
-**Dica:**
-
+::: tip
 Essas ferramentas de desenvolvedor são iguais às ferramentas de desenvolvedor do Chrome. Para saber mais sobre como eles funcionam, consulte a [documentação do Google](https://developer.chrome.com/docs/devtools/overview#elements).
+:::
 
 Como a estrutura em árvore do HTML nem sempre é visualmente óbvia no layout do aplicativo, geralmente é complicado navegar pela página de elementos até encontrar o elemento correto. Em vez disso, recomendamos a seguinte abordagem:
 
@@ -183,9 +183,9 @@ Se você usar dados em seus nomes de arquivo (por exemplo, `2025-12-03 Meeting N
 }
 ```
 
-**Observação:**
-
-  A própria fonte deve fornecer números tabulares (largura fixa) para que isso funcione. Muitas fontes modernas sim.
+::: note
+A própria fonte deve fornecer números tabulares (largura fixa) para que isso funcione. Muitas fontes modernas sim.
+:::
 
 ### Alterar o estilo da linha ativa no modo de máquina de escrever
 

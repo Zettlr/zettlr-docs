@@ -34,8 +34,8 @@ Ao escrever no Zettlr, você está escrevendo um *código-fonte* que é exportad
 A contagem real de palavras ou caracteres no arquivo final exportado pode, portanto, variar com base em muitas variáveis:
 
 * O estilo de citação que você usa – alguns são mais detalhados que outros
-*Alguns códigos podem ser totalmente removidos
-*Alguns modelos podem gerar páginas de título ou tabelas de conteúdo, o que aumenta a contagem de palavras/caracteres
+* Alguns códigos podem ser totalmente removidos
+* Alguns modelos podem gerar páginas de título ou tabelas de conteúdo, o que aumenta a contagem de palavras/caracteres
 
 Zettlr não pode levar em conta todas essas variações. Portanto, aqui estão algumas tips para ajudá-lo a atingir a meta:
 
@@ -90,9 +90,9 @@ Exemplos:
 # This heading will both be unnumbered, and hidden from the ToC {- .unlisted}
 ```
 
-**Observação:**
-
-    Observe que esses colchetes precisam ser a última coisa da linha. Mesmo os comentários posteriores irão quebrar esse comportamento.
+::: note
+Observe que esses colchetes precisam ser a última coisa da linha. Mesmo os comentários posteriores irão quebrar esse comportamento.
+:::
 
 ## Quero usar quebras de linha única e não criar novos parágrafos. Quando simplesmente pressiono Enter uma vez, a quebra de linha única é removida!
 
@@ -112,9 +112,9 @@ O erro mais comum é assim:
 
 Isto significa simplesmente que um determinado pacote não foi encontrado (eles terminam em `.sty`). No Windows, esses pacotes devem ser instalados automaticamente assim que forem necessários (uma janela poderá aparecer solicitando confirmação); no macOS e Linux basta executar o comando `tlmgr install <some name>`.
 
-**Observação:**
-
+::: note
 Observe que alguns arquivos `.sty` fazem parte de pacotes maiores. A maneira mais fácil de descobrir o pacote de instalação é ir à [página inicial do CTAN](https://ctan.org/) e procurar pelo nome do pacote (o nome do arquivo sem `.sty`). Você verá então na seção "Contido em" o nome real do pacote que deseja instalar. Exemplo: [O pacote `footnote.sty`](https://ctan.org/pkg/footnote) está contido no pacote `mdwtools`, então em vez de executar `tlmgr install footnote` você deve executar `tlmgr install mdwtools`.
+:::
 
 No caso de outros erros, o Zettlr permite copiar e colar o texto da mensagem de erro, pois em quase todos os casos, uma breve pesquisa no Google leva a uma solução. E se isso não acontecer, a comunidade poderá ajudá-lo a perceber melhor o erro que você está recebendo.
 

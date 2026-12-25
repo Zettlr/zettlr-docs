@@ -41,11 +41,9 @@ Zettlr não permite visualizações divididas vazias; para remover uma visualiza
 
 Para fechar um elemento dividido com vários documentos abertos, você também pode clicar com o botão direito em um local vazio na barra de guias do documento e selecionar “Fechar folha”.
 
-**Observação:**
-
-    Como a visualização dividida é mais um conceito para organizar documentos e menos uma “coisa” específica, os termos podem ficar confusos.
-    
-    O que chamamos de "Visualização dividida" geralmente significa a totalidade de todos os elementos divididos. Você também pode chamar elementos divididos individuais de "painéis", já que é assim que os chamamos internamente.
+::: note
+Como a visualização dividida é mais um conceito para organizar documentos e menos uma “coisa” específica, os termos podem ficar confusos. O que chamamos de "Visualização dividida" geralmente significa a totalidade de todos os elementos divididos. Você também pode chamar elementos divididos individuais de "painéis", já que é assim que os chamamos internamente.
+:::
 
 ## Redimensionando visualizações divididas
 

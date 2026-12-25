@@ -19,9 +19,9 @@ e^{i \pi} & = -1
 $$
 ```
 
-**Observação:**
-
-    Para evitar confusão com quantias de dinheiro, não são permitidos espaços entre a matemática embutida e os cifrões.
+::: note
+Para evitar confusão com quantias de dinheiro, não são permitidos espaços entre a matemática embutida e os cifrões.
+:::
 
 Por padrão, a matemática é renderizada usando realce de sintaxe. No entanto, o Zettlr também pode pré-renderizar conteúdo matemático. Para fazer isso, certifique-se de ativar o renderizador correspondente nas configurações e certifique-se de que seu modo de renderização esteja definido como “Visualização” e não “bruto”.
 
@@ -29,9 +29,9 @@ O exemplo acima é renderizado assim:
 
 ![Equações LaTeX renderizadas](../img/math_example.png)
 
-**Dica:**
-
-    KaTeX é quase totalmente compatível com MathTeX. No entanto, permanecem algumas discrepâncias. Se você exportar um documento contendo matemática para LaTeX, certifique-se de que os blocos de código sejam renderizados especificamente. Para exportações HTML, você pode especificar a biblioteca KaTeX (o padrão é MathJax).
+::: tip
+KaTeX é quase totalmente compatível com MathTeX. No entanto, permanecem algumas discrepâncias. Se você exportar um documento contendo matemática para LaTeX, certifique-se de que os blocos de código sejam renderizados especificamente. Para exportações HTML, você pode especificar a biblioteca KaTeX (o padrão é MathJax).
+:::
 
 Uma documentação completa para todas as funções e símbolos suportados pode ser encontrada na página inicial do KaTeX: [katex.org/docs/supported.html](https://katex.org/docs/supported.html).
 

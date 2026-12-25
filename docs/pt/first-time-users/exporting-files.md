@@ -30,9 +30,9 @@ Em seguida, você pode selecionar onde o arquivo exportado irá. Você pode esco
 2. **Diretório atual**: Isso exportará o arquivo para a mesma pasta onde o arquivo Markdown está. Portanto, se você deseja exportar “meu-arquivo.md” e decidir exportar para PDF, será criado um novo arquivo “meu-arquivo.pdf” na mesma pasta.
 3. **Selecionar diretório**: Isso solicitará que você escolha uma pasta depois de clicar em “Exportar”
 
-**Dica:**
-
+::: tip
 Tanto o último perfil de exportação usado quanto a configuração do seu diretório são lembrados, portanto, na próxima vez que você quiser exportar um arquivo usando as mesmas configurações, basta clicar em "Exportar".
+:::
 
 ## Formatos Especiais de Exportação
 
@@ -44,9 +44,9 @@ Exportar como PDF é provavelmente o caso de uso mais comum. No entanto, o PDF t
 
 Se você não deseja configurar o LaTeX ou não pode usá-lo por qualquer outro motivo, você também pode usar a exportação **Simple PDF**. Este perfil também cria um PDF, mas evita o LaTeX. O que o Zettlr fará neste caso é exportar seu arquivo para HTML e, em seguida, usar o método “Imprimir site” do Chrome para exportar esse arquivo HTML para PDF.
 
-**Observação:**
-
-    O Zettlr pode “imprimir” arquivos HTML porque é construído no Electron, que consiste essencialmente no navegador Google Chrome.
+::: info
+O Zettlr pode “imprimir” arquivos HTML porque é construído no Electron, que consiste essencialmente no navegador Google Chrome.
+:::
 
 ### TextBundle e TextPack
 

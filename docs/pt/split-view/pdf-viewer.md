@@ -4,9 +4,9 @@ O visualizador de PDF é um componente que pode carregar e mostrar arquivos PDF 
 
 ![pdf_viewer_example.png](../img/pdf_viewer_example.png)
 
-**Observação:**
-
-    Para ativar o visualizador de PDF, você precisa escolher "Zettlr" como o aplicativo para abrir arquivos PDF nas preferências.
+::: note
+Para ativar o visualizador de PDF, você precisa escolher "Zettlr" como o aplicativo para abrir arquivos PDF nas preferências.
+:::
 
 ## Habilitando o visualizador de PDF
 
@@ -22,7 +22,6 @@ Se você já usou o Google Chrome (ou um navegador derivado), reconhecerá imedi
 
 **No entanto**, há um ponto importante: como o visualizador de PDF precisa de muita interação do mouse, por padrão o visualizador de PDF está **desativado**. Para navegar em um arquivo PDF, primeiro você precisa focar o visualizador de PDF. Você faz isso simplesmente clicando dentro do documento. Então você pode usar o visualizador normalmente.
 
-
-**Dica:**
-
-    Quando um visualizador de PDF está ativo, você pode ver uma borda colorida ao seu redor. Clique fora do visualizador de PDF para desfocá-lo.
+::: tip
+Quando um visualizador de PDF está ativo, você pode ver uma borda colorida ao seu redor. Clique fora do visualizador de PDF para desfocá-lo.
+:::

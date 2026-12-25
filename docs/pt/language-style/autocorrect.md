@@ -18,9 +18,9 @@ A correção automática é essencialmente uma tabela de substituições. O Zett
 
 Zettlr vem com uma variedade de substituições úteis predefinidas. Isso inclui conjuntos, operadores matemáticos e frações comuns.
 
-**Dica:**
-
+::: tip
 Ser capaz de substituir caracteres ASCII simples, como três pontos (`...`) pelo símbolo de reticências corretas (`…`) é útil especialmente no Windows, onde a inserção de símbolos tipográficos especiais geralmente requer um bloco numérico e códigos ALT.
+:::
 
 A correção automática pode ser ajustada de acordo com suas necessidades. Primeiro, a correção automática *sempre* substituirá uma sequência de caracteres *apenas* se você digitar um espaço ou inserir uma nova linha. O objetivo disso é evitar a correção automática prejudicial em casos em que isso não seja prejudicial.
 
@@ -28,17 +28,17 @@ Para evitar a correção automática mesmo ao inserir um espaço, mantenha press
 
 Por último, por padrão, a Autocorreção também substituirá partes de palavras. Embora isso possa ser útil, a configuração “Corresponder palavras inteiras” nas opções garante que apenas palavras inteiras (=separadas por espaços) sejam retiradas.
 
-**Observação:**
-
-    A AutoCorreção funciona apenas em texto Markdown. Não se aplica em código ou comentários.
+::: note
+A AutoCorreção funciona apenas em texto Markdown. Não se aplica em código ou comentários.
+:::
 
 ## Citações Mágicas
 
 Magic Quotes é uma extensão que ajuda você a escrever aspas tipograficamente corretas, em vez do padrão (`"` e `'`). Zettlr inclui aspas tipograficamente corretas para muitos idiomas.
 
-**Observação:**
-
+::: note
 As mensagens mágicas estão ativas apenas em texto Markdown. O recurso não se aplica a códigos ou comentários, pois aspas regulares são importantes.
+:::
 
 Para entender as aspas, é útil definir três termos:
 
@@ -54,9 +54,9 @@ Muitos autores escrevem em pelo menos duas línguas diferentes. Para esses usuá
 
 Para usá-lo, você precisa ativar a barra de status. A barra de status inclui um controle para Magic Quotes que mostra as aspas ativas no momento. Para trocá-los rapidamente, clique no controle e selecione seu idioma na lista.
 
-**Observação:**
-
-    A barra de status tem como objetivo alternar entre aspas rapidamente. Isso significa que você não pode alterar as aspas primárias e secundárias de forma independente.
+::: note
+A barra de status tem como objetivo alternar entre aspas rapidamente. Isso significa que você não pode alterar as aspas primárias e secundárias de forma independente.
+:::
 
 ### Transformando instruções mágicas em instruções regulares
 

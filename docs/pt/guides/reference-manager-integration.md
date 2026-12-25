@@ -2,11 +2,11 @@
 
 Neste guia, orientamos você na integração do Zettlr com o Zotero, um dos gerenciadores de referência mais usados. O objetivo deste guia é permitir que você cite nenhum Zettlr e que essas restrições sejam válidas corretamente sempre que você exportar um documento ou projeto.
 
-**Dica:**
-
-    Zettlr suporta diretamente JabRef, porque JabRef funciona em um banco de dados de instruções simples que você pode importar diretamente. O mesmo vale para as bibliotecas BibTeX e BibLaTeX, que são suportadas diretamente. Este guia se aplica apenas a aplicativos que usam formato de banco de dados, como o Zotero.
+::: tip
+Zettlr suporta diretamente JabRef, porque JabRef funciona em um banco de dados de instruções simples que você pode importar diretamente. O mesmo vale para as bibliotecas BibTeX e BibLaTeX, que são suportadas diretamente. Este guia se aplica apenas a aplicativos que usam formato de banco de dados, como o Zotero.
 
 Embora este guia seja direcionado especificamente ao Zotero, etapas semelhantes também se aplicam a qualquer outro gerenciador de referências. Essencialmente, o que você precisa fazer é encontrar uma maneira de exportar sua biblioteca de referência para um formato de arquivo que o Zettlr entenda.
+:::
 
 ## Etapa 1: Instale BetterBibTex
 
@@ -26,9 +26,9 @@ Na caixa de diálogo que aparece agora, selecione o formato “Better CSL JSON�
 
 A seguir, o Zotero solicitará um local para este arquivo. Recomendamos que você escolha uma pasta que seja fácil de localizar. Lembre-se da escolha que você fez.
 
-**Observação:**
-
-    Você também pode optar por exportar uma biblioteca como Better BibTeX ou Better BibLaTeX. Esses formatos também são suportados pelo Zettlr. CSL JSON é mais rápido e fácil de carregar, e é por isso que recomendamos este formato, a menos que você tenha um motivo para escolher BibTeX ou BibLaTeX (por exemplo, para suporte com Overleaf).
+::: note
+Você também pode optar por exportar uma biblioteca como Better BibTeX ou Better BibLaTeX. Esses formatos também são suportados pelo Zettlr. CSL JSON é mais rápido e fácil de carregar, e é por isso que recomendamos este formato, a menos que você tenha um motivo para escolher BibTeX ou BibLaTeX (por exemplo, para suporte com Overleaf).
+:::
 
 ## Etapa 3: carregue sua biblioteca
 

@@ -12,9 +12,9 @@ Esta seção fornece duas configurações centrais para verificação ortográfi
 
 Você pode ativar vários dicionários para escrever normalmente em vários idiomas.
 
-**Dica:**
-
-  O Zettlr verificará cada palavra em todos os dicionários ativos. Somente quando nenhum dicionário informar que uma palavra está correta ou Zettlr marcará como um erro ortográfico.
+::: tip
+O Zettlr verificará cada palavra em todos os dicionários ativos. Somente quando nenhum dicionário informar que uma palavra está correta ou Zettlr marcará como um erro ortográfico.
+:::
 
 Por padrão, o Zettlr vem com vários dicionários comuns:
 
@@ -22,9 +22,9 @@ Por padrão, o Zettlr vem com vários dicionários comuns:
 * Inglês (Reino Unido)
 * Inglês (EUA)
 * Espanhol (Espanha)
-*Francês
+* Francês
 * Holandês
-*Rússia
+* Rússia
 * Turco
 * Ucraniano
 
@@ -34,9 +34,9 @@ Você pode filtrar a lista de dicionários disponíveis escrevendo uma chave de 
 
 Assim que você ativar um dicionário com a caixa de seleção em sua linha, o Zettlr carregará o dicionário e obterá uma comparação de seus textos com ele.
 
-**Observação:**
-
-  Carregar um dicionário pode demorar um pouco. Especialmente os maiores podem fazer com que o aplicativo pare de responder por um breve período.
+::: note
+Carregar um dicionário pode demorar um pouco. Especialmente os maiores podem fazer com que o aplicativo pare de responder por um breve período.
+:::
 
 ## Desative a seleção ortográfica
 

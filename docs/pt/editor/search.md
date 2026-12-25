@@ -4,9 +4,9 @@ Você pode consultar rapidamente o conteúdo do seu documento atual enviado <kbd
 
 ![editor_search_panel.png](../img/editor_search_panel.png)
 
-**Dica:**
-
+::: tip
 Se você precisar pesquisar vários arquivos simultaneamente, use a [pesquisa de texto completo](../file-manager/search.md) global.
+:::
 
 ## Pesquisando termos
 
@@ -14,9 +14,9 @@ Para iniciar uma pesquisa, basta começar a digitar. O editor iniciará imediata
 
 Clique em “todos” para selecionar todas as correspondências de uma vez.
 
-**Observação:**
-
-    Há uma diferença entre “destacar” e “selecionar” os resultados da pesquisa. Por padrão, os resultados de sua pesquisa são apenas destacados, o que significa que o editor mostra onde eles estão. Mas se você começar a digitar, nada mudará. Porém, depois de selecionar um resultado, você o substituirá. Selecionar "todas" como correspondências significa efetivamente que você pode começar a escrever para substituir todas as correspondências ao mesmo tempo.
+::: note
+Há uma diferença entre “destacar” e “selecionar” os resultados da pesquisa. Por padrão, os resultados de sua pesquisa são apenas destacados, o que significa que o editor mostra onde eles estão. Mas se você começar a digitar, nada mudará. Porém, depois de selecionar um resultado, você o substituirá. Selecionar "todas" como correspondências significa efetivamente que você pode começar a escrever para substituir todas as correspondências ao mesmo tempo.
+:::
 
 Por padrão, a pesquisa não diferenciais de minúsculas (de modo que o termo “pesquisa” destaca qualquer ocorrência de “pesquisa”, “Pesquisa” ou “SeArCh”). Para garantir que corresponda apenas ao termo exato, ative “maiúsculas e minúsculas”.
 
@@ -36,9 +36,9 @@ A pesquisa do editor oferece suporte à sintaxe de expressão JavaScript regular
 
 Para fazer o editor interpretar sua consulta não literalmente, mas como uma expressão regular, marque a caixa de seleção “regexp”. Agora, ele executará a correspondência regular de padrões em vez da correspondência exata. Isso significa que, ao pesquisar ocorrências de indivíduos, você pode pesquisar padrões (por exemplo, você pode pesquisar quatro dígitos ao longo de anos de indivíduos).
 
-**Aviso:**
-
+::: info
 Se você já está familiarizado com expressões regulares JavaScript, deve saber que elas geralmente são escritas entre barras, por exemplo: `/\d{4}/`. Para usar a pesquisa de expressões regulares no editor, deixe essas barras, caso contrário você produzirá resultados inesperados.
+:::
 
 Alguns exemplos de expressões regulares para você ter uma ideia de como funcionam:
 

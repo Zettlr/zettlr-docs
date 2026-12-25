@@ -4,9 +4,9 @@ O preenchimento automático ajuda a completar vários trechos de texto, pesquisa
 
 Normalmente, você aciona o preenchimento automático com um caractere especial em uma posição válida. Esses caracteres são curtos para os tipos de preenchimento automático suportados pelo Zettlr, como restrições, tags, snippets ou blocos de código. Uma “posição válida” geralmente significa que o caractere precisa ser precedido de espaço em branco ou inserido no início de uma linha.
 
-**Dica:**
-
-    Como nem sempre deseja inserir um preenchimento automático, você precisa aceitar uma sugestão de preenchimento automático nela clicando ou pressionando <kbd>Tab</kbd>. Pressionar a tecla <kbd>Enter</kbd> abortará o processo de inserção. Isso evita preenchimentos automáticos acidentais.
+::: tip
+Como nem sempre deseja inserir um preenchimento automático, você precisa aceitar uma sugestão de preenchimento automático nela clicando ou pressionando <kbd>Tab</kbd>. Pressionar a tecla <kbd>Enter</kbd> abortará o processo de inserção. Isso evita preenchimentos automáticos acidentais.
+:::
 
 ## Preenchimento automático de tags
 
@@ -16,17 +16,17 @@ Zettlr pode preencher automaticamente tags ou palavras-chave para você. Para is
 
 Ao fazer perguntas, o preenchimento automático ajuda a identificar a chave da citação correta. Para iniciar um preenchimento automático de citação, insira o caractere `@`. Comece a escrever partes da chave de citação, nomes dos autores ou partes do título do trabalho a ser citado. Depois de identificar a chave de citação, aceite a sugestão com <kbd>Tab</kbd>.
 
-**Dica:**
-
-    Nas configurações de citação, você pode determinar como o Zettlr preencherá automaticamente a citação. Existem três estilos disponíveis, e o Zettlr adicionará quaisquer caracteres específicos necessários, conforme necessário, e posicionará o cursor de acordo.
+::: tip
+Nas configurações de citação, você pode determinar como o Zettlr preencherá automaticamente a citação. Existem três estilos disponíveis, e o Zettlr adicionará quaisquer caracteres específicos necessários, conforme necessário, e posicionará o cursor de acordo.
+:::
 
 ## Preenchimento automático de snippets
 
 Para inserir trechos, insira dois pontos (`:`). Isso oferecerá trechos disponíveis para você escolher.
 
-**Observação:**
-
-    O personagem também permite inserir Emojis, caso você tenha ativado esta configuração.
+::: note
+O personagem também permite inserir Emojis, caso você tenha ativado esta configuração.
+:::
 
 ## Preenchimento automático de emojis
 
@@ -34,9 +34,9 @@ Zettlr permite inserir emojis com base em valores de string (por exemplo, `:joy:
 
 Ao pesquisar um emoji, você pode digitar várias semelhanças para o personagem.
 
-**Observação:**
-
-    O preenchimento automático de um emoji inserirá o símbolo Unicode real do emoji, não sua representação de string.
+::: note
+O preenchimento automático de um emoji inserirá o símbolo Unicode real do emoji, não sua representação de string.
+:::
 
 ## Blocos de código
 

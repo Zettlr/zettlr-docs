@@ -38,9 +38,9 @@ Resultado:
 |----------|----------|
 | Célula B:A | Célula B:B |
 
-**Observação:**
-
+::: note
 A sintaxe completa para tabelas de notas pode ser encontrada no [manual Pandoc](https://pandoc.org/MANUAL.html#extension-grid_tables). A sintaxe para tabelas de tubos está localizada [aqui](https://pandoc.org/MANUAL.html#extension-pipe_tables).
+:::
 
 Especifique o alinhamento das colunas da tabela com dois pontos (`:`). Dois pontos à esquerda ou nenhum especificam o alinhamento à esquerda padrão, enquanto dois pontos à direita especificam o alinhamento à direita e dois dois pontos especificam o alinhamento centralizado:
 
@@ -93,9 +93,9 @@ Com o editor de tabelas, a tabela mencionada acima fica assim:
 
 ![Uma tabela exibida pelo editor de tabelas](../img/zettlr_table.png)
 
-**Observação:**
-
-    Devido à complexidade das tabelas de grau e, especialmente, à capacidade de produção de layouts muito complexos, o editor de tabelas oferece suporte apenas a tabelas de tubos.
+::: note
+Devido à complexidade das tabelas de grau e, especialmente, à capacidade de produção de layouts muito complexos, o editor de tabelas oferece suporte apenas a tabelas de tubos.
+:::
 
 ### Editando Tabelas
 
