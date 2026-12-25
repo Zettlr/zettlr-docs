@@ -55,7 +55,7 @@ A lista de arquivos basicamente **exibe esta mesma estrutura, mas como uma lista
 
 ::: file-tree
 * Artigos
-*Trabalho do primeiro semestre
+* Trabalho do primeiro semestre
 * Introdução.md
 * Plano de fundo.md
 * Resultados.md
@@ -93,13 +93,13 @@ Se agora você quiser exibir **todos** seus documentos, você pode **manter os b
 
 ::: file-tree
 * Artigos
-*Trabalho do primeiro semestre
+* Trabalho do primeiro semestre
 * Introdução.md
 * Plano de fundo.md
 * Resultados.md
 * Conclusão.md
 * Notas.md
-*Trabalho do segundo semestre
+* Trabalho do segundo semestre
 * Notas.md
 * Trabalho de terceiro semestre
 * Notas.md
