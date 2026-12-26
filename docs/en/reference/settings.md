@@ -120,7 +120,7 @@ Check Markdown for style issues
 
 Table Editor
 
-: Turn on to render Markdown tables using actual table elements. This setting is also controled by the rendering mode (tables will not be rendered if you switch to “raw”).
+: Turn on to render Markdown tables using actual table elements. This setting is also controlled by the rendering mode (tables will not be rendered if you switch to “raw”).
 
 Distraction-free mode
 

@@ -10,7 +10,7 @@ Zettlr uses code signing as recommended by both Microsoft and Apple to ensure th
 
 ## I cannot dismiss the security warning on Windows and therefore cannot install the app!
 
-In many companies the IT department puts restrictions in place so that you cannot dismiss a security warning on your own and therefore cannot install the app. If you work in such a restricted environment, it may be best to just talk to your IT department and ask them to whitelist Zettlr so that you (or your admins) can install the app. If they have questions regarding the origins and/or trustworthyness, it may be best to point them [to Zettlr's GitHub repository](https://github.com/Zettlr/Zettlr).
+In many companies the IT department puts restrictions in place so that you cannot dismiss a security warning on your own and therefore cannot install the app. If you work in such a restricted environment, it may be best to just talk to your IT department and ask them to whitelist Zettlr so that you (or your admins) can install the app. If they have questions regarding the origins and/or trustworthiness, it may be best to point them [to Zettlr's GitHub repository](https://github.com/Zettlr/Zettlr).
 
 ## macOS asks me whether I want to install "XCode Commandline tools" when I start Zettlr
 

@@ -184,7 +184,7 @@ $0
 
 When you use Zettlr to create presentation slides with reveal.js or LaTeX Beamer, you may find the need to insert content side-by-side instead of below one another. To create such two-column layouts, you can use Pandoc’s native divs, which will be correctly interpreted when you export the slides.
 
-However, the syntax is very complex, and typing it out correctly every time can be cumbersome. The following snippet inserts the correct syntax for two columns, and then allows you to insert first the content in the forst column, then the content in the second one. This example can easily be expanded upon to incorporate three or more columns.
+However, the syntax is very complex, and typing it out correctly every time can be cumbersome. The following snippet inserts the correct syntax for two columns, and then allows you to insert first the content in the first column, then the content in the second one. This example can easily be expanded upon to incorporate three or more columns.
 
 ```
 ::: {.columns .onlytextwidth align=center}
