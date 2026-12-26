@@ -6,9 +6,9 @@ A barra de status é um componente que exibe informações contextuais do docume
 
 Para ativar a barra de status, vá para preferências → “Aparência” → “Barra de status”. A barra de status está disponível em todos os documentos de texto editáveis, incluindo Markdown, LaTeX e vários editores de código no aplicativo.
 
-**Observação:**
-
-    A quantidade de itens disponíveis na barra de status varia de acordo com o tipo de arquivo e depende do contexto.
+::: note
+A quantidade de itens disponíveis na barra de status varia de acordo com o tipo de arquivo e depende do contexto.
+:::
 
 ## Visão geral
 
@@ -24,9 +24,9 @@ Magic Quotes é uma configuração que controla quais aspas o editor deve inseri
 
 O controle da barra de status para suas Citações Mágicas não é tão flexível quanto à configuração de preferências, pois só permite selecionar símbolos de cotação predefinidos, mas permite alterá-los rapidamente durante uma sessão de escrita.
 
-**Observação:**
-
-    Dependendo do idioma selecionado, o menu de contexto terá mais de uma entrada marcada. Muitos países utilizam o mesmo conjunto de cotações primárias e secundárias.
+::: note
+Dependendo do idioma selecionado, o menu de contexto terá mais de uma entrada marcada. Muitos países utilizam o mesmo conjunto de cotações primárias e secundárias.
+:::
 
 Exibições
 

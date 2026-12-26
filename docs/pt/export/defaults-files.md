@@ -4,9 +4,9 @@ Arquivos padrão (que também chamamos de “perfis”) são uma forma de defini
 
 Você pode visualizar e modificar todos os arquivos padrão no [gerenciador de ativos](./assets-manager.md).
 
-**Dica:**
-
-    Os perfis padrão do Zettlr funcionam imediatamente e devem ser suficientes para a maioria dos casos de uso. Se você sentir necessidade de editá-los, exporte um arquivo de teste várias vezes antes de terminar.
+::: tip
+Os perfis padrão do Zettlr funcionam imediatamente e devem ser suficientes para a maioria dos casos de uso. Se você sentir necessidade de editá-los, exporte um arquivo de teste várias vezes antes de terminar.
+:::
 
 ## O que são arquivos padrão?
 
@@ -18,9 +18,9 @@ Sempre que você renomear um perfil protegido, o Zettlr irá recriá-lo imediata
 
 Além desses arquivos protegidos, você pode adicionar quantos perfis adicionais desejar. Dê-lhes nomes notáveis ​​para que você possa encontrá-los na lista suspensa de formatos de exportação mais tarde.
 
-**Observação:**
-
+::: note
 A documentação completa sobre o que você pode fazer com arquivos padrão pode ser encontrada no [manual Pandoc](https://pandoc.org/MANUAL.html#default-files). -se de consultar esse manual ao editar arquivos padrão.
+:::
 
 ## Requisitos para arquivos padrão
 
@@ -32,9 +32,9 @@ Se a propriedade `writer` for um gravador compatível com Markdown, isso signifi
 
 Se essas propriedades estiverem faltando, o Zettlr indicará que o perfil é inválido e você precisará corrigi-lo antes de poder usá-lo.
 
-**Observação:**
-
-    Zettlr inclui um linter que verifica se há erros nos perfis. Quando você salva um perfil e o Zettlr não recupera, isso geralmente significa que o arquivo pode ser usado. No entanto, o Zettlr não pode verificar se, por exemplo, todos os seus caminhos estão corretos, portanto, esta é apenas uma condição e não suficiente para a integridade de um perfil.
+::: note
+Zettlr inclui um linter que verifica se há erros nos perfis. Quando você salva um perfil e o Zettlr não recupera, isso geralmente significa que o arquivo pode ser usado. No entanto, o Zettlr não pode verificar se, por exemplo, todos os seus caminhos estão corretos, portanto, esta é apenas uma condição e não suficiente para a integridade de um perfil.
+:::
 
 Pandoc suporta extensões Markdown (ou seja, para definições inteligentes, emojis, etc.). Eles são especificados adicionando-os após as propriedades `reader` ou `writer` usando sinais `+`. Se precisar de extensões para o leitor Markdown padrão, você pode adicionar as propriedades `reader` ou `writer`. Da mesma forma, se uma extensão estiver habilitada por padrão, você pode usar um sinal `-` para desativá-la.
 
@@ -56,6 +56,6 @@ Por último, Pandoc analisará o(s) assunto(s) YAML do(s) arquivo(s) que você e
 
 **Exemplo**: Suponhamos que você tenha definido um `title` para todas as suas exportações do Word no arquivo padrão do gravador `docx`. Caso você não utilize nenhuma matéria frontal, esta variável será utilizada para todos e qualquer exportação para Word. Mas se você especificar a propriedade `title` dentro de um YAML frontal, este arquivo – quando exportado para Word – terá seu próprio conjunto de títulos.
 
-**Dica:**
-
+::: tip
 Um caso de uso comum para definir variáveis​​dentro de um arquivo padrão que você também pode definir no nível de frontmatters YAML seria a propriedade `lang`. Por padrão, o Pandoc define o idioma de cada importação e de cada exportação como `en-US`, gerando delimitadores de números e aspas norte-americanos. Se você exporta regularmente para, além, francês, pode fazer sentido definir a propriedade `lang` diretamente em seus arquivos padrão para `fr` para que os arquivos sejam exportados usando esse código de idioma por padrão. Então você ainda pode substituir a propriedade por algo diferente em arquivos individuais, definindo a variável frontmatter YAML correspondente.
+:::

@@ -10,19 +10,19 @@ Como os projetos são basicamente apenas pastas, iniciar um novo projeto é tão
 
 Digamos que você queira começar um novo artigo e dar-lhe um nome preliminar, vamos “Vote Deserção”. Então você poderia criar uma pasta e dar esse nome a ela.
 
-**Dica:**
-
+::: info
 Os exemplos nesta seção não são arbitrários: Eles foram retirados do projeto de doutorado do mantenedor, Hendrik Erz. Portanto, eles dão uma ideia de como esse recurso pode ser usado no mundo real.
+:::
 
 Então, você pode começar a criar arquivos nesta pasta. Para um artigo normal, você pode querer criar um arquivo para cada seção do artigo, bem como um arquivo geral de “Notas” para anotar algumas idéias:
 
-*Introdução
+* Introdução
 * Plano de fundo
 * Dados e Métodos
 * Resultados
 * Discussão
-*Conclusão
-*Notas
+* Conclusão
+* Notas
 
 ## Ativando o recurso Projetos
 
@@ -48,9 +48,9 @@ A primeira guia, “Geral”, mostra duas configurações. Na parte superior voc
 
 ![project_settings_general.png](../img/project_settings_general.png)
 
-**Observação:**
-
+::: note
 O "Título do Projeto" cumpre essencialmente a mesma função que a propriedade YAML frontmatter `title`. Se você definir um `title` manualmente em algum lugar dos arquivos do seu projeto, isso deverá substituí-lo.
+:::
 
 Abaixo do título, você verá uma longa lista com todos os seus perfis de exportação. Isso permite determinar os formatos de exportação para os quais seu projeto deve ser exportado. Você pode selecionar quantos quiser e o Zettlr exportará todos eles de uma vez.
 
@@ -74,9 +74,9 @@ Para adicionar um arquivo ao seu projeto, clique no ícone “+” próximo ao s
 
 Para ajustar a ordem dos arquivos, use os botões de seta para mover os arquivos para cima ou para baixo.
 
-**Dica:**
-
-    Esta configuração também influencia a exibição do seu projeto no gerenciador de arquivos. Assim que você modificar a lista de arquivos incluídos, o gerenciador de arquivos exibirá esses arquivos também no topo da pasta do seu projeto. Todos os outros arquivos e pastas ainda obedecerão à ordem de classificação definida, mas os arquivos do projeto substituirão essa configuração e serão listados diretamente abaixo do nome da pasta, na ordem definida aqui.
+::: tip
+Esta configuração também influencia a exibição do seu projeto no gerenciador de arquivos. Assim que você modificar a lista de arquivos incluídos, o gerenciador de arquivos exibirá esses arquivos também no topo da pasta do seu projeto. Todos os outros arquivos e pastas ainda obedecerão à ordem de classificação definida, mas os arquivos do projeto substituirão essa configuração e serão listados diretamente abaixo do nome da pasta, na ordem definida aqui.
+:::
 
 A captura de tela a seguir destaca o que isso significa: À esquerda você pode ver a caixa de diálogo de configurações do projeto e quais arquivos estão incluídos na exportação.
 
@@ -105,14 +105,14 @@ Durante cada exportação de projeto, o Zettlr seguirá o mesmo processo de expo
 5. Os arquivos exportados serão sempre colocados no “diretório atual”, independentemente de suas configurações.
 6. Os arquivos não serão abertos automaticamente após uma exportação bem sucedida.
 
-**Aviso:**
-
-    Se você adicionar, renomear ou remover arquivos enquanto estiver trabalhando no projeto, a lista de arquivos incluídos ficará desatualizada. 
-    
-    O Zettlr não observa automaticamente se você faz seu projeto e ajusta a lista de arquivos incluídos. Ele verifica apenas a existência de arquivos incluídos quando você exporta. Se você detectar que um arquivo que você selecionou para inclusão não existe mais, ele avisará para que você possa verificar a lista de arquivos.
-    
-    Da mesma forma, você precisa se lembrar de adicionar manualmente qualquer arquivo adicional que você criar e desejar incluir na exportação nas propriedades do projeto.
+::: warning
+Se você adicionar, renomear ou remover arquivos enquanto estiver trabalhando no projeto, a lista de arquivos incluídos ficará desatualizada.O Zettlr não observa automaticamente se você faz seu projeto e ajusta a lista de arquivos incluídos. Ele verifica apenas a existência de arquivos incluídos quando você exporta. Se você detectar que um arquivo que você selecionou para inclusão não existe mais, ele avisará para que você possa verificar a lista de arquivos. Da mesma forma, você precisa se lembrar de adicionar manualmente qualquer arquivo adicional que você criar e desejar incluir na exportação nas propriedades do projeto.
+:::
 
 ## Removendo Projetos
 
-Para remover um projeto, simplesmente desmarque a opção de projeto nas propriedades do diretório. Observe que isso removerá imediatamente as configurações do projeto e é uma ação irreversível. Se você optar por reativar o recurso do projeto, terá que reaplicar todas as configurações.
+Para remover um projeto, simplesmente desmarque a opção de projeto nas propriedades do diretório. 
+
+::: caution
+Observe que isso removerá imediatamente as configurações do projeto e é uma ação irreversível. Se você optar por reativar o recurso do projeto, terá que reaplicar todas as configurações.
+:::

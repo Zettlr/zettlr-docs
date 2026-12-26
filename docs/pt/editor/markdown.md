@@ -6,15 +6,15 @@ Esta seção é uma continuação do guia do usuário iniciante. Ele contém uma
 
 Markdown é uma linguagem de marcação muito simples que usa símbolos de formatação para formatar texto ao clicar em uma barra de ferramentas de formatação. Você já conhece muitas das convenções do Markdown. Por exemplo, para enfatizar o texto, basta cercá-lo com os símbolos `*` ou `_`. Na verdade, muitos aplicativos que você já conhece usam Markdown, como Slack, Discord, Microsoft Teams e muito mais.
 
-**Observação:**
+::: note
+Apesar de sua simplicidade, o Markdown contém todas as convenções de formatação permitidas para escrever artigos de pesquisa completos. E, caso você perca alguma coisa, você sempre pode inserir alguns comandos LaTeX ou tags HTML.
 
-    Apesar de sua simplicidade, o Markdown contém todas as convenções de formatação permitidas para escrever artigos de pesquisa completos. E, caso você perca alguma coisa, você sempre pode inserir alguns comandos LaTeX ou tags HTML.
+Os dois principais benefícios do Markdown são que você pode formatar todo o documento sem usar o mouse ou trackpad e separar o conteúdo do layout.
+:::
 
-    Os dois principais benefícios do Markdown são que você pode formatar todo o documento sem usar o mouse ou trackpad e separar o conteúdo do layout.
-
-**Observação:**
-
+::: note
 Para saber como personalizar a aparência de seus documentos depois de exportá-los, acesse a documentação dos [arquivos padrão](../export/defaults-files.md).
+:::
 
 ## Formatação de redução
 
@@ -43,9 +43,9 @@ Para formatar documentos Markdown, existem algumas regras básicas de formataç�
 | Linha horizontal | `***` ou `---` | <hr> |
 | Citação em bloco | `> Some quote` | &nbsp;&nbsp;&nbsp;&nbsp;*Algumas nacionais* |
 
-**Observação:**
-
-    Esta lista não é exaustiva. Existem mais alguns símbolos de formatação que podem ser habilitados com extensões ou que serão inseridos posteriormente nestes documentos, por exemplo, especificações.
+::: note
+Esta lista não é exaustiva. Existem mais alguns símbolos de formatação que podem ser habilitados com extensões ou que serão inseridos posteriormente nestes documentos, por exemplo, especificações.
+:::
 
 Se você quiser aprender ainda mais sobre Markdown, existem muitos recursos bons por aí. Um bom começo é o guia Markdown sobre [Aprenda X em Y minutos](https://learnxinyminutes.com/docs/markdown/).
 
@@ -55,9 +55,9 @@ O Zettlr oferece uma variedade de atalhos de teclado que tornam a escrita do Mar
 
 Você pode pensar nos atalhos do teclado do Zettlr como divididos em dois grupos lógicos. O primeiro grupo contém **atalhos comuns** que a maioria dos outros aplicativos também incorporam — ele segue convenções como usar <kbd>Cmd/Ctrl</kbd>+<kbd>B</kbd> para deixar o texto em preto. O segundo grupo, entretanto, vem de **escrever código** — ele permite que você mova e mova seu texto com muito mais eficiência do que a maioria dos erros de texto.
 
-**Observação:**
-
+::: note
 Nesta documentação, você verá frequentemente a "chave" <kbd>Cmd/Ctrl</kbd>. Com isso queremos dizer que você precisará pressionar a tecla Command no macOS e a tecla Control caso contrário.
+:::
 
 * <kbd>Cmd/Ctrl</kbd>+<kbd>B</kbd>: Deixa o texto **negrito**
 * <kbd>Cmd/Ctrl</kbd>+<kbd>I</kbd>: _Enfatizar_ texto
@@ -82,9 +82,9 @@ Nesta documentação, você verá frequentemente a "chave" <kbd>Cmd/Ctrl</kbd>. 
 * <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>: ocorrência anterior
 * <kbd>Cmd/Ctrl</kbd>+<kbd>D</kbd>: Selecione a próxima ocorrência
 
-**Observação:**
-
-    Zettlr também oferece dois modos de escrita avançados: Emacs e Vim. Sempre que você ativar um desses modos, eles mudarão muitas sugestões de teclas e oferecerão novas. Essas configurações são recomendadas apenas para usuários avançados.
+::: note
+Zettlr também oferece dois modos de escrita avançados: Emacs e Vim. Sempre que você ativar um desses modos, eles mudarão muitas sugestões de teclas e oferecerão novas. Essas configurações são recomendadas apenas para usuários avançados.
+:::
 
 ## Edição com vários cursores
 
@@ -108,9 +108,9 @@ Zettlr suporta um dos dialetos mais abrangentes e abrangentes: Pandoc Markdown. 
 * Citações e referências cruzadas
 * … e mais
 
-**Aviso:**
-
-    Embora os dialetos Markdown sejam, em sua maioria, compatíveis entre si, nem sempre é esse o caso. Alguns dialetos podem, por exemplo, não suportar a sintaxe de citação ou usar uma maneira predominantemente diferente de criar tabelas. Se você deseja escrever Markdown para um sistema específico, certifique-se sempre de verificar quais elementos esse sistema suporta.
+::: danger
+Embora os dialetos Markdown sejam, em sua maioria, compatíveis entre si, nem sempre é esse o caso. Alguns dialetos podem, por exemplo, não suportar a sintaxe de citação ou usar uma maneira predominantemente diferente de criar tabelas. Se você deseja escrever Markdown para um sistema específico, certifique-se sempre de verificar quais elementos esse sistema suporta.
+:::
 
 ## Elementos especiais no Zettlr Markdown
 
@@ -130,9 +130,9 @@ This is some text.[^1]
 
 Em vez de números, você também pode usar letras e palavras, por exemplo, `[^a custom label]`. No entanto, Zettlr assume que, na maioria das vezes, você deseja rótulos numéricos simples para notas de rodapé. Portanto, quando você segue um esquema simples de numeração de notas de rodapé, o Zettlr garantirá automaticamente que todas as suas notas de rodapé permaneçam numeradas corretamente.
 
-**Dica:**
-
-    Independentemente do sistema de rotulagem escolhido para suas notas de rodapé, a única parte importante é que cada etiqueta deve ser única. Sempre que você exportar seus arquivos, as notas de rodapé serão numeradas corretamente em ordem crescente, independentemente da aparência de seus rótulos.
+::: tip
+Independentemente do sistema de rotulagem escolhido para suas notas de rodapé, a única parte importante é que cada etiqueta deve ser única. Sempre que você exportar seus arquivos, as notas de rodapé serão numeradas corretamente em ordem crescente, independentemente da aparência de seus rótulos.
+:::
 
 Você também pode definir notas de rodapé inline, se não quiser criar dois elementos. Para fazer isso, você colocaria o símbolo circunflexo (`^`) na frente do colchete:
 

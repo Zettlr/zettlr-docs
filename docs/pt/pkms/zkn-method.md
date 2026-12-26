@@ -32,9 +32,9 @@ Este padrão de ID será usado para novos nomes de arquivos, embora você possa 
 
 Se você gosta de dar nomes descritivos aos seus arquivos, mas ainda deseja adicionar IDs a eles, demonstre-se de que seu arquivo esteja em foco e pressione <kbd>Cmd/Ctrl</kbd>+<kbd>L</kbd> para gerar um novo ID e insira-o na posição do cursor.
 
-**Dica:**
-
+::: tip
 Zettlr reconhece IDs (usando o padrão de ID nas preferências) tanto no nome do arquivo quanto no conteúdo do arquivo. O primeiro ID encontrado terá precedência. Você também pode gerar IDs ao usar snippets usando a variável `$ZKN_ID`.
+:::
 
 ## Vinculando arquivos
 
@@ -60,9 +60,9 @@ Zettlr oferece suporte a títulos de links para esses links internos. Eles são 
 
 ![preferences_internal_links.png](../img/preferences_internal_links.png)
 
-**Dica:**
-
-    A maioria dos sistemas que suportam links internos segue a sintaxe comum do link primeiro. Apenas alguns sistemas implementaram uma sintaxe de título primeiro. Se você não sabe como usar, mantenha a configuração na sintaxe recomendada do link-first.
+::: tip
+A maioria dos sistemas que suportam links internos segue a sintaxe comum do link primeiro. Apenas alguns sistemas implementaram uma sintaxe de título primeiro. Se você não sabe como usar, mantenha a configuração na sintaxe recomendada do link-first.
+:::
 
 As duas configurações adicionais ajudarão você a determinar como o Zettlr preencherá automaticamente seus links. A configuração “Sempre usar o título do arquivo como rótulo para links internos” significa que o Zettlr preencherá automaticamente um link interno para `[[filename|file title]]` quando você aceitar uma sugestão. Caso contrário, não adicionará um título e será preenchido apenas em `[[filename]]`.
 

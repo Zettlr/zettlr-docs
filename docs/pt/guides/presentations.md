@@ -57,6 +57,6 @@ Para conseguir isso você pode usar duas variáveis ​​no perfil:
 1. Defina `standalone: true` para garantir que o arquivo resultante será um arquivo HTML adequado
 2. Defina `embed-resources: true` para garantir que imagens, JavaScript e estilos sejam incluídos no arquivo resultante e, portanto, movam-se junto com o arquivo de apresentação.
 
-**Observação:**
-
-    A incorporação de imagens pode aumentar o tamanho da apresentação em uma grande margem. Cada imagem incluída no arquivo aumentou de tamanho em aproximadamente 30%. Em outras palavras, uma apresentação que inclui uma imagem de 1 MB aumentada de tamanho em 1,3 MB.
+::: note
+A incorporação de imagens pode aumentar o tamanho da apresentação em uma grande margem. Cada imagem incluída no arquivo aumentou de tamanho em aproximadamente 30%. Em outras palavras, uma apresentação que inclui uma imagem de 1 MB aumentada de tamanho em 1,3 MB.
+:::

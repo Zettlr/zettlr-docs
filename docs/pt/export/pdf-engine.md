@@ -23,9 +23,9 @@ Isso instrui o Pandoc, ao usar este perfil, a converter um documento Markdown em
 
 No momento em que este artigo foi escrito (janeiro de 2026), Pandoc suportava os seguintes mecanismos de PDF: `pdflatex`, `lualatex`, `xelatex`, `latexmk`, `tectonic`, `wkhtmltopdf`, `weasyprint`, `pagedjs-cli`, `prince`, `context`, `groff`, `pdfroff` e `typst`.
 
-**Aviso:**
-
-    Como todos esses mecanismos são programas externos, você precisa ter o mecanismo de sua escolha instalado em seu computador. Consulte a documentação correspondente para ver como ficam-los. Se você selecionar um mecanismo que não está instalado, o Zettlr mostrará uma mensagem de erro.
+::: warning
+Como todos esses mecanismos são programas externos, você precisa ter o mecanismo de sua escolha instalado em seu computador. Consulte a documentação correspondente para ver como ficam-los. Se você selecionar um mecanismo que não está instalado, o Zettlr mostrará uma mensagem de erro.
+:::
 
 Você pode alterar o mecanismo PDF diretamente no perfil XeLaTeX PDF. No entanto, não recomendamos fazer isso, pois isso causará confusão se o perfil chamado “XeLaTeX PDF” exigido repentinamente, além da instalação do Typst.
 

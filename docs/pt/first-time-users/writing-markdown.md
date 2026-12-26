@@ -23,12 +23,12 @@ or even more complex elements like blockquotes and lists:
 
 Como você notará, este texto é fácil de ler – mesmo em sua forma “bruta” – e fácil de escrever. É por isso que muitos softwares que você usa todos os dias oferecem suporte a isso. Por exemplo, você pode usar Markdown em…
 
-*…Discordar mensagens
-*…WhatsApp
-*…muitos fóruns
-*… GitHub
-*…Folga
-*… e muito mais.
+* …Discordar mensagens
+* …WhatsApp
+* …muitos fóruns
+* … GitHub
+* …Folga
+* … e muito mais.
 
 Para começar rapidamente a usar a sintaxe do Markdown, recomendamos fortemente o guia de [Aprenda X em Y Minutos](https://learnxinyminutes.com/markdown/). O guia está disponível em vários idiomas e tudo o que você vê lá é compatível com Zettlr. Se você quiser se acostumar a escrever Markdown limpo e inequívoco, [veja as especificações do CommonMark](https://spec.commonmark.org/current/). Além disso, há um [livro sobre a sintaxe Markdown com sabor do GitHub](https://gitbookio.gitbooks.io/markdown/content/).  Para aqueles envolvidos na escrita acadêmica, vale a pena ler a [seção do manual Pandoc sobre seu Markdown estendido](https://pandoc.org/MANUAL.html#pandocs-markdown).
 
@@ -52,9 +52,8 @@ Aqui está uma lista de alguns atalhos comuns e como eles funcionam no Zettlr:
 
 Existem muitos outros atalhos disponíveis. Você pode encontrar tudo na [página de referência correspondente](../reference/keyboard-shortcuts.md).
 
-**Observação:**
-
-Quando digitamos <kbd>Cmd/Ctrl</kbd>, queremos dizer "pressione a tecla Command se estiver usando um Mac, e a tecla Control, se estiver usando um computador Windows ou Linux".
+> [!tip]
+>Quando digitamos <kbd>Cmd/Ctrl</kbd>, queremos dizer "pressione a tecla Command se estiver usando um Mac, e a tecla Control, se estiver usando um computador Windows ou Linux".
 
 ## Mais sobre como escrever Markdown
 

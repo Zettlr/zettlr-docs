@@ -48,10 +48,10 @@ O Zettlr também garantirá que, se você inserir notas de rodapé entre duas no
 
 No entanto, você não precisa usar números. O único requisito difícil para um rótulo de nota de rodapé é que ele seja único. Isso significa que você também pode fornecer palavras-chave às suas notas de rodapé. O Zettlr deixará essas notas de rodapé não numéricas de lado quando você inserir uma nova nota de rodapé numérica com o atalho.
 
-**Observação:**
+::: note
+Sempre que você exportar seu(s) documento(s), independentemente das notas de rodapé, use caracteres ou rótulos numéricos, essas notas de rodapé serão exportadas usando rótulos numéricos.
+:::
 
-    Sempre que você exportar seu(s) documento(s), independentemente das notas de rodapé, use caracteres ou rótulos numéricos, essas notas de rodapé serão exportadas usando rótulos numéricos.
-
-**Aviso:**
-
+::: danger
 Especialmente para projetos onde você tem vários documentos independentes que são exportados juntos, você acabará em uma situação em que os rótulos das notas de rodapé serão duplicados após a concatenação dos documentos. Pandoc suporta uma opção chamada `file-scope` que garante que todas as notas de rodapé sejam exclusivas antes que os documentos sejam concatenados.
+:::

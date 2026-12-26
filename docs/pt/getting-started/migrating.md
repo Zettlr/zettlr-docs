@@ -49,11 +49,11 @@ Em sua nova máquina, instale o Zettlr e execute-o. Isso criará o diretório de
 
 Depois de sair do aplicativo, copie todos os backups de configurações do aplicativo que deseja manter a instalação antiga para o novo diretório de configuração (consulte as orientações acima sobre como determinar o caminho de dados do aplicativo correto para seu sistema operacional). Se a pergunta não houver problema em substituir os arquivos existentes, você pode confirmar. Agora você copiou as configurações do aplicativo do seu computador antigo.
 
-**Observação:**
+::: note Note of Reassurance
+O backup que você fez de `config.json` contém a localização de vários espaços de trabalho e notas em seu computador *antigo*. Ao reiniciar uma nova instalação do Zettlr após adicionar o backup do seu arquivo `config.json` antigo, ele removerá automaticamente os caminhos para os espaços de trabalho de sua configuração antiga, uma vez que eles não são mais válidos. 
 
-"Nota de esclarecimento"
-
-O backup que você fez de `config.json` contém a localização de vários espaços de trabalho e notas em seu computador *antigo*. Ao reiniciar uma nova instalação do Zettlr após adicionar o backup do seu arquivo `config.json` antigo, ele removerá automaticamente os caminhos para os espaços de trabalho de sua configuração antiga, uma vez que eles não são mais válidos. Ao mesmo tempo, se você adicionar espaços de trabalho ou notas à nova instalação do Zettlr antes de restaurar o arquivo de backup `config.json`, o Zettlr esquecerá a localização dessas pastas e arquivos. Resumindo, não se preocupe quando for saudado com uma janela vazia. Suas e notas de trabalho serão restauradas assim que você reabrir na próxima etapa.
+Ao mesmo tempo, se você adicionar espaços de trabalho ou notas à nova instalação do Zettlr antes de restaurar o arquivo de backup `config.json`, o Zettlr esquecerá a localização dessas pastas e arquivos. Resumindo, não se preocupe quando for saudado com uma janela vazia. Suas e notas de trabalho serão restauradas assim que você reabrir na próxima etapa.
+:::
 
 ## Migre os espaços de trabalho que contêm suas notas para a nova máquina
 
@@ -61,9 +61,9 @@ Se o Zettlr ainda estiver fechado em sua nova máquina, comece agora. Como os es
 
 Depois de colocar os backups em sua nova máquina, você pode adicionar cada um dos espaços de trabalho - e os arquivos dentro deles - à sua nova instalação do Zettlr simplesmente acessando a opção de menu `File > Open Workspace …` e selecionando a pasta do espaço de trabalho (ou `File > Open` se precisar importar uma nota individual que não faz parte de um espaço de trabalho). Observe que este é o mesmo processo que você usaria se estivesse adicionando qualquer outra pasta ao Zettlr. A pasta do espaço de trabalho, incluindo as notas que ela contém, será preenchida em sua nova instalação do Zettlr. As conexões entre as notas também serão mantidas, embora se você tiver links para notas que residem em espaços de trabalho diferentes, você terá que se certificar de que também abriu essas pastas de espaço de trabalho e seu conteúdo na nova instalação do Zettlr.
 
-**Observação:**
-
-    Especialmente quando suas lacunas de trabalho estão crescendo, abrir pela primeira vez pode levar algum tempo, pois o Zettlr examinará cada arquivo e extrairá algumas informações primeiro. Essas informações são então armazenadas em cache, para que os espaços de trabalho abram muito mais rápido na próxima vez que você iniciar o Zettlr. Se um espaço de trabalho demorar algum tempo até aparecer, não entre em pânico!
+::: note
+Especialmente quando suas lacunas de trabalho estão crescendo, abrir pela primeira vez pode levar algum tempo, pois o Zettlr examinará cada arquivo e extrairá algumas informações primeiro. Essas informações são então armazenadas em cache, para que os espaços de trabalho abram muito mais rápido na próxima vez que você iniciar o Zettlr. Se um espaço de trabalho demorar algum tempo até aparecer, não entre em pânico!
+:::
 
 ## Reconecte seu gerenciador de referências
 

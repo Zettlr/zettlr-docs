@@ -12,9 +12,9 @@ Repita esse processo para cada destino e conjunto de arquivos a serem importados
 
 Zettlr utiliza Pandoc para baixar arquivos e, portanto, podemos oferecer uma ampla variedade de arquivos diferentes. O principal requisito para importar um arquivo é que o Pandoc suporte o formato do arquivo e que ele possa ser convertido em um arquivo Markdown.
 
-**Observação:**
-
-    Pode ser que seu computador não mostre algumas ou todas essas extensões de arquivo. Você pode adaptar as configurações do navegador de arquivos do seu computador (como Explorer ou Finder) para visualizar todas as extensões do arquivo.
+::: note
+Pode ser que seu computador não mostre algumas ou todas essas extensões de arquivo. Você pode adaptar as configurações do navegador de arquivos do seu computador (como Explorer ou Finder) para visualizar todas as extensões do arquivo.
+:::
 
 Zettlr examinará a extensão do arquivo para determinar o tipo de documento e selecionar o fluxo de trabalho de seleção adequado. Aqui está uma lista de extensões de tipos de arquivos atualmente suportados:
 
@@ -43,9 +43,9 @@ Zettlr examinará a extensão do arquivo para determinar o tipo de documento e s
 | `*.ipynb` | Documentos do Jupyter Notebook |
 | `*.jira` | Problemas de Jira |
 
-**Observação:**
-
-    O Zettlr usará o primeiro perfil de importação que possui o leitor otimizado para importar um arquivo. Portanto, se você adicionou perfis Pandoc que apoiam o mesmo leitor, fique atento à ordem de classificação dos perfis. Se esta for a primeira vez que você usa o aplicativo, o Zettlr terá apenas um perfil por tipo de arquivo.
+::: tip
+O Zettlr usará o primeiro perfil de importação que possui o leitor otimizado para importar um arquivo. Portanto, se você adicionou perfis Pandoc que apoiam o mesmo leitor, fique atento à ordem de classificação dos perfis. Se esta for a primeira vez que você usa o aplicativo, o Zettlr terá apenas um perfil por tipo de arquivo.
+:::
 
 ## Personalizando como o Zettlr importa arquivos
 

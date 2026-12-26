@@ -2,9 +2,8 @@
 
 Esta página contém uma lista de todos os atalhos disponíveis no aplicativo.
 
-**Observação:**
-
-	A tecla <kbd>Cmd/Ctrl</kbd> deve ser interpretada da seguinte forma: se você estiver no macOS, pressione a tecla <kbd>Cmd</kbd>. Em qualquer outra plataforma, pressione <kbd>Ctrl</kbd>.
+> [!note]
+>A tecla <kbd>Cmd/Ctrl</kbd> deve ser interpretada da seguinte forma: se você estiver no macOS, pressione a tecla <kbd>Cmd</kbd>. Em qualquer outra plataforma, pressione <kbd>Ctrl</kbd>.
 
 ## Atalhos para todo o aplicativo
 

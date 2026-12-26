@@ -6,17 +6,17 @@ Os snippets suportam variáveis, o que significa que você pode definir locais n
 
 Mas os casos de uso de snippets vão além disso. Snippets podem ser definidos para acompanhar um modelo LaTeX, garantindo que os usuários de um modelo sejam capazes de ler as variáveis ​​corretas e utilizar sintaxe válida. Consulte a seção correspondente abaixo para obter alguma inspiração. Além disso, nosso guia sobre como configurar um modelo LaTeX personalizado inclui uma descrição detalhada da configuração de um snippet para acompanhar seu modelo personalizado.
 
-**Dica:**
-
-    O sistema de trechos do Zettlr é baseado na sintaxe TextMate e, como tal, até certo ponto, interoperável com trechos de outros aplicativos de suporte, como o Visual Studio Code.
+::: tip
+O sistema de trechos do Zettlr é baseado na sintaxe TextMate e, como tal, até certo ponto, interoperável com trechos de outros aplicativos de suporte, como o Visual Studio Code.
+:::
 
 ## Gerenciando seus trechos
 
 Você pode gerenciar seus snippets no [gerenciador de ativos](../export/assets-manager.md). Abra o gerenciador de ativos selecionando “Arquivo” → “Preferências” → “Gerenciador de Ativos” (macOS: “Zettlr” → “Gerenciador de Ativos”) ou pressionando <kbd>Cmd/Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>,</kbd>.
 
-**Dica:**
-
+::: tip
 Veja abaixo uma explicação da sintaxe do snippet compatível.
+:::
 
 ![assets_manager_snippets.png](../img/assets_manager_snippets.png)
 
@@ -24,15 +24,15 @@ A aba de snippets é construída de forma análoga a outras abas disponíveis no
 
 Você pode adicionar ou remover trechos do Zettlr usando os botões “+” e “-“ na parte inferior da lista. Ao pressionar “+”, o Zettlr solicitará um nome de trecho. Forneça um nome utilizável e pressione <kbd>Enter</kbd> para criar seu snippet.
 
-**Observação:**
-
-    Os nomes dos trechos só podem conter letras de A a Z, números, hifens e sublinhados. A razão é que o nome do snippet é usado para preenchimento automático no editor. Se você digitar outras letras, elas serão substituídas por um hifen.
+::: note
+Os nomes dos trechos só podem conter letras de A a Z, números, hifens e sublinhados. A razão é que o nome do snippet é usado para preenchimento automático no editor. Se você digitar outras letras, elas serão substituídas por um hifen.
+:::
 
 Assim como os perfis de importação e exportação, os snippets são simplesmente arquivos Markdown. Esses arquivos devem ter a extensão do nome do arquivo `.tpl.md` para serem reconhecidos pelo Zettlr como modelos. Você não precisa editar esses arquivos no Zettlr, embora o uso do Zettlr tenha a vantagem de suportar o realce de sintaxe correto para a sintaxe do snippet.
 
-**Dica:**
-
-    Na parte inferior da lista de trechos, você encontra um botão que abre diretamente a pasta dos trechos. Isso permite copiar e colar trechos em massa.
+::: tip
+Na parte inferior da lista de trechos, você encontra um botão que abre diretamente a pasta dos trechos. Isso permite copiar e colar trechos em massa.
+:::
 
 Depois de fazer alterações no snippet, clique em “Salvar” ou pressione <kbd>Cmd/Ctrl</kbd>+<kbd>S</kbd> para persistir suas alterações. Para renomear um snippet, basta digitar o novo nome no campo de texto do nome acima do editor de snippet e clicar no botão.
 
@@ -44,19 +44,19 @@ Os snippets podem ser inseridos em qualquer documento Markdown a qualquer moment
 
 Você pode usar as teclas <kbd>ArrowDown</kbd> e <kbd>ArrowUp</kbd> para navegar pela lista. Para limitar os trechos disponíveis, você pode começar a escrever o nome do trecho que está procurando.
 
-**Dica:**
-
+::: tip
 A lista fornecerá uma prévia do conteúdo dos snippets para ajudá-lo a identificar o snippet correto a ser inserido.
+:::
 
 Para inserir o snippet e iniciar o processo de preenchimento do modelo, confirme sua seleção com <kbd>Tab</kbd>.
 
 Isso iniciará o processo de “preenchimento” dos trechos. Depois de inserir um snippet, o Zettlra irá digitalizá-lo para determinar onde colocar as paradas de tabulação. As paradas de tabulação são variáveis ​​definidas nesses trechos pelos quais você pode navegar e preencher com conteúdo.
 
-**Observação:**
-
+::: note
 Enquanto um processo de inserção de snippet estiver ativo, <kbd>Tab</kbd> sempre navegará para o próximo snippet, em vez de executar seu comportamento padrão (como recuperar um item da lista).
 
 Você pode cancelar o processo de inserção do snippet a qualquer momento pressionando <kbd>Esc</kbd>.
+:::
 
 ## Preenchendo um trecho
 
@@ -110,9 +110,9 @@ Pressione <kbd>Tab</kbd> mais uma vez para mover o cursor para a parada de tabul
 
 Como esta foi a última parada de tabulação, o processo de inserção do snippet terminou. A tecla <kbd>Tab</kbd> agora funciona normalmente.
 
-**Dica:**
-
+::: tip
 Você pode cancelar o processo de inserção do snippet a qualquer momento pressionando <kbd>Esc</kbd>. O Zettlr removerá todas as paradas de tabulação restantes e restaurará o comportamento padrão da tecla <kbd>Tab</kbd>.
+:::
 
 ## Sintaxe do trecho
 

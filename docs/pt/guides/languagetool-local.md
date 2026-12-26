@@ -14,9 +14,9 @@ Abaixo, listamos todos os três métodos de instalação do LanguageTool e descr
 
 ## Configuração via `brew` (macOS)
 
-**Observação:**
-
-    Este guia de configuração exige que você execute comandos em seu aplicativo de terminal.
+::: note
+Este guia de configuração exige que você execute comandos em seu aplicativo de terminal.
+:::
 
 LanguageTool está disponível via [Homebrew](https://brew.sh/) e ocupará aproximadamente 500 MB de espaço em disco. Você perde alguma capacidade de personalização, mas esse caminho será o mais fácil – desde que você se sinta confortável em executar comandos no terminal.
 
@@ -30,9 +30,9 @@ Agora, o LanguageTool estará em execução e você poderá indicar o Zettlr par
 
 ## Configurando via Flatpak (Linux)
 
-**Aviso:**
-
+::: warning
 Configure o LanguageTool seguindo este guia para instalar outro aplicativo chamado "Eloquent", que é um aplicativo de código aberto fornecido com um servidor LanguageTool. Você pode visualizar e operar seu código-fonte [no GitHub](https://github.com/sonnyp/Eloquent). Assim que você iniciar o aplicativo, um servidor LanguageTool também será iniciado.
+:::
     
 **Se você preferir instalar apenas o próprio LanguageTool, siga as instruções do Docker abaixo**.
 
@@ -50,17 +50,17 @@ Agora, um servidor LanguageTool estará em execução e você poderá indicar o 
 
 Se não desejar usar o aplicativo de terminal ou instalar um aplicativo diferente para ter o LanguageTool disponível, você pode usar o Docker para configurar um servidor LanguageTool independente.
 
-**Observação:**
-
-    O guia a seguir requer permissões administrativas em seu computador. Além disso, são necessários aproximadamente 1,5 GB de espaço livre em disco. Você não precisa de conhecimento técnico para seguir este guia.
+::: note
+O guia a seguir requer permissões administrativas em seu computador. Além disso, são necessários aproximadamente 1,5 GB de espaço livre em disco. Você não precisa de conhecimento técnico para seguir este guia.
+:::
 
 ### Pré-requisitos
 
 O servidor LanguageTool pode ser encontrado online [neste repositório](https://github.com/languagetool-org/languagetool). Neste guia, configuraremos isso com [Docker](https://en.wikipedia.org/wiki/Docker_(software)). A principal razão é que o LanguageTool requer Java, o que é difícil de configurar. Docker torna esse processo muito mais simples.
 
-**Observação:**
-
+::: note
 No macOS, este guia funcionará como está. Em computadores que não sejam da Apple, você terá que habilitar a virtualização de hardware. Às vezes, isso deve ser habilitado no BIOS do computador e/ou nas configurações do Windows. [Aqui está um guia](https://www.windowscentral.com/software-apps/windows-11/how-to-enable-virtualization-on-windows-11).
+::: 
 
 ### Configurando o Docker Desktop
 
@@ -76,9 +76,9 @@ Depois de configurar o Docker, é hora de instalar o LanguageTool. Para fazer is
 
 Depois de terminar, clique na grande barra de pesquisa na parte superior da janela Docker e digite `erikvl87/languagetool`. Isso abrirá uma lista de resultados de pesquisa. Na guia “Imagens”, você precisará selecionar a entrada `erikvl87/languagetool` e clicar em “Puxar”.
 
-**Observação:**
-
-    “Puxar” uma imagem Docker significa apenas baixá-la em seu computador. A imagem do LanguageTool precisa de aproximadamente 500 MB de espaço em disco.
+::: note
+“Puxar” uma imagem Docker significa apenas baixá-la em seu computador. A imagem do LanguageTool precisa de aproximadamente 500 MB de espaço em disco.
+:::
 
 Assim que o download terminar, clique em “Imagens” na barra lateral esquerda do Docker. Você verá uma imagem exibida lá. Na coluna “Ações” clique no botão “Play” para iniciar a imagem.
 

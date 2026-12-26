@@ -2,9 +2,9 @@
 
 A barra lateral é um elemento sensível ao contexto que exibe informações e metadados relevantes para o seu arquivo atual. Você pode abri-lo usando o ícone da barra lateral na barra de ferramentas ou pressionando <kbd>Cmd/Ctrl</kbd>+<kbd>0</kbd>.
 
-**Observação:**
-
+::: info Definition
 Zettlr tem – circunferencial – duas barras laterais: A barra lateral à esquerda é chamada de [Gerenciador de Arquivos](../file-manager/index.md), enquanto a barra lateral à direita – esta barra lateral – é chamada de “a” barra lateral.
+:::
 
 A barra lateral contém quatro guias com metadados. São eles (da esquerda para a direita):
 
@@ -21,6 +21,6 @@ A última seção contém arquivos que residem no diretório atualmente selecion
 
 Você pode determinar quais arquivos estão listados aqui adicionando as extensões de arquivo na guia de preferências. Essas extensões de arquivo não diferenciam minuciosamente de minúsculas, portanto, adicionar `.jpeg` mostrará os arquivos `.jpeg`, bem como `.JPEG` e `.JpEg`.
 
-**Dica:**
-
-    Este guia é especialmente útil se você deseja adicionar algumas imagens aos seus arquivos Markdown. Basta arrastá-los e soltá-los no editor e o Zettlra irá envolvê-los em uma tag de imagem.
+::: tip
+Este guia é especialmente útil se você deseja adicionar algumas imagens aos seus arquivos Markdown. Basta arrastá-los e soltá-los no editor e o Zettlra irá envolvê-los em uma tag de imagem.
+:::

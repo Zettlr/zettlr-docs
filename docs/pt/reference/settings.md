@@ -10,9 +10,9 @@ Você pode navegar pela janela de duas maneiras. Você pode clicar nas categoria
 
 A seguir, descrevemos cada configuração com base em suas categorias.
 
-**Observação:**
-
-    As configurações podem ter nomes diferentes no seu idioma.
+::: note
+As configurações podem ter nomes diferentes no seu idioma.
+:::
 
 ## Em geral
 
@@ -22,11 +22,11 @@ Configurações gerais relacionadas ao aplicativo.
 
 Idioma do aplicativo
 
-: define o idioma usado para todo o aplicativo. Solicite uma reinicialização.
+: Define o idioma usado para todo o aplicativo. Solicite uma reinicialização.
 
 Salvamento automático
 
-: determine se você precisa salvar os arquivos manualmente usando <kbd>Cmd/Ctrl</kbd>+<kbd>S</kbd> ou se o Zettlr salvar automaticamente os arquivos de forma agressiva (“imediatamente”) ou com um pequeno atraso. Este último necessitará de menos recursos.
+: Determine se você precisa salvar os arquivos manualmente usando <kbd>Cmd/Ctrl</kbd>+<kbd>S</kbd> ou se o Zettlr salvar automaticamente os arquivos de forma agressiva (“imediatamente”) ou com um pequeno atraso. Este último necessitará de menos recursos.
 
 Pasta de imagens padrão
 
@@ -40,7 +40,7 @@ Atualizações
 
 : controle se o Zettlr verifica automaticamente novas atualizações. *Desative esta configuração se você instalou o Zettlr por meio de um gerenciador de pacotes. O gerenciador de pacotes poderá atualizar o Zettlr para você.*
 
-##Aparência
+## Aparência
 
 Controle o comportamento visual do Zettlr.
 
@@ -74,7 +74,7 @@ Controle o comportamento do gerenciador de arquivos.
 
 Modo de exibição
 
-: selecione o modo de exibição do gerenciador de arquivos. “Thin” mostra apenas uma árvore de pastas ou uma lista de arquivos. “Expandido” mostra uma árvore de pastas e uma lista de arquivos. “Combinado” mostra pastas e arquivos intercalados em uma árvore de diretórios.
+: Selecione o modo de exibição do gerenciador de arquivos. “Thin” mostra apenas uma árvore de pastas ou uma lista de arquivos. “Expandido” mostra uma árvore de pastas e uma lista de arquivos. “Combinado” mostra pastas e arquivos intercalados em uma árvore de diretórios.
 
 Mostrar informações do arquivo
 
@@ -86,7 +86,7 @@ Mostrar pastas acima dos arquivos
 
 Exibição do nome do documento Markdown
 
-: determine como o Zettlr exibe seus documentos Markdown no gerenciador de arquivos. “Somente nome do arquivo” significa que sempre usaremos simplesmente o nome do arquivo. Se esta opção estiver selecionada, você também pode determinar se o Zettlr deve mostrar as extensões dos arquivos ou ocultá-las. “Título, se aplicável” usa a propriedade `title` do assunto YAML, se disponível; caso contrário, use o nome do arquivo. “Primeiro título nível 1, se aplicável” usa o primeiro título nível 1 como nome do arquivo, se disponível; caso contrário, use o nome do arquivo. “Título ou primeiro título nível 1, se aplicável” usa a propriedade `title`, se disponível, então o primeiro nível de título 1, e somente se nenhum estiver disponível, ele volta para o nome do arquivo.
+: Determine como o Zettlr exibe seus documentos Markdown no gerenciador de arquivos. “Somente nome do arquivo” significa que sempre usaremos simplesmente o nome do arquivo. Se esta opção estiver selecionada, você também pode determinar se o Zettlr deve mostrar as extensões dos arquivos ou ocultá-las. “Título, se aplicável” usa a propriedade `title` do assunto YAML, se disponível; caso contrário, use o nome do arquivo. “Primeiro título nível 1, se aplicável” usa o primeiro título nível 1 como nome do arquivo, se disponível; caso contrário, use o nome do arquivo. “Título ou primeiro título nível 1, se aplicável” usa a propriedade `title`, se disponível, então o primeiro nível de título 1, e somente se nenhum estiver disponível, ele volta para o nome do arquivo.
 
 Exibição de hora
 
@@ -108,7 +108,7 @@ Modo de entrada
 
 Renderização de redução
 
-: determina como o Markdown será renderizado. “Preview” significa que o Zettlr mostrará uma experiência de rich text, “raw” significa que o Zettlr mostrará uma sintaxe do Markdown. Quando “Visualizar” é selecionado, você pode ajustar quais elementos devem ser renderizados.
+: Determina como o Markdown será renderizado. “Preview” significa que o Zettlr mostrará uma experiência de rich text, “raw” significa que o Zettlr mostrará uma sintaxe do Markdown. Quando “Visualizar” é selecionado, você pode ajustar quais elementos devem ser renderizados.
 
 Formatando caracteres para negrito e itálico
 
@@ -116,7 +116,7 @@ Formatando caracteres para negrito e itálico
 
 Verifique Markdown para problemas de estilo
 
-: se ativado, o Zettlr executará um linter informando se seus documentos Markdown estão formatados corretamente.
+: Se ativado, o Zettlr executará um linter informando se seus documentos Markdown estão formatados corretamente.
 
 Editor de Tabela
 
@@ -128,11 +128,11 @@ Modo sem distrações
 
 Contador de palavras
 
-: determina se os contadores de palavras mostram palavras ou caracteres. Internamente, o Zettlr sempre contará ambos. Além disso, uma barra de status sempre mostrará os dois.
+: Determina se os contadores de palavras mostram palavras ou caracteres. Internamente, o Zettlr sempre contará ambos. Além disso, uma barra de status sempre mostrará os dois.
 
 Modo de legibilidade
 
-: selecione o algoritmo a ser usado ao usar o modo de legibilidade.
+: Selecione o algoritmo a ser usado ao usar o modo de legibilidade.
 
 Tamanho da imagem
 
@@ -144,11 +144,11 @@ Tamanho da fonte
 
 Tamanho do recuo
 
-: determine quantos espaços o Zettlr irá inserir quando você recuar usando <kbd>Tab</kbd>. Você também pode inserir guias.
+: Determine quantos espaços o Zettlr irá inserir quando você recuar usando <kbd>Tab</kbd>. Você também pode inserir guias.
 
 Mostrar barra de ferramentas de formatação quando o texto for selecionado
 
-: exibe uma pequena barra de ferramentas com algumas ferramentas de formatação comuns ao lado do texto selecionado. Semelhante ao Microsoft Word.
+: Exibe uma pequena barra de ferramentas com algumas ferramentas de formatação comuns ao lado do texto selecionado. Semelhante ao Microsoft Word.
 
 Mostrar números de linha para arquivos Markdown
 
@@ -156,15 +156,15 @@ Mostrar números de linha para arquivos Markdown
 
 Destacar espaço em branco
 
-: marque para que o Zettlr destaque os espaços em branco em seus documentos.
+: Marque para que o Zettlr destaque os espaços em branco em seus documentos.
 
 Sugerir emojis durante o preenchimento automático
 
-: ativo para incluir emojis ao preencher automaticamente usando o caractere de dois pontos.
+: Ativo para incluir emojis ao preencher automaticamente usando o caractere de dois pontos.
 
 Mostrar visualizações de links
 
-: se estiver ativado, o Zettlr entrará em contato com o servidor por trás de um link para exibir uma visualização detalhada do link. Desligue para evitar que o Zettlr entre em contato com os sites antes de visitar o link.
+: Se estiver ativado, o Zettlr entrará em contato com o servidor por trás de um link para exibir uma visualização detalhada do link. Desligue para evitar que o Zettlr entre em contato com os sites antes de visitar o link.
 
 Fechar automaticamente pares de caracteres correspondentes
 
@@ -190,11 +190,11 @@ Língua materna
 
 Variantes preferidas
 
-: ajuda o LanguageTool para determinar qual idioma você provavelmente quis dizer ao digitar um deles.
+: Ajuda o LanguageTool para determinar qual idioma você provavelmente quis dizer ao digitar um deles.
 
 Provedor de LanguageTool
 
-: selecione um provedor para o LanguageTool. Você pode escolher seus servidores oficiais ou selecionar um servidor personalizado aqui.
+: Selecione um provedor para o LanguageTool. Você pode escolher seus servidores oficiais ou selecionar um servidor personalizado aqui.
 
 LanguageTool Premium
 
@@ -202,11 +202,11 @@ LanguageTool Premium
 
 LanguageTool: regras ignoradas
 
-: mostra uma lista de todas as regras que você desativou no editor. Clique no botão para reativar a regra.
+: Mostra uma lista de todas as regras que você desativou no editor. Clique no botão para reativar a regra.
 
 Correção ortográfica
 
-: permite selecionar dicionários compatíveis com Hunspell para verificações ortográficas simples.
+: Permite selecionar dicionários compatíveis com Hunspell para verificações ortográficas simples.
 
 Dicionário do usuário
 
@@ -220,11 +220,11 @@ Controle suas configurações de autocorreção e Magic Quotes.
 
 Correção automática
 
-: é ativado, executa correções automáticas e ativa aspas mágicas.
+: É ativado, executa correções automáticas e ativa aspas mágicas.
 
 Citações inteligentes
 
-: controla quais aspas tipográficas que o Zettlr insere conforme você digita.
+: Controla quais aspas tipográficas que o Zettlr insere conforme você digita.
 
 Padrões de substituição de texto
 
@@ -242,15 +242,15 @@ Controlar as configurações relacionadas às solicitações
 
 Preenchimento automático de solicitações
 
-: controle como o Zettlr preencha automaticamente as chaves de citação quando você aceitar uma sugestão. Isso fará com que o Zettlr adicione a estrutura em torno das restrições para que você precise.
+: Controle como o Zettlr preencha automaticamente as chaves de citação quando você aceitar uma sugestão. Isso fará com que o Zettlr adicione a estrutura em torno das restrições para que você precise.
 
 Banco de dados de solicitações
 
-: selecione um arquivo CSL JSON, BibTeX ou BibLaTeX para que o Zettlr possa oferecer citações e informar ao Pandoc como formatar suas remessas durante a exportação.
+: Selecione um arquivo CSL JSON, BibTeX ou BibLaTeX para que o Zettlr possa oferecer citações e informar ao Pandoc como formatar suas remessas durante a exportação.
 
 Estilo CSL
 
-: forneça um estilo CSL em [zotero.org/styles](https://www.zotero.org/styles) para personalizar como suas especificações serão formatadas. Aplique-se apenas durante as exportações.
+: Forneça um estilo CSL em [zotero.org/styles](https://www.zotero.org/styles) para personalizar como suas especificações serão formatadas. Aplique-se apenas durante as exportações.
 
 ## Zettelkasten
 
@@ -260,15 +260,15 @@ Controle a funcionalidade relacionada ao PKMS do Zettlr.
 
 IDs de Zettelkasten
 
-: diga ao Zettlr como ele deve gerar IDs para seus arquivos. Além disso, forneça ao Zettlr uma expressão regular que ele pode usar para identificar seus IDs.
+: Diga ao Zettlr como ele deve gerar IDs para seus arquivos. Além disso, forneça ao Zettlr uma expressão regular que ele pode usar para identificar seus IDs.
 
 Links internos
 
-: controlar como o Zettlr é necessário automaticamente quando você cria um link interno. Quando “Sempre usar o título do arquivo como rótulo para links internos” estiver ativo, o Zettlr inserirá o nome do arquivo ou ID como destino do link, bem como o título do arquivo como rótulo do link. Se desligado, o Zettl fornecerá apenas o destino do link. “Usar o ID do arquivo como destino do link” controla se o Zettlr sempre usará apenas nomes de arquivo para vincular arquivos ou se usará o ID do arquivo, se disponível.
+: Controlar como o Zettlr é necessário automaticamente quando você cria um link interno. Quando “Sempre usar o título do arquivo como rótulo para links internos” estiver ativo, o Zettlr inserirá o nome do arquivo ou ID como destino do link, bem como o título do arquivo como rótulo do link. Se desligado, o Zettl fornecerá apenas o destino do link. “Usar o ID do arquivo como destino do link” controla se o Zettlr sempre usará apenas nomes de arquivo para vincular arquivos ou se usará o ID do arquivo, se disponível.
 
 Formato do link
 
-: controla como os links do seu sistema funcionam. A maioria dos sistemas permite os links primeiro, mas alguns sistemas são desativados para que o título do link seja instalado primeiro. Se você precisar interagir com esse sistema, altere esta configuração de acordo.
+: Controla como os links do seu sistema funcionam. A maioria dos sistemas permite os links primeiro, mas alguns sistemas são desativados para que o título do link seja instalado primeiro. Se você precisar interagir com esse sistema, altere esta configuração de acordo.
 
 Inicie uma pesquisa de texto completo ao seguir links internos
 
@@ -276,7 +276,7 @@ Inicie uma pesquisa de texto completo ao seguir links internos
 
 Crie automaticamente arquivos inexistentes nesta pasta ao seguir links internos
 
-: especifica uma pasta na qual o Zettlr criará arquivos que ainda não existem quando você clicar em um link para um arquivo inexistente. A pasta deve ser transmitida no Zettlr.
+: Especifica uma pasta na qual o Zettlr criará arquivos que ainda não existem quando você clicar em um link para um arquivo inexistente. A pasta deve ser transmitida no Zettlr.
 
 ## Trechos
 
@@ -292,7 +292,7 @@ Controle o comportamento do mecanismo de importação/exportação.
 
 Importar e exportar perfis
 
-: contém atalhos para as guias de importação e exportação do gerenciador de ativos.
+: Contém atalhos para as guias de importação e exportação do gerenciador de ativos.
 
 Use o Pandoc interno do Zettlr para exportações
 
@@ -300,7 +300,7 @@ Use o Pandoc interno do Zettlr para exportações
 
 Abra automaticamente arquivos exportados com sucesso
 
-: se ativado, o Zettlr abre automaticamente os arquivos após a exportação. Não se aplica a exportações de projetos.
+: Se ativado, o Zettlr abre automaticamente os arquivos após a exportação. Não se aplica a exportações de projetos.
 
 Aplicar extensão de destaque na exportação
 
@@ -316,11 +316,11 @@ Links internos
 
 Pasta de destino para arquivos exportados
 
-: controlará para onde o Zettlr exportará seus arquivos. “Pasta temporária” significa que eles serão removidos pelo seu computador se você não usar os arquivos. “Igual ao local do arquivo” significa colocar o arquivo exportado na mesma pasta do arquivo de origem. “Ask” exibirá uma caixa de diálogo de seleção de massas na exportação.
+: Controlará para onde o Zettlr exportará seus arquivos. “Pasta temporária” significa que eles serão removidos pelo seu computador se você não usar os arquivos. “Igual ao local do arquivo” significa colocar o arquivo exportado na mesma pasta do arquivo de origem. “Ask” exibirá uma caixa de diálogo de seleção de massas na exportação.
 
 Comandos de exportação personalizados
 
-: permite especificar comandos personalizados para contornar o próprio mecanismo de exportação do Zettlr.
+: Permite especificar comandos personalizados para contornar o próprio mecanismo de exportação do Zettlr.
 
 ## Avançado
 
@@ -330,11 +330,11 @@ Controle diversas configurações avançadas.
 
 Padrão para novos nomes de arquivos
 
-: determina como o Zettlr calcula novos nomes de arquivos.
+: Determina como o Zettlr calcula novos nomes de arquivos.
 
 Não solicite nome de arquivo ao criar novos arquivos
 
-: por padrão, você tem a oportunidade de escolher um nome de arquivo diferente. Selecione esta opção para que o Zettlr crie o arquivo imediatamente.
+: Por padrão, você tem a oportunidade de escolher um nome de arquivo diferente. Selecione esta opção para que o Zettlr crie o arquivo imediatamente.
 
 Use a aparência nativa da janela
 
@@ -342,11 +342,11 @@ Use a aparência nativa da janela
 
 Ativar vibração da janela
 
-: torna o plano de fundo das janelas no macOS bastante transparente.
+: Torna o plano de fundo das janelas no macOS bastante transparente.
 
 Mostrar aplicativo na área de notificação
 
-: se ativado, exibe um ícone do Zettlr na barra de menu (no macOS) ou na área da bandeja (no Windows e Linux).
+: Se ativado, exibe um ícone do Zettlr na barra de menu (no macOS) ou na área da bandeja (no Windows e Linux).
 
 Comportamento de zoom
 
@@ -354,15 +354,15 @@ Comportamento de zoom
 
 Tratamento de arquivos
 
-: controle onde o Zettlr exibe quais tipos de arquivos e como ele será aberto quando você clicar neles. “Exibir no gerenciador de arquivos” faz com que esses arquivos se aplicam no gerenciador de arquivos. “Exibir na barra lateral” mostra esses arquivos na barra lateral. “Abrir com” determina se o Zettlr abrirá os arquivos internamente ou permitirá que seu computador abra com o aplicativo padrão do sistema.
+: Controle onde o Zettlr exibe quais tipos de arquivos e como ele será aberto quando você clicar neles. “Exibir no gerenciador de arquivos” faz com que esses arquivos se aplicam no gerenciador de arquivos. “Exibir na barra lateral” mostra esses arquivos na barra lateral. “Abrir com” determina se o Zettlr abrirá os arquivos internamente ou permitirá que seu computador abra com o aplicativo padrão do sistema.
 
 Extensões de nome de arquivo personalizadas
 
-: esse controle permite especificar extensões de nome de arquivo adicionais e arbitrárias para os arquivos que serão exibidos. Esses arquivos serão mostrados apenas na barra lateral.
+: Esse controle permite especificar extensões de nome de arquivo adicionais e arbitrárias para os arquivos que serão exibidos. Esses arquivos serão mostrados apenas na barra lateral.
 
 Lista de permissões de renderização de iframe
 
-: por padrão, o Zettlr perguntará antes de carregar qualquer iframe por motivos de segurança. Este controle lista todos os domínios que o Zettlr não solicitará antes de carregar imediatamente o iframe. Isso deve incluir apenas domínios confiáveis. Remova tudo para segurança máxima.
+: Por padrão, o Zettlr perguntará antes de carregar qualquer iframe por motivos de segurança. Este controle lista todos os domínios que o Zettlr não solicitará antes de carregar imediatamente o iframe. Isso deve incluir apenas domínios confiáveis. Remova tudo para segurança máxima.
 
 Pesquisa de vigilância
 
@@ -374,8 +374,8 @@ Excluindo itens
 
 Modo de depuração
 
-: ativa o modo de depuração. Fornece um novo menu de aplicativo (“Desenvolver”) e mostra “Inspecionar elemento” nos menus de contexto.
+: Ativa o modo de depuração. Fornece um novo menu de aplicativo (“Desenvolver”) e mostra “Inspecionar elemento” nos menus de contexto.
 
 Versões beta
 
-: oferece a instalação de versões beta, se marcada. Só funciona se você ativar as verificações de atualização.
+: Oferece a instalação de versões beta, se marcada. Só funciona se você ativar as verificações de atualização.

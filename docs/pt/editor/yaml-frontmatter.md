@@ -4,9 +4,9 @@ Assim como o Pandoc, o Zettlr oferece suporte a assuntos frontais YAML para seus
 
 As questões iniciais YAML podem ser definidas no início de um arquivo, começando na primeira linha com três travessões (`---`) e terminando a questão inicial com três travessões ou três pontos (a primeira variante é mais comum). Eles contêm YAML válido e podem ser usados ​​para definir variáveis ​​arbitrárias. Eles são úteis para uma variedade de casos de uso.
 
-**Dica:**
-
+::: note
 Para obter uma documentação mais concisa sobre o que você pode fazer com assuntos frontais do YAML, consulte a [documentação do Pandoc](https://pandoc.org/MANUAL.html#extension-yaml_metadata_block).
+:::
 
 ## Definindo um assunto frontal YAML
 
@@ -27,9 +27,9 @@ author:
 ---
 ```
 
-**Aviso:**
-
-  O recuo é importante para o código YAML. Você deve usar espaços, não tabulações, e prestar atenção especial a isso.
+::: warning
+O recuo é importante para o código YAML. Você deve usar espaços, não tabulações, e prestar atenção especial a isso.
+:::
 
 ## Front Matters versus arquivos padrão
 
@@ -41,13 +41,13 @@ O assunto inicial serve para conter muitas informações úteis tanto para Zettl
 
 Para obter uma lista completa de variáveis ​​​​​​disponíveis e mais instruções sobre como usar essas variáveis, consulte a [seção sobre blocos de metadados](https://pandoc.org/MANUAL.html#metadata-blocks) no manual Pandoc, bem como o [manual do Pandoc citeproc](https://github.com/jgm/pandoc-citeproc/blob/master/man/pandoc-citeproc.1.md).
 
-**Dica:**
-
+::: tip
 Nesta página listamos apenas algumas variáveis ​​importantes para uso com o Pandoc, mas os assuntos frontais do YAML também são suportados por outros mecanismos, como o [gerador de site estático Jekyll](https://jekyllrb.com/docs/front-matter/). Portanto, se você planeja usar uma ferramenta diferente para converter seus arquivos Markdown, consulte a documentação para obter uma lista de variáveis ​​disponíveis.
+:::
 
-**Observação:**
-
+::: note
 Muitas vezes, o formato das variáveis ​​pode mudar, mesmo entre modelos. Por exemplo, a variável `author` pode receber uma lista de strings ou objetos com nomes, afiliações e endereços de e-mail. Sempre consulte o modelo ou a documentação do mecanismo para aprender sobre a sintaxe correta.
+:::
 
 ### `title`
 
@@ -72,9 +72,9 @@ author:
     affiliation: University Y
 ```
 
-**Observação:**
-
+::: note
 Observe a retirada da propriedade `affiliation`: Alinha-se com a propriedade `name`.
+:::
 
 ### `keywords` / `tags`
 
@@ -104,9 +104,9 @@ Esta variável pode ser usada para incluir em sua lista de referências trabalho
 
 Use esta variável para definir um título para sua lista de referências. Isso tem o mesmo efeito de quando você encerra o documento com um título (por exemplo, `## References`).
 
-**Observação:**
-
+::: note
 Pode fazer sentido definir esta variável em um dos arquivos padrão de exportação, já que o Pandoc não adicionará tal cabeçalho por padrão. Em geral, lembre-se de que todas as variáveis ​​descritas aqui também podem ser definidas em um arquivo padrão para que se apliquem a *todas* essas exportações.
+:::
 
 ### `notes-after-punctuation`
 

@@ -32,9 +32,9 @@ Se você já escreveu um bloco de texto que gostaria de transformar em um coment
 
 ![Convertendo texto em comentário com o atalho do teclado.](../img/ConverttoComment.gif)
 
-**Observação:**
-
+::: note
 Como editor Markdown, o Zettlr não oferece suporte nativo a comentários de margem como aqueles usados ​​no Google Docs ou no Microsoft Word. Se você estiver [colaborando com editores ou coautores nessas plataformas](https://docs.zettlr.com/en/core/import/#working-with-co-workers), poderá usar o recurso de exportação do Zettlr para gerar um documento `.docx` ou `.odt` para eles comentarem. Depois de revisar e incorporar os comentários do seu colaborador em um processador de texto, você pode reimportar o documento resultante para o Zettlr para continuar trabalhando nele no aplicativo.
+:::
 
 ## Fazendo mais com comentários
 
@@ -46,9 +46,9 @@ Os escritores também têm muitos casos de uso para os quais comentar é uma fun
 
 Se você está pensando em excluir um parágrafo do seu artigo, tente comentá-lo. Ao fazer isso, o texto que você envolver na marcação de comentário visível para você no editor, mas será omitido das visualizações e versões exportadas do seu texto. Da mesma forma, você pode fazer obrigações das mesmas transcrições de fontes ou notas de leitura para sua revisão literária diretamente no documento que está escrevendo para referência. Se você não quiser que essas notas sejam aplicadas ao exportar o artigo finalizado, basta comentá-las.
 
-**Observação:**
-
-    É importante notar aqui que, embora passagens de comentários evitem que elas possam ser exportadas de sua escrita – ou seja, PDFs ou documentos do Word – se você compartilhar seu arquivo markdown original com um colega, ele poderá ver todos os comentários que você deixou. Isso é útil se você deseja anotar ou deixar perguntas em um documento no qual está colaborando, mas também é algo que você deve estar ciente de deixar comentários em sua marcação que possa ser fornecida (por exemplo, dados de assuntos humanos ou instruções não registradas).
+::: note
+É importante notar aqui que, embora passagens de comentários evitem que elas possam ser exportadas de sua escrita – ou seja, PDFs ou documentos do Word – se você compartilhar seu arquivo markdown original com um colega, ele poderá ver todos os comentários que você deixou. Isso é útil se você deseja anotar ou deixar perguntas em um documento no qual está colaborando, mas também é algo que você deve estar ciente de deixar comentários em sua marcação que possa ser fornecida (por exemplo, dados de assuntos humanos ou instruções não registradas).
+:::
 
 ### Dobrando seus comentários
 

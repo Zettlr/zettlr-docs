@@ -2,9 +2,9 @@
 
 Obrigado por escolher o Zettlr como seu novo One-Stop Publication Workbench! Zettlr é uma ferramenta de escrita poderosa para todas as suas necessidades. Ele foi projetado para qualquer pessoa com uma necessidade séria de escrever e faz de tudo para permitir que você escreva sem atrito.
 
-**Observação:**
-
+::: tip
 Se você for um novo usuário, acesse nosso [guia para usuários iniciantes](./first-time-users/first-steps.md) para começar a usar o aplicativo.
+:::
 
 Para **acadêmicos** de todos os níveis, de estudantes a docentes, o Zettlr oferece suporte abrangente para **citações** e **suporte a projetos**, além de incluir um poderoso **mecanismo de modelagem** que permite compor rapidamente **rascunhos de papel prontos para câmera**.
 
@@ -12,9 +12,9 @@ Para **autores**, o Zettlr oferece amplo suporte para **fazer anotações**, cri
 
 E para qualquer outra pessoa, ele permite a fácil configuração de um fluxo de trabalho completo **Zettelkasten** ou **PKMS**.
 
-**Observação:**
-
+::: info
 Esta documentação está disponível em vários idiomas. Selecione outro idioma na [página principal](https://docs.zettlr.com/). Observe que essas traduções são fornecidas pela comunidade e podem estar incompletas. Em caso de dúvida, consulte sempre esta versão (em inglês) da documentação.
+:::
 
 ## Conteúdo
 
@@ -68,9 +68,9 @@ Esta documentação está dividida em várias seções que descrevem diferentes 
 
 : inclui descrições sobre atalhos de teclado e configurações disponíveis.
 
-**Observação:**
-
+::: note
 Você sempre pode acessar esta documentação no aplicativo. Para fazer isso, pressione <kbd>F1</kbd> ou escolha “Ajuda” → “Abrir manual do usuário” no menu (requer conexão com a Internet).
+:::
 
 ## PERGUNTAS FREQUENTES
 

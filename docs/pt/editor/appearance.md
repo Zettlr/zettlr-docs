@@ -39,13 +39,14 @@ Esta seção oferece muitas opções de como o Markdown é renderizado. Primeiro
 
 Esta configuração determina se a renderização do Markdown está habilitada. Se você selecionar o “modo de visualização”, poderá então, em uma próxima etapa, especificar quais elementos serão pré-renderizados. Algumas pessoas, por exemplo, podem preferir renderizar apenas imagens e links, mas não há restrições. Para obter a experiência de rich text “completa”, marque todas as caixas.
 
-**Dica:**
 
-    Você não precisa usar as preferências para alternar entre o modo de visualização e o modo bruto. Se você ativar a barra de status do editor, poderá clicar no item "Renderização" da barra de status para alternar entre os dois modos imediatamente.
+::: tip
+Você não precisa usar as preferências para alternar entre o modo de visualização e o modo bruto. Se você ativar a barra de status do editor, poderá clicar no item "Renderização" da barra de status para alternar entre os dois modos imediatamente.
+:::
 
-**Observação:**
-
-    Até mesmo o modo de renderização de visualização é apenas uma aproximação da aparência do seu documento quando você o exporta para Word, HTML ou PDF. Isto tem duas razões. Primeiro, cada formato de exportação tem seus próprios estilos que serão aplicados. Os títulos de um documento do Word *serão* diferentes dos títulos de um arquivo PDF. E isso se torna ainda mais verdadeiro se você utilizar perfis de exportação com seus próprios modelos personalizados. A segunda razão é que você ainda precisa editar o arquivo. Se produzíssemos uma representação verdadeira do documento Markdown em um estado exportado, também precisaríamos, às vezes, inserir quebras de linha, mover elementos e assim por diante. Não podemos fazer isso sem introduzir o risco de potencial perda de dados ou outras falhas.
+::: note
+Até mesmo o modo de renderização de visualização é apenas uma aproximação da aparência do seu documento quando você o exporta para Word, HTML ou PDF. Isto tem duas razões. Primeiro, cada formato de exportação tem seus próprios estilos que serão aplicados. Os títulos de um documento do Word *serão* diferentes dos títulos de um arquivo PDF. E isso se torna ainda mais verdadeiro se você utilizar perfis de exportação com seus próprios modelos personalizados. A segunda razão é que você ainda precisa editar o arquivo. Se produzíssemos uma representação verdadeira do documento Markdown em um estado exportado, também precisaríamos, às vezes, inserir quebras de linha, mover elementos e assim por diante. Não podemos fazer isso sem introduzir o risco de potencial perda de dados ou outras falhas.
+:::
 
 ## CSS personalizado
 
@@ -55,6 +56,6 @@ A etapa final da personalização do seu editor é usar CSS personalizado. CSS, 
 
 Muitos de nossos usuários estão usando CSS personalizado para individualizar sua experiência. Isso começa com a seleção de fontes personalizadas e vai para a implementação de algumas mudanças avançadas de estilo.
 
-**Aviso:**
-
+::: danger
 CSS personalizado é muito poderoso, mas isso também significa que você pode literalmente quebrar o aplicativo, se não tomar cuidado. Recomendamos que você implemente apenas alterações sutis e evite alterar margens, tamanhos ou posições. Caso você acidentalmente quebre o aplicativo, você pode reabrir o fechamento do aplicativo e remover o arquivo `custom.css` do diretório de dados do aplicativo. Consulte o [guia de solução de problemas](../getting-started/troubleshooting.md) para obter mais informações.
+:::

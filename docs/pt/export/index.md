@@ -8,9 +8,9 @@ Você pode iniciar um processo de exportação de duas maneiras. Você pode expo
 
 A segunda forma de invocar o exportar é exportar um projeto. Você pode fazer isso clicando com o botão direito em uma pasta de projeto no gerenciador de arquivos e escolher “Exportar projeto”. Esta entrada será desabilitada se você ainda não tiver selecionado pelo menos um perfil para exportar o projeto.
 
-**Dica:**
-
+::: tip
 Leia mais sobre como invocar o exportar em nossas guias sobre [exportação de arquivos individuais](../first-time-users/exporting-files.md) e para [projetos](../file-manager/projects.md).
+:::
 
 ## Personalizando perfis de exportação
 
@@ -34,6 +34,6 @@ A opção de exportação **PDF simples** destina-se a situações em que você 
 
 Quando o Zettlr exporta para Simple PDF, ele faz é exportar seu arquivo para HTML e depois imprimi-lo usando o mesmo processo que seu navegador usa para imprimir sites.
 
-**Observação:**
-
-    Como o Simple PDF converte seus arquivos para HTML primeiro, se quiser personalizar essa exportação, você terá que adaptar o modelo HTML, não o PDF.
+::: note
+Como o Simple PDF converte seus arquivos para HTML primeiro, se quiser personalizar essa exportação, você terá que adaptar o modelo HTML, não o PDF.
+:::

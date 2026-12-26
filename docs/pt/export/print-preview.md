@@ -8,9 +8,9 @@ Você pode abrir uma visualização de impressão de qualquer documento pression
 
 Isso exportará internamente seu documento para HTML e exibirá os resultados em uma nova janela.
 
-**Observação:**
-
-    A visualização da impressão na verdade não usa o Pandoc. Em vez disso, ele usa a representação interna da árvore de sintaxe abstrata do Zettlr do seu documento. Isso significa que pode haver algumas diferenças em como o Pandoc e o Zettlr exportarão um documento. No entanto, o Zettlr se alinha tanto quanto possível com os estilos padrão do Pandoc para uma exportação HTML.
+::: note
+A visualização da impressão na verdade não usa o Pandoc. Em vez disso, ele usa a representação interna da árvore de sintaxe abstrata do Zettlr do seu documento. Isso significa que pode haver algumas diferenças em como o Pandoc e o Zettlr exportarão um documento. No entanto, o Zettlr se alinha tanto quanto possível com os estilos padrão do Pandoc para uma exportação HTML.
+:::
 
 Clique no ícone de impressão para imprimir o arquivo HTML. Isso abrirá uma caixa de diálogo de impressão integrada do Chrome e permitirá que você imprima o documento diretamente do Zettlr.
 

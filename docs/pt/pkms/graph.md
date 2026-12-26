@@ -2,9 +2,9 @@
 
 Como outros aplicativos, o Zettlr apresenta uma visualização gráfica que permite visualizar a rede que você criou interligando seus arquivos. Isso pode ajudá-lo a identificar clusters à medida que eles surgem, encontrar maneiras de conectar componentes separados e obter uma visão geral de todos os seus arquivos.
 
-**Observação:**
-
+::: note
 Gráficos e redes são tipos diferentes de feras. Eles podem ser muito poderosos, mas também podem atuar como um teste de Rorschach, onde você identifica padrões que não existem. Para uma introdução geral, recomendamos vivamente que leia [Qual é o ponto de vista de um gráfico?](https://www.arthurperret.fr/blog/2022-02-13-what-is-the-point-of-a-graph-view.html) de Arthur Perret, bem como - para uma noção mais cautelosa - o artigo [Quo Vadis, PKM?](https://www.hendrik-erz.de/post/quo-vadis-pkm) de Hendrik Erz.
+:::
 
 ![Visualização do gráfico do Zettlr em sua configuração inicial](../assets/../img/graph_view.png)
 
@@ -34,9 +34,9 @@ Zettlr agora implementa um subconjunto de recursos disponíveis para criar um gr
 
 Nos bastidores, o Zettlr usa a biblioteca D3 para facilitar a renderização real dos gráficos. Utilizamos um layout direcionado à força (no entanto, não Fruchterman-Reingold, para aqueles que têm alguma experiência com visualizações de rede) que tenta colocar os diferentes nós de uma forma que eles não se sobreponham e que você possa ver clusters.
 
-**Aviso:**
-
-    A localização real dos vértices, bem como a distância para outros vértices **não tem nenhum significado causador**!! É muito importante lembrar disso: apenas as arestas entre os vários vértices têm significado, não suas posições ou distâncias!
+::: warning
+A localização real dos vértices, bem como a distância para outros vértices **não tem nenhum significado causador**!! É muito importante lembrar disso: apenas as arestas entre os vários vértices têm significado, não suas posições ou distâncias!
+:::
 
 ## Abrindo a visualização do gráfico
 

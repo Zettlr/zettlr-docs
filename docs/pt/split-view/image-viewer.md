@@ -6,9 +6,9 @@ O visualizador de imagens é um componente que pode carregar e mostrar imagens d
 
 Zettlr suporta a maioria dos tipos de imagens por padrão, incluindo imagens JPEG e PNG.
 
-**Observação:**
-
-    Para habilitar o visualizador de imagens, você precisa escolher "Zettlr" como o aplicativo para abrir as imagens nas preferências.
+::: note
+Para habilitar o visualizador de imagens, você precisa escolher "Zettlr" como o aplicativo para abrir as imagens nas preferências.
+:::
 
 ## Habilitando o Visualizador de Imagens
 
@@ -30,6 +30,6 @@ A seguir, você pode escolher um plano de fundo para o visualizador de imagens. 
 
 Finalmente, o visualizador de imagens é apenas isso: um visualizador. Se precisar abrir a imagem no visualizador do sistema, clique no botão correspondente.
 
-**Dica:**
-
-    Você também pode clicar com o botão direito na guia do documento da imagem e optar por mostrar o arquivo em seu navegador de arquivos. Dessa forma, você pode selecionar manualmente em qual software deseja abrir a imagem.
+::: tip
+Você também pode clicar com o botão direito na guia do documento da imagem e optar por mostrar o arquivo em seu navegador de arquivos. Dessa forma, você pode selecionar manualmente em qual software deseja abrir a imagem.
+:::

@@ -2,9 +2,9 @@
 
 Para personalizar sua experiência de exportação, é necessário entender o que acontece durante uma exportação e como os diversos componentes interagem para viabilizar as exportações. Nesta página, orientamos você pelas diversas etapas da exportação e referenciamos outras páginas de documentação conforme necessário para obter mais detalhes.
 
-**Observação:**
-
-    Este fluxo de trabalho se aplica somente se você executar uma exportação padrão. Se você usar um comando de exportação personalizado, o Zettlr apenas invocará seu comando e fornecerá o(s) caminho(s) para seus arquivos de entrada. Seu comando é responsável por lidar com a exportação nesse caso. Por favor, leia a seção sobre comandos personalizados para obter mais informações.
+::: note 
+Este fluxo de trabalho se aplica somente se você executar uma exportação padrão. Se você usar um comando de exportação personalizado, o Zettlr apenas invocará seu comando e fornecerá o(s) caminho(s) para seus arquivos de entrada. Seu comando é responsável por lidar com a exportação nesse caso. Por favor, leia a seção sobre comandos personalizados para obter mais informações.
+:::
 
 ## O que acontece durante as exportações de arquivo único?
 
@@ -28,9 +28,9 @@ As análises de projetos são realizadas deste processo em alguns aspectos centr
 
 Assim que o exportador é invocado, três etapas acontecem na sequência: Coleta de informações incluindo arquivos de entrada e saída, gerando um arquivo de padrões correto a partir disso e invocando o Pandoc.
 
-**Observação:**
-
-    Se você selecionar um comando de exportação personalizado, essas etapas serão ignoradas. Em vez disso, o Zettlr invocará seu comando e simplesmente percorrerá o caminho absoluto para o(s) arquivo(s).
+::: note
+Se você selecionar um comando de exportação personalizado, essas etapas serão ignoradas. Em vez disso, o Zettlr invocará seu comando e simplesmente percorrerá o caminho absoluto para o(s) arquivo(s).
+:::
 
 ### 1. Determine os arquivos de entrada e saída e o diretório de trabalho
 
@@ -44,9 +44,9 @@ Por último, o arquivo de padrões gerado na próxima etapa será colocado no di
 
 A seguir, o extrator lerá o arquivo padrão do perfil selecionado. Em seguida, procederá ao ajuste do arquivo de acordo com suas configurações.
 
-**Observação:**
-
-    Por favor, leia esta seção com atenção. Embora você possa personalizar seus perfis no gerenciador de ativos, o Zettlr alterará à força algumas dessas opções. Se você observar resultados inesperados durante as exportações, pode ser um motivo.
+::: note
+Por favor, leia esta seção com atenção. Embora você possa personalizar seus perfis no gerenciador de ativos, o Zettlr alterará à força algumas dessas opções. Se você observar resultados inesperados durante as exportações, pode ser um motivo.
+:::
 
 Ele ativará a extensão `wikilinks_title_after_pipe` ou `wikilinks_title_before_pipe` dependendo da configuração de como seus links wiki estão configurados. Em seguida, ele aplicará a extensão `mark` que orienta o Pandoc a interpretar corretamente os intervalos de destaque (`==mark==`). Isso alterará a configuração do leitor Markdown do perfil. Se você já especificou ambas as extensões corretamente em seu leitor (por exemplo, `reader: gfm+mark+wikilinks_title_before_pipe`), isso não mudará nada.
 
@@ -62,9 +62,9 @@ Finalmente, o Zettlr garantirá que a chave `filters` exista e adicionará todos
 
 Agora ele adiciona quaisquer propriedades especiais que o plug-in correspondente exija ao arquivo de padrões e grave o arquivo de padrões alterado no disco. Essas propriedades incluem as chaves `input-files` e `output-file` que informam ao Pandoc quais arquivos ler e para onde exportar. Ambos serão sempre fornecidos como caminhos absolutos.
 
-**Dica:**
-
+::: tip
 As diversas maneiras de especificar a configuração do Pandoc podem ser difíceis de entender. Para entender qual configuração você pode especificar, onde e como, leia a [página de documentação sobre arquivos padrão](./defaults-files.md).
+:::
 
 ### 3. Execute o Pandoc
 

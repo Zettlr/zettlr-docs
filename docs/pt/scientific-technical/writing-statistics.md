@@ -14,9 +14,9 @@ Esta estratégia é bastante simples e direta, mas vem com algumas ressalvas:
 * Os contadores são específicos para serem rápidos e não precisos, por isso empregam heurísticas muito básicas e podem não refletir com precisão, especialmente contagens de caracteres em escritas não latinas, como árabe, tâmil, chinês ou japonês.
 * Até novembro de 2024, o Zettlr rastreava apenas contagens de palavras, não contagens de caracteres, portanto, havia uma diferença nos dados históricos
 
-**Dica:**
-
-    Se quiser adaptar suas estatísticas de escrita manualmente de acordo com o fato, você pode modificar o arquivo `stats.json` no diretório de dados do aplicativo. Observe que o Zettlr deve ser fechado antes que você possa adaptar o arquivo, caso contrário, o aplicativo substituirá suas alterações. Você pode encontrar o diretório de dados nas [instruções de configuração](../getting-started/setup.md).
+::: tip
+Se quiser adaptar suas estatísticas de escrita manualmente de acordo com o fato, você pode modificar o arquivo `stats.json` no diretório de dados do aplicativo. Observe que o Zettlr deve ser fechado antes que você possa adaptar o arquivo, caso contrário, o aplicativo substituirá suas alterações. Você pode encontrar o diretório de dados nas [instruções de configuração](../getting-started/setup.md).
+:::
 
 ## Visualizando suas estatísticas
 

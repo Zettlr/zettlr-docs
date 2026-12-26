@@ -6,9 +6,9 @@ Depois de [instalar o Zettlr](../getting-started/setup.md) e iniciar o aplicativ
 
 Você também pode optar por pular este assistente de configuração e alterar qualquer configuração posteriormente.
 
-**Observação:**
-
-    Você não pode cometer nenhum erro aqui. Este guia de configuração simplesmente altera as configurações de preferência que você mesmo pode alterar posteriormente na caixa de diálogo de seleção, se não estiver satisfeito com algumas de suas escolhas no guia de configuração.
+::: note
+Você não pode cometer nenhum erro aqui. Este guia de configuração simplesmente altera as configurações de preferência que você mesmo pode alterar posteriormente na caixa de diálogo de seleção, se não estiver satisfeito com algumas de suas escolhas no guia de configuração.
+:::
 
 ## Uma primeira olhada no Zettlr
 
@@ -20,9 +20,9 @@ Depois de concluir o assistente de configuração, uma janela principal do Zettl
 
 ![user_interface_first_start.png](../img/user_interface_first_start.png)
 
-**Observação:**
-
-    Há também uma quarta seção, uma barra lateral, à direita. Não é mostrado por padrão. Você pode clicar no ícone da barra lateral à direita da barra de ferramentas para fazê-lo aparecer. Esta barra lateral inclui comentários para um índice, referências, arquivos relacionados e ativos relacionados a qualquer arquivo que você esteja visualizando atualmente.
+::: tip The Sidebar
+Há também uma quarta seção, uma barra lateral, à direita. Não é mostrado por padrão. Você pode clicar no ícone da barra lateral à direita da barra de ferramentas para fazê-lo aparecer. Esta barra lateral inclui comentários para um índice, referências, arquivos relacionados e ativos relacionados a qualquer arquivo que você esteja visualizando atualmente.
+:::
 
 ## A importância dos espaços de trabalho
 
@@ -32,9 +32,9 @@ O Zettlr também permite que você abra arquivos arbitrários, porque às vezes 
 
 Assim, para aproveitar ao máximo o Zettlr, recomendamos fortemente que você designe uma ou mais pastas em algum lugar do seu computador como áreas de trabalho onde você trabalha principalmente. Para se inspirar sobre quais pastas você pode querer criar, a [próxima seção explicada as áreas de trabalho em profundidade](./workspaces.md).
 
-**Aviso:**
-
+::: warning
 **Recomendamos fortemente** que você faça backup regularmente de seus espaços de trabalho. O método mais simples é usar um provedor de armazenamento em nuvem (como Dropbox, Google Drive, OneDrive ou iCloud) e criar os espaços de trabalho nele. Dessa forma, todos os seus arquivos serão copiados automaticamente. Além disso, você também deve fazer backup dos arquivos em um dispositivo de armazenamento externo.
+:::
 
 ## Trabalhando no tutorial
 

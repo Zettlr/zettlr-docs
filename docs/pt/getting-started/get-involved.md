@@ -27,9 +27,9 @@ Agradecemos qualquer ajuda na tradução do aplicativo em todos os idiomas do pl
 
 As traduções são mantidas [junto com o código-fonte deste aplicativo em nosso repositório](https://github.com/Zettlr/Zettlr/tree/develop/static/lang). Para traduzir, você precisará de uma conta GitHub, mas não requer conhecimento técnico.
 
-**Observação:**
-
+::: tip
 Se você possui conhecimento técnico, também pode pular a explicação abaixo e [clonar o repositório](https://github.com/Zettlr/Zettlr) diretamente.
+:::
 
 Para melhorar uma tradução, vá até a pasta `static/lang` e baixe o arquivo `*.po` que corresponde ao código do idioma que você deseja melhorar (por exemplo, `pt-BR.po` para português brasileiro).
 
@@ -41,9 +41,9 @@ Depois de modificar a tradução ao seu gosto, é hora de adicionar as traduçõ
 
 Se você deseja criar uma tradução para um idioma que ainda não existe, o processo é um pouco mais complicado.
 
-**Observação:**
-
-    Se você não confia em suas próprias habilidades para criar uma nova tradução, entre em contato conosco. Teremos o maior prazer em criar o arquivo correspondente para que você possa seguir as etapas mais simples acima.
+::: tip
+Se você não confia em suas próprias habilidades para criar uma nova tradução, entre em contato conosco. Teremos o maior prazer em criar o arquivo correspondente para que você possa seguir as etapas mais simples acima.
+:::
 
 1. Para criar um novo arquivo de tradução, certifique-se de que o sistema `gettext` esteja instalado em seu computador
 2. Clone o repositório: `git clone https://github.com/Zettlr/Zettlr.git`
@@ -57,6 +57,6 @@ Para começar a desenvolver, [bifurque o repositório](https://github.com/Zettlr
 
 Se você está começando a trabalhar em algo, lembre-se de anunciar isso no Issue Tracker para que possamos saber que não está funcionando.
 
-**Observação:**
-
+::: note
 [O guia de desenvolvimento pode ser encontrado em nosso README](https://github.com/Zettlr/Zettlr#contributing-code), incluindo instruções de configuração e uma documentação dos comandos disponíveis.
+:::

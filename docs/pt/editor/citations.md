@@ -6,9 +6,9 @@ Uma característica central do Zettlr é seu forte integração com implicaçõe
 
 Antes que o Zettlr possa acessar suas referências, você precisará exportar sua biblioteca para um arquivo que o Zettlr possa ler. Para saber como isso funciona, [compilamos um guia completo sobre como fazer isso com Zotero](../guides/reference-manager-integration.md).
 
-**Dica:**
-
-    Se você já estiver usando bibliotecas de referência BibTeX ou BibLaTeX, não precisará fazer nada além de carregar o arquivo no Zettlr. Se você usa Zotero, EndNote ou um gerenciador de referências que não funciona diretamente com arquivos, você precisará exportá-lo primeiro.
+::: tip
+Se você já estiver usando bibliotecas de referência BibTeX ou BibLaTeX, não precisará fazer nada além de carregar o arquivo no Zettlr. Se você usa Zotero, EndNote ou um gerenciador de referências que não funciona diretamente com arquivos, você precisará exportá-lo primeiro.
+:::
 
 ## Habilitando protetores
 
@@ -18,9 +18,9 @@ Para isso, abra as preferências do Zettlr, navegue até “Citações” e loca
 
 ![preferences_citations.png](../img/preferences_citations.png)
 
-**Dica:**
-
-    Se você precisar usar arquivos de biblioteca por arquivo, em vez de globalmente, poderá especificar o arquivo com a palavra-chave `bibliography` no frontmatter YAML. Incluímos instruções [mais abaixo nesta página](#using-a-file-specific-library).
+::: tip
+Se você precisar usar arquivos de biblioteca por arquivo, em vez de globalmente, poderá especificar o arquivo com a palavra-chave `bibliography` no frontmatter YAML. Incluímos instruções [mais abaixo nesta página](#using-a-file-specific-library).
+:::
 
 ### Habilitar a configuração “Renderizar configurações”
 
@@ -41,11 +41,11 @@ A captura de tela demonstra isso com o seletor Zotero com o qual você deve esta
 
 Você pode ver o prefixo em amarelo, a citação real em verde, o localizador em rosa e o sufixo em verde-azulado.
 
-**Dica:**
+::: tip
+Apenas o citekey é necessário para criar uma citação. Todas as outras peças são opcionais.
 
-    Apenas o citekey é necessário para criar uma citação. Todas as outras peças são opcionais.
-
-    A primeira coisa a considerar é que **Zettlr não usa o seletor de restrições do Zotero**. Em vez disso, utilize a sintaxe de citação do Pandoc. A sintaxe de citação do Pandoc é equivalente ao seletor de instruções, mas em vez de usar uma interface gráfica para modificar sua citação, você escreve todas as partes de sua citação diretamente. Isso pode ser muito mais rápido quando você estiver sintonizado com a sintaxe.
+A primeira coisa a considerar é que **Zettlr não usa o seletor de restrições do Zotero**. Em vez disso, utilize a sintaxe de citação do Pandoc. A sintaxe de citação do Pandoc é equivalente ao seletor de instruções, mas em vez de usar uma interface gráfica para modificar sua citação, você escreve todas as partes de sua citação diretamente. Isso pode ser muito mais rápido quando você estiver sintonizado com a sintaxe.
+:::
 
 A sintaxe para escrever uma citação usando a sintaxe Pandoc é quase a mesma que será quando renderizada:
 
@@ -55,9 +55,9 @@ This is some text [see @Ermakoff2013, p. 45ff for a discussion].
 
 Como você pode ver, a sintaxe de citação reflete exatamente como as periodicidades regulares no texto são escritas. O benefício? Zettlr e Pandoc são inteligentes o suficiente para pegar essas informações e formatá-las **independentemente do estilo de citação que você usa**!
 
-**Dica:**
-
-    Embora o seletor Zotero ofereça uma caixa de seleção para "omitir o autor" de uma obra (ou seja, exibir apenas o ano), você pode obter a mesma funcionalidade acrescentando um hifen à chave de citação (`-`).
+::: tip
+Embora o seletor Zotero ofereça uma caixa de seleção para "omitir o autor" de uma obra (ou seja, exibir apenas o ano), você pode obter a mesma funcionalidade acrescentando um hifen à chave de citação (`-`).
+:::
 
 Exemplo: A citação `[-@Ermakoff2013]` seria renderizada como `(2013)` sem o autor.
 
@@ -102,23 +102,23 @@ Nesse caso, o Zettlr irá sugerir automaticamente citekeys da sua biblioteca par
 
 Como você pode ver na captura de tela, conforme você percorre as entradas, o Zettlr mostra as informações bibliográficas em uma tip adicional ao lado da entrada. Isso ajuda a verificar se você tem uma entrada correta, especialmente em casos (como você pode ver na captura de tela) em que você tem várias publicações por ano.
 
-**Observação:**
+::: note
+Se não for fornecer uma lista de referências possíveis, pode haver um problema com o arquivo de banco de dados que você configurou anteriormente.
 
-    Se não for fornecer uma lista de referências possíveis, pode haver um problema com o arquivo de banco de dados que você configurou anteriormente.
-
-    Assim que o preenchimento automático completar o citekey, ele usará sua sintaxe preferida para inserir a citação. Isso insira um colchete de fechamento, se necessário, ou adicione colchetes atrás da citekey, dependendo de sua configuração.
+Assim que o preenchimento automático completar o citekey, ele usará sua sintaxe preferida para inserir a citação. Isso insira um colchete de fechamento, se necessário, ou adicione colchetes atrás da citekey, dependendo de sua configuração.
+:::
 
 ![preferences_citations.png](../img/preferences_citations.png)
 
 Você pode alterar o formato como o Zettlr preencher automaticamente as teclas de navegação até a seção Preferências → “Citações”. Aqui você pode escolher um dos três tipos de instruções acima. Isso é útil especialmente se você costuma usar referências no texto.
 
-**Dica:**
+::: tip
+Observe que os *estilos* de citação às vezes podem personalizar ainda mais a forma como as especificações são realmente renderizadas. Por exemplo, alguns estilos de citação nas ciências naturais exigem que as instruções sejam referidas apenas por número. Este requisito específico será aplicado assim que você exportar um arquivo. **O próprio Zettlr sempre usará um estilo de citação no texto padrão para visualizar seus arquivos. Portanto, suas exportações podem ser diferentes.**
+:::
 
-    Observe que os *estilos* de citação às vezes podem personalizar ainda mais a forma como as especificações são realmente renderizadas. Por exemplo, alguns estilos de citação nas ciências naturais exigem que as instruções sejam referidas apenas por número. Este requisito específico será aplicado assim que você exportar um arquivo. **O próprio Zettlr sempre usará um estilo de citação no texto padrão para visualizar seus arquivos. Portanto, suas exportações podem ser diferentes.**
-
-**Dica:**
-
-    O recurso de sugestão automática do Zettlr para inserir citekeys é extremamente útil. Dito isto, pode haver momentos em que você queira recortar e colar uma chave de citação diretamente do seu gerenciador de referências. Se você estiver usando Zotero com o plugin BetterBibTeX, o plugin vem com recursos para agilizar esse processo, que requer uma configuração única. No Zotero, vá ao menu `Settings` e selecione `Better BibTeX` na barra lateral para abrir as configurações do plugin. Role até a seção chamada `Quick-Copy` e escolha `Pandoc citation` no menu `Quick-Copy format`. Em seguida, selecione `Export` na barra lateral `Settings`. No menu suspenso denominado `Item Format`, selecione a opção denominada `Better BibTeX Citation Key Quick Copy`. Isso conclui a configuração necessária.
+::: tip
+O recurso de sugestão automática do Zettlr para inserir citekeys é extremamente útil. Dito isto, pode haver momentos em que você queira recortar e colar uma chave de citação diretamente do seu gerenciador de referências. Se você estiver usando Zotero com o plugin BetterBibTeX, o plugin vem com recursos para agilizar esse processo, que requer uma configuração única. No Zotero, vá ao menu `Settings` e selecione `Better BibTeX` na barra lateral para abrir as configurações do plugin. Role até a seção chamada `Quick-Copy` e escolha `Pandoc citation` no menu `Quick-Copy format`. Em seguida, selecione `Export` na barra lateral `Settings`. No menu suspenso denominado `Item Format`, selecione a opção denominada `Better BibTeX Citation Key Quick Copy`. Isso conclui a configuração necessária.
+:::
 
 A partir de agora, você pode selecionar um ou vários itens no Zotero e arrastá-los para o painel do editor Zettlr para inserir instruções. Se preferir copiar e colar citekeys, você pode fazer isso selecionando uma entrada no Zotero e usando uma combinação de teclas <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> para copiar ou citekey para a área de transferência.
 
@@ -128,9 +128,9 @@ Para obter mais informações sobre como usar as restrições de acordo com o me
 
 Conforme você cita, o Zettlr irá gerar automaticamente uma bibliografia de visualização na [barra lateral](../sidebar/index.md). Você pode abrir a barra lateral com o botão mais à direita da barra de ferramentas e navegar até o guia bibliografia. Esta bibliografia será automaticamente anexada ao seu documento quando você exportá-lo.
 
-**Observação:**
-
-    Apenas com permissão no texto, a bibliografia será renderizada com um estilo simples na barra lateral. Sempre que você exportar seu arquivo, a bibliografia também será formatada corretamente usando o estilo de citação de sua escolha.
+::: note
+Apenas com permissão no texto, a bibliografia será renderizada com um estilo simples na barra lateral. Sempre que você exportar seu arquivo, a bibliografia também será formatada corretamente usando o estilo de citação de sua escolha.
+:::
 
 ## Usando uma biblioteca específica de arquivo
 
@@ -146,9 +146,9 @@ bibliography: ./assets/references.json
 ---
 ```
 
-**Observação:**
-
-    Observe que, embora você possa adicionar vários arquivos de biblioteca a esta propriedade, o Zettlr só pode manipular um e, portanto, selecionará apenas o primeiro arquivo de bibliografia.
+::: note
+Observe que, embora você possa adicionar vários arquivos de biblioteca a esta propriedade, o Zettlr só pode manipular um e, portanto, selecionará apenas o primeiro arquivo de bibliografia.
+:::
 
 ## Alterando o estilo de citação
 
@@ -189,9 +189,9 @@ Personalize “Referências” de acordo com sua preferência (por exemplo, “B
 
 Especificar `reference-section-title` em um perfil de exportação aplicará este título a todos os arquivos. Mas e se você quiser que alguns arquivos tenham um cabeçalho de seção diferente? Pandoc permite que você também forneça esse rótulo usando o [frontmatter YAML](./yaml-frontmatter.md). Para fazer isso, basta colocar `reference-section-title` em sua própria linha (não recuperada) no frontal YAML de um arquivo.
 
-**Aviso:**
-
+::: warning
 O perfil de exportação substitui `reference-section-title` do frontmatter. Isso significa que, se você especificar `reference-section-title: Bibliography` em seu frontmatter, mas tiver colocado um `reference-section-title: References` na propriedade `metadata` de seu perfil de exportação, o Pandoc usará o último, e não o primeiro. É por isso que os perfis integrados do Zettlr não são fornecidos com um padrão para `reference-section-title` integrado. Para alguns casos de uso, pode ser mais fácil omitir `reference-section-title` totalmente do perfil de exportação e especificá-lo manualmente para cada arquivo. Você também pode usar [Snippets](./snippets.md) para fornecer modelos para vários tipos de relatórios que vêm com o `reference-section-title` correto.
+:::
 
 ### Especificando a localização da lista de referências
 
@@ -216,13 +216,13 @@ Some appendix information...
 
 Pandoc substituirá a construção de colchetes de três pontos por sua lista de referências.
 
-**Aviso:**
-
+::: danger
 Se você especificar especificamente a localização de suas referências colocando um contêiner `#refs`, o Pandoc irá ignorar seu `reference-section-title`. Neste caso, você deve especificar o título manualmente (conforme mostrado no exemplo).
+:::
 
-**Dica:**
-
+::: tip
 Isso também implica que você possa fornecer uma lista de referências de várias partes. Pandoc colocará uma lista de referências em qualquer contêiner com o ID `#refs`. Você pode ler mais sobre como colocar a bibliografia no [manual Pandoc](https://pandoc.org/MANUAL.html#placement-of-the-bibliography).
+:::
 
 ### Formatando a lista de referências
 
@@ -239,9 +239,9 @@ A classe `hanging-indent` ativará forçosamente um recuo deslocado mesmo para e
 
 Os atributos `entry-spacing` e `line-spacing` respectivamente determinam quanto espaço deve haver entre entradas individuais e linhas. Eles são fornecidos em pontos percentuais, onde `1` é igual a 100%. Portanto, um espaçamento de entrada de `0` garantirá que as entradas individuais sejam consecutivas, enquanto um espaçamento de entrada de `2` significará que há duas linhas de distância entre cada entrada.
 
-**Observação:**
-
-    O suporte para estas regras de formatação não é totalmente claro. Alguns estilos de citação e alguns perfis de exportação parecem imunes à alteração do espaçamento entre linhas. Use-os com cautela. Para controlar melhor a formatação, continue lendo.
+::: note
+O suporte para estas regras de formatação não é totalmente claro. Alguns estilos de citação e alguns perfis de exportação parecem imunes à alteração do espaçamento entre linhas. Use-os com cautela. Para controlar melhor a formatação, continue lendo.
+:::
 
 A segunda rota para ajustar a formatação da lista de referências é sobrescrever diretamente os estilos. Isso lhe dá mais controle sobre a lista de referências, mas dependendo de como você faz isso, você pode se restringir a apenas um único destino de exportação. Por exemplo, para alterar a forma como as referências são exibidas em HTML, você precisará usar CSS. Para alterar como eles são desejados em arquivos PDF, você precisará usar as disposições do LaTeX (ou cláusulas Typst ou tectônicas, dependendo de qual mecanismo você utiliza).
 
@@ -269,9 +269,9 @@ O exemplo acima renderizaria uma lista de referências com um recuo negativo de 
 
 O exemplo acima é um bom lugar para começar. Você pode pesquisar mais comprimentos para ajustá-los e ajustá-los ao seu gosto.
 
-**Dica:**
-
+::: tip
 Se você estiver enviando, por exemplo, para um jornal STEM que fornece seu próprio modelo LaTeX, você pode usar esse modelo diretamente para exportar seu arquivo, garantindo que tudo já funcione conforme o esperado.
+:::
 
 ## Acessando o PDF de uma referência do Zettlr
 

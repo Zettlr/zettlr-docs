@@ -2,17 +2,17 @@
 
 Como qualquer software, o Zettlr pode causar problemas de vez em quando. Esta página contém instruções sobre como resolver muitos desses problemas e também como ajudar os desenvolvedores a resolver seus problemas mais rapidamente, caso eles ocorram. Temos anos de experiência e, como tal, as opções abaixo devem funcionar na maioria dos casos.
 
-**Observação:**
-
+::: note
 Tente as etapas apresentadas aqui e consulte [as perguntas frequentes](../reference/faq.md) primeiro se encontrar algum problema. Essas etapas não resolvem seu problema, [pergunte à nossa comunidade](get-involved.md/#join-the-community). Se nossa comunidade também não puder ajudá-lo, abra um problema no GitHub. Leia as instruções abaixo para descobrir como fornecer todas as informações que você precisa.
+:::
 
 ## 1. Tente desligar e ligar novamente
 
 Muitos problemas podem ser resolvidos simplesmente saindo do Zettlr e reiniciando-o. Às vezes, reiniciar o computador também pode ajudar.
 
-**Observação:**
-
-    Se você puder reproduzir o problema de forma confiável, ou seja: o problema *sempre* aparece após você executar uma ação específica, isso indica que você encontrou um bug replicável. Nesse caso, forneça-nos estas etapas para abrir um problema.
+::: note
+Se você puder reproduzir o problema de forma confiável, ou seja: o problema *sempre* aparece após você executar uma ação específica, isso indica que você encontrou um bug replicável. Nesse caso, forneça-nos estas etapas para abrir um problema.
+:::
 
 ## 2. Instale a versão mais recente
 
@@ -24,9 +24,9 @@ Muitos problemas foram corrigidos em versões mais recentes. Se você encontrar 
 
 O aplicativo irá reiniciar imediatamente e recriar o cache FSAL. Principalmente se você tiver um computador mais lento, um disco mais lento ou simplesmente tiver muitos arquivos carregados, essa atualização atualizará algum tempo. O Zettlr só mostrará uma janela do aplicativo depois de concluir a recriação do cache FSAL, portanto, pode levar vários segundos ou até mais. Seja paciente durante este processo – a próxima atualização do aplicativo será rápida novamente.
 
-**Observação:**
-
+::: note
 Alternativamente, existem duas maneiras manuais de fazer o mesmo, que listamos aqui apenas caso você precise delas. Em ambos os casos, primeiro comprovou-se que o Zettlr está fechado. Então, para a opção (a), vá para a pasta de configuração do Zettlr e apenas remova o diretório `fsal/cache`. A opção (b) é iniciar o Zettlr a partir da linha de comando com o sinalizador `--clear-cache`.
+:::
 
 ## 4. Tente redefinir o aplicativo
 
@@ -68,20 +68,20 @@ Certifique-se de incluir:
 
 * Uma descrição concisa do que acontece e do que você espera que aconteça
 * Como você pode desencadear esse problema? Seja preciso aqui para que possamos reproduzir o problema do nosso lado
-*Inclui capturas de tela ou screencasts inteiros para demonstrar o problema. Muitas vezes, as imagens “dizem mais do que mil palavras”.
+* Inclui capturas de tela ou screencasts inteiros para demonstrar o problema. Muitas vezes, as imagens “dizem mais do que mil palavras”.
 * Também fornece entradas de log. Você pode encontrar os logs ativando o modo de depuração e selecionando “Desenvolver” → “Abrir logs”. Os logs também podem ser encontrados no caminho de dados do aplicativo Zettlr (veja a etapa 4 acima) na pasta “logs”, caso você não possa usar o aplicativo para visualizá-los.
 
-**Observação:**
-
-    Se você abrir um problema no GitHub, certifique-se de receber notificações. Geralmente temos perguntas de envio sobre o seu problema. Quanto mais rápido você responder, mais rápido poderemos resolver seu problema. Se ninguém responder ao seu problema, isso pode indicar que não temos certeza de como ajudá-lo. Nesse caso, pode ser útil reformular o problema ou adicionar informações adicionais.
+::: note
+Se você abrir um problema no GitHub, certifique-se de receber notificações. Geralmente temos perguntas de envio sobre o seu problema. Quanto mais rápido você responder, mais rápido poderemos resolver seu problema. Se ninguém responder ao seu problema, isso pode indicar que não temos certeza de como ajudá-lo. Nesse caso, pode ser útil reformular o problema ou adicionar informações adicionais.
+:::
 
 ## 7. Reverter para uma versão anterior
 
 Às vezes, um problema pode prejutipr sua produtividade. Alguns usuários decidem reverter para uma versão anterior até que possamos corrigir o problema. Não recomendamos isso, pois pode causar uma série de outros problemas, então faça por sua conta e risco.
 
-**Aviso:**
-
-    Sempre faça backup de tudo antes de reverter! Nunca execute apenas uma versão mais antiga. Isso pode levar à perda de dados ou corromper os arquivos de configuração necessários ao Zettlr.
+::: warning
+Sempre faça backup de tudo antes de reverter! Nunca execute apenas uma versão mais antiga. Isso pode levar à perda de dados ou corromper os arquivos de configuração necessários ao Zettlr.
+:::
 
 Embora nossa página inicial exiba apenas a versão estável mais recente, você sempre pode encontrar todas as versões (mesmo as antigas) em [nossa página de versões do GitHub](https://github.com/Zettlr/Zettlr/releases).
 
