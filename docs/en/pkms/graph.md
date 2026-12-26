@@ -40,7 +40,7 @@ The actual placement of the vertices as well as the distance to other vertices *
 
 ## Opening the graph view
 
-The graph view is currently not available via a prominently placed button. You can access the graph view by opening the statistic information window found in the toolbar and navigating with the "more statistics..." button to a seperate window shown in the screenshot below. 
+The graph view is currently not available via a prominently placed button. You can access the graph view by opening the statistic information window found in the toolbar and navigating with the "more statistics..." button to a separate window shown in the screenshot below. 
 
 ## Interacting with the graph view
 
