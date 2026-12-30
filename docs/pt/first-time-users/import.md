@@ -1,4 +1,4 @@
-# Migrando do Word
+# Importando documentos do Word e outros para o Zettlr
 
 A maioria dos novos usuários do Zettlr usa principalmente Word, LibreOffice ou algum outro processador de texto para escrever. No entanto, o Zettlr não pode abrir diretamente arquivos Word ou OpenDocument. Mas o que você pode fazer é importante. Aqui explicamos como fazer isso.
 
@@ -8,7 +8,7 @@ Agora, outra caixa de diálogo será aberta permitindo que você selecione **qua
 
 Repita esse processo para cada destino e conjunto de arquivos a serem importados.
 
-## Tipos de arquivos suportados
+## Tipos de Arquivos Suportados
 
 Zettlr utiliza Pandoc para baixar arquivos e, portanto, podemos oferecer uma ampla variedade de arquivos diferentes. O principal requisito para importar um arquivo é que o Pandoc suporte o formato do arquivo e que ele possa ser convertido em um arquivo Markdown.
 
@@ -44,10 +44,10 @@ Zettlr examinará a extensão do arquivo para determinar o tipo de documento e s
 | `*.jira` | Problemas de Jira |
 
 ::: tip
-O Zettlr usará o primeiro perfil de importação que possui o leitor otimizado para importar um arquivo. Portanto, se você adicionou perfis Pandoc que apoiam o mesmo leitor, fique atento à ordem de classificação dos perfis. Se esta for a primeira vez que você usa o aplicativo, o Zettlr terá apenas um perfil por tipo de arquivo.
+Na verdade, o Zettlr pode importar ainda mais formatos de arquivo do que os listados. No entanto, para manter o aplicativo mais focado, ele só vem com formatos de arquivo comumente encontrados, e não todos eles. Para permitir que o Zettlr importe ainda mais formatos de arquivo, consulte a seção sobre [criação de perfis ("arquivos padrão")](../export/defaults-files.html).
 :::
 
-## Personalizando como o Zettlr importa arquivos
+## Personalizando Como o Zettlr Importa Arquivos
 
 Por padrão, o Zettlr aplicará padrões sensatos aos seus arquivos importados. No entanto, pode ser que você queira personalizar a forma como ele importa os arquivos. Para fazer isso, você pode adaptar as perfis de importação. Você pode fazer isso no gerenciador de ativos (“Zettlr” → “Gerenciador de ativos” no macOS, “Arquivo” → “Configurações” → “Gerenciador de ativos” no Windows e Linux).
 
@@ -57,7 +57,7 @@ O gerenciador de ativos possui uma seção para importação de arquivos. A list
 
 Consulte a [página de documentação correspondente para arquivos padrão](../export/defaults-files.md) para saber como ajustar as.
 
-## Trabalhando com colegas de trabalho
+## Trabalhando com Colegas de Trabalho
 
 O mesmo processo também funciona se você trabalha com colegas que trabalham exclusivamente com Word: Para eles, você pode exportar arquivos Markdown para `docx` e fazer com que, por exemplo, comentem em seus arquivos. Depois que eles enviarem seu arquivo de volta, você poderá importá-lo novamente para o Zettlr.
 

@@ -8,7 +8,7 @@ Você pode abrir as instruções <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kb
 
 ![global_search_empty.png](../img/global_search_empty.png)
 
-## Iniciando uma pesquisa
+## Iniciando uma Pesquisa
 
 Para iniciar uma pesquisa, insira os termos de pesquisa no campo de consulta. A seção “Compondo uma Consulta” abaixo demonstra como você pode otimizar sua pesquisa. Opcionalmente, você pode restringir a procura a qualquer diretório contido em suas áreas de trabalho. Ao terminar, clique em “Pesquisar” para iniciar a pesquisa.
 
@@ -20,11 +20,11 @@ Você sempre pode interromper uma pesquisa clicando no botão “x” próximo a
 
 ![global_search_example.png](../img/global_search_example.png)
 
-A captura da tela acima mostra um exemplo dessa pesquisa de texto completo. No topo você pode ver o termo de pesquisa “sociologia”. Abaixo dos controles, você pode ver que o Zettlr encontrou 1.276 correspondências em 346 arquivos em todos os espaços de trabalho.
+A captura da tela acima mostra um exemplo dessa pesquisa de texto completo. No topo você pode ver o termo de pesquisa “Sociologia”. Abaixo dos controles, você pode ver que o Zettlr encontrou 1.276 correspondências em 346 arquivos em todos os espaços de trabalho.
 
 Finalmente, na parte inferior, você pode ver alguns dos resultados da pesquisa. Os resultados da pesquisa serão sempre classificados por relevância.
 
-## Os resultados da pesquisa
+## Os Resultados da Pesquisa
 
 À medida que o Zettlr encontra mais correspondências em seus arquivos, ele preenche a lista de resultados da pesquisa abaixo dos controles. Cada arquivo no qual o Zettlr encontrou uma correspondência é um resultado.
 
@@ -42,7 +42,7 @@ Abaixo deste cabeçalho, um item de resultado contém uma enumeração de cada c
 
 Se o próprio nome do arquivo tiver sido correspondido, ele será mostrado como a primeira correspondência sem um número de linha e destacado por completo.
 
-## Navegando nos resultados da pesquisa
+## Navegando nos Resultados da Pesquisa
 
 Para continuar trabalhando com os resultados da pesquisa, você pode fazer várias coisas.
 
@@ -52,7 +52,7 @@ Segundo, você pode clicar em qualquer partida individual. Isso abrirá o arquiv
 
 Por último, você também pode clicar com o botão direito na correspondência do resultado da pesquisa. Isso permite copiar os resultados para a área de transferência, por exemplo, para colá-los em outro lugar.
 
-## Compondo uma consulta
+## Compondo uma Consulta
 
 Zettlr utiliza uma pesquisa booleana. Você pode usar vários operadores para especificar exatamente o que está procurando:
 
@@ -65,10 +65,11 @@ Zettlr utiliza uma pesquisa booleana. Você pode usar vários operadores para es
 Enquanto os operadores `AND`, `OR` e `Correspondência exata` funcionam atribuindo pesos (um arquivo que atenda a todos os critérios de pesquisa será considerado muito relevante, enquanto arquivos que não correspondam a todos os termos de pesquisa são considerados menos relevantes), o operador `NOT` exclui definitivamente os arquivos. Assim, enquanto uma pesquisa por `barco navio` também incluiria arquivos contendo apenas um dos dois termos (embora com uma pontuação de relevância muito menor), uma pesquisa por `!barco navio` excluirá definitivamente todos os arquivos que contenham a palavra barco.
 :::
 
-É claro que você pode encadear todos esses operadores. Assim, você poderia pesquisar por `“Barco Navio” |
 
-Não se preocupe se você não se lembrar da palavra completa que está procurando: o Zettlr tentará combinar seus termos de pesquisa também com palavras parciais, de modo que a palavra “soldado” corresponderia a “Stormtrooper” e também a “Troopership”, e a frase “Boat Ship” corresponderia a “Steamboat Ship”. **As pesquisas também não diferenciam as autoridades de minúsculas**. Assim, você não precisa se preocupar com pequenos erros de digitação que podem ocorrer em alguns arquivos.
+Claro, você pode encadear todos esses operadores. Então você pode pesquisar por `"Navio-barco" | capitão do navio` para exibir apenas arquivos que contenham a frase exata “Navio-barco” ou a palavra “navio” e que também incluam a palavra “capitão”
 
-## Relevância dos resultados da pesquisa
+Não se preocupe se você não se lembrar da palavra completa que está procurando: o Zettlr tentará combinar seus termos de pesquisa também com palavras parciais, de modo que a palavra “trooper” corresponderia a “Stormtrooper” e também a “Troopership”, e a frase “Boat Ship” corresponderia a “Steamboat Ship”. **As pesquisas também não diferenciam as autoridades de minúsculas**. Assim, você não precisa se preocupar com pequenos erros de digitação que podem ocorrer em alguns arquivos.
 
-Para obter os melhores resultados, o Zettlr pesará diferentes tipos de partidas de maneiras diferentes. Por exemplo, uma correspondência exata no título pode ser um sinal de que o arquivo é altamente relevante para você. Portanto, Zettlr terá um peso mais pesado do que outras partidas. Além disso, se um termo de pesquisa tiver correspondência com distinção entre autoridades e minúsculas, essa correspondência receberá uma pontuação mais alta do que se o termo correspondente apenas com distinção entre autoridades e minúsculas (ou seja, houve uma diferença na capitalização).
+## Relevância dos Resultados da Pesquisa
+
+Para obter melhores resultados, o Zettlr avaliará diferentes tipos de correspondências de forma diferente. Por exemplo, uma correspondência exata no título pode ser um sinal de que o arquivo é altamente relevante para você. Portanto, o Zettlr pesará mais que outras partidas. Além disso, se um termo de pesquisa tiver correspondido a maiúsculas e minúsculas, essa correspondência receberá uma pontuação mais alta do que se o termo tivesse correspondido apenas a maiúsculas e minúsculas (ou seja, houve uma diferença na capitalização).

@@ -1,23 +1,12 @@
+---
+prev: ./index.md
+---
+
 # Matemática
 
 Zettlr oferece suporte à escrita de matemática e fórmulas usando a biblioteca KaTeX.
 
 Para inserir código matemático, coloque suas fórmulas entre cifras (`$...$`). Para adicionar um bloco matemático, use (`$$...$$`).
-
-Alguns exemplos:
-
-```markdown
-Everybody should know Euler's formula: $e^{ \pm i\theta } = \cos \theta \pm i\sin \theta$ 
-
-These are Euler's most famous equations:
-
-$$
-\begin{aligned}
-e^{ \pm i\theta } & = \cos \theta \pm i\sin \theta    \\
-e^{i \pi} & = -1
-\end{aligned}
-$$
-```
 
 ::: note
 Para evitar confusão com quantias de dinheiro, não são permitidos espaços entre a matemática embutida e os cifrões.
@@ -25,9 +14,19 @@ Para evitar confusão com quantias de dinheiro, não são permitidos espaços en
 
 Por padrão, a matemática é renderizada usando realce de sintaxe. No entanto, o Zettlr também pode pré-renderizar conteúdo matemático. Para fazer isso, certifique-se de ativar o renderizador correspondente nas configurações e certifique-se de que seu modo de renderização esteja definido como “Visualização” e não “bruto”.
 
-O exemplo acima é renderizado assim:
+::: pré-visualização Exemplos de equações matemáticas. Clique para visualizar a fonte Markdown:
+Todos deveriam conhecer a fórmula de Euler: $e^{ \pm i\theta } = \cos \theta \pm i\sin \theta$
 
-![Equações LaTeX renderizadas](../img/math_example.png)
+Estas são as equações mais famosas de Euler:
+
+$$
+\begin{alinhado}
+e^{ \pm i\theta } & = \cos \theta \pm i\sin \theta \\
+e^{i \pi} & = -1
+\end{alinhado}
+$$
+
+:::
 
 ::: tip
 KaTeX é quase totalmente compatível com MathTeX. No entanto, permanecem algumas discrepâncias. Se você exportar um documento contendo matemática para LaTeX, certifique-se de que os blocos de código sejam renderizados especificamente. Para exportações HTML, você pode especificar a biblioteca KaTeX (o padrão é MathJax).

@@ -36,9 +36,9 @@ Interação
 
 : Clique com o botão esquerdo para alterar suas mágicas.
 
-## Modo de renderização
+## Modo de Renderização
 
-Este controle permite alternar o modo de renderização entre “visualização” (WYSIWYG) e “bruto” (WYSIWYM). Isso permite que você alterne rapidamente entre a sintaxe pura do Markdown e a visualização de elementos pré-renderizados.
+Este controle permite alternar o modo de renderização entre "prévia" (WYSIWYG) e “bruto” (WYSIWYM). Isso permite que você alterne rapidamente entre a sintaxe pura do Markdown e a visualização de elementos pré-renderizados.
 
 ![statusbar_rendering.png](../img/statusbar_rendering.png)
 
@@ -50,7 +50,7 @@ Interação
 
 : clique com o botão esquerdo para alternar entre visualização e bruto.
 
-## Modo de legibilidade
+## Modo de Legibilidade
 
 ![statusbar_readability.png](../img/statusbar_readability.png)
 
@@ -82,7 +82,7 @@ Interação
 
 : este elemento não é interativo.
 
-## Modo de entrada
+## Modo de Entrada
 
 ![statusbar_input_mode.png](../img/statusbar_input_mode.png)
 
@@ -96,7 +96,7 @@ Interação
 
 : este elemento não é interativo.
 
-## Status da ferramenta de idioma
+## Status da Ferramenta de Idioma
 
 ![statusbar_languagetool.png](../img/statusbar_languagetool.png)
 
@@ -118,7 +118,7 @@ Interação
 
 : Clique para abrir um menu para selecionar o idioma do documento.
 
-##Diagnóstico
+## Diagnósticos
 
 ![statusbar_diagnostics.png](../img/statusbar_diagnostics.png)
 

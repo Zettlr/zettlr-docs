@@ -1,8 +1,8 @@
-# Sintaxe de redução
+# Sintaxe de Markdown
 
 Além de verificar seu idioma, também é uma boa ideia verificar o estilo da sintaxe do Markdown. Isso garante que seus documentos Markdown permaneçam legíveis, mesmo que alguém tenha apenas um editor de texto simples disponível para ler seus documentos.
 
-## Habilitando o selecionado de estilo Markdown
+## Habilitando o Verificador de Estilo Markdown
 
 Para ativar o selecionador de estilo Markdown, vá para a seção Preferências → “Editor”. Ative a configuração “Verificar Markdown para problemas de estilo”. Quando estiver ativo, o Zettlr verifica seus documentos.
 

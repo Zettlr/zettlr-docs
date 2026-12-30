@@ -1,80 +1,112 @@
+---
+next: ./getting-started/setup.md
+---
+
 # Bem-vindo!
 
-Obrigado por escolher o Zettlr como seu novo One-Stop Publication Workbench! Zettlr é uma ferramenta de escrita poderosa para todas as suas necessidades. Ele foi projetado para qualquer pessoa com uma necessidade séria de escrever e faz de tudo para permitir que você escreva sem atrito.
+Obrigado por escolher o Zettlr como seu novo One-Stop Publication Workbench. Zettlr é uma ferramenta de escrita poderosa para todas as suas necessidades. Ele foi projetado para qualquer pessoa com uma necessidade séria de escrever e faz de tudo para permitir que você escreva sem atrito.
+
+Nestas páginas, você encontrará tudo o que precisa saber para aproveitar ao máximo sua experiência com o aplicativo. E caso algo ainda não esteja claro, você sempre pode [encontrar suporte em nossa comunidade](#community).
 
 ::: tip
-Se você for um novo usuário, acesse nosso [guia para usuários iniciantes](./first-time-users/first-steps.md) para começar a usar o aplicativo.
+Para baixar e instalar o Zettlr, consulte nosso [guia de configuração](./getting-started/setup.md). Para começar a usar o aplicativo, dê uma olhada em nosso [guia para usuários iniciantes](./first-time-users/first-steps.md).
 :::
 
-Para **acadêmicos** de todos os níveis, de estudantes a docentes, o Zettlr oferece suporte abrangente para **citações** e **suporte a projetos**, além de incluir um poderoso **mecanismo de modelagem** que permite compor rapidamente **rascunhos de papel prontos para câmera**.
+Para **acadêmicos** em todos os níveis, de alunos a professores, o Zettlr oferece suporte abrangente para [citações](./editor/citations.md) e [projetos inteiros](./file-manager/projects.md), e inclui um [poderoso mecanismo de modelagem](./export/custom-templates.md) que permite que você digite rapidamente [rascunhos de papel prontos para a câmera](./guides/journal-latex-template.md). O Zettlr contém ainda um conjunto de [ferramentas científicas](./scientific-technical/index.md) para todas as disciplinas.
 
-Para **autores**, o Zettlr oferece amplo suporte para **fazer anotações**, criar **wikis** e **arquivos de referência** enquanto você escreve.
+Para **autores**, o Zettlr oferece amplo suporte para [pesquisa de texto completo](./editor/search.md), ferramentas para refinar sua [linguagem e gramática](./language-style/index.md) e organizar seu trabalho com [tables](./editor/tables.md) e [charts](./scientific-technical/mermaid.md) enquanto você escreve.
 
-E para qualquer outra pessoa, ele permite a fácil configuração de um fluxo de trabalho completo **Zettelkasten** ou **PKMS**.
+E para qualquer outra pessoa, ele permite a configuração fácil de um fluxo de trabalho completo [Zettelkasten ou PKMS](./pkms/index.md) com um [graph-view](./pkms/graph.md) integrado.
 
 ::: info
-Esta documentação está disponível em vários idiomas. Selecione outro idioma na [página principal](https://docs.zettlr.com/). Observe que essas traduções são fornecidas pela comunidade e podem estar incompletas. Em caso de dúvida, consulte sempre esta versão (em inglês) da documentação.
+Esta documentação está disponível em vários idiomas. Selecione outro idioma no seletor na navegação. Observe que essas traduções são fornecidas pela comunidade e podem estar incompletas ou desatualizadas. Em caso de dúvida, consulte sempre esta versão (em inglês) da documentação.
 :::
 
-## Conteúdo
+## Navegando nesta documentação
 
-Esta documentação está dividida em várias seções que descrevem diferentes aspectos do aplicativo. Clique em uma seção para visualizá-la.
+Esta documentação foi criada com base no [VuePress](https://vuepress.vuejs.org/),, que oferece um conjunto de recursos para facilitar a busca de respostas para suas perguntas e a descoberta das informações corretas. Aqui fornecemos algumas dicas sobre como navegar nessas páginas:
+
+* Você pode navegar por todas as páginas de documentação por categoria na barra lateral à esquerda.
+* Na parte superior, você pode encontrar links rápidos para páginas de documentação comuns, como informações de solução de problemas ou ajuda geral de configuração.
+* Além disso, você pode encontrar um seletor de idioma para alternar entre idiomas. **Nota: Algumas traduções comunitárias não contêm todas as informações da documentação oficial em inglês.**
+* A documentação inclui uma pesquisa de texto completo em todas as páginas de documentação e permite que você vá diretamente para o conteúdo relevante.
+* O índice da página atual é exibido em uma barra lateral à direita quando você navega na documentação com uma tela maior.
+
+::: tip
+Você pode começar a pesquisar pressionando <kbd>Cmd/Ctrl</kbd>+<kbd>K</kbd>.
+:::
+
+## Conteúdo da documentação
+
+Salte rapidamente para a seção que deseja consultar:
+
+### Introdução ao Zettlr
 
 [🏁 Primeiros passos](./getting-started/setup.md)
 
-: Configure o Zettlr, como torná-lo seguro e encontre ajuda para solução de problemas.
+Configure o Zettlr, como torná-lo seguro e encontre ajuda para solução de problemas.
 
 [🧑‍💻 Usuários iniciantes](./first-time-users/first-steps.md)
 
-: Leia isto depois de instalar o aplicativo pela primeira vez. Use os botões “Próximo” e “Anterior” para navegar por esta seção, pois ela deve ser lida do início ao fim.
+### A Interface
+
+Leia isto depois de instalar o aplicativo pela primeira vez. Use os botões “Próximo” e “Anterior” para navegar por esta seção, pois ela deve ser lida do início ao fim.
 
 [🗄️ Gerenciador de arquivos](./file-manager/index.md)
 
-: descreve o gerenciador de arquivos e como ele exibe seus arquivos. Esta seção também inclui descrições de conceitos centrais do aplicativo, como espaços de trabalho.
+Descreve o gerenciador de arquivos e como ele exibe seus arquivos. Esta seção também inclui descrições de conceitos centrais do aplicativo, como espaços de trabalho.
 
 [🪟 Visualização dividida](./split-view/index.md)
 
-: apresenta a visualização dividida e como você pode usá-la com eficiência.
+Apresenta a visualização dividida e como você pode usá-la com eficiência.
 
 [📋 Barra lateral](./sidebar/index.md)
 
-: descreve a barra lateral e como você pode usá-la.
+Descreve a barra lateral e como você pode usá-la.
+
+### Escrevendo em Zettlr
 
 [📝 Editor de Markdown](./editor/index.md)
 
-: descreve o editor central de documentos Markdown e todas as suas funcionalidades.
+Descreve o editor central de documentos Markdown e todas as suas funcionalidades.
 
 [🪮 Idioma e estilo](./language-style/index.md)
 
-: Aprenda como o Zettlr pode ajudá-lo a escrever uma boa prosa com corretores ortográficos, gramaticais e de estilo.
+Aprenda como o Zettlr pode ajudá-lo a escrever uma boa prosa com corretores ortográficos, gramaticais e de estilo.
 
 [🤖 Exportando](./export/index.md)
 
-: Explicador aprofundado de como funciona o sistema de exportação e como você pode usá-lo a seu favor.
+Explicação aprofundada de como funciona o sistema de exportação e como você pode usá-lo a seu favor.
 
 [🧪 Científico e Técnico](./scientific-technical/index.md)
 
-: descreve recursos do aplicativo relevantes principalmente para cientistas ou escritores técnicos.
+Descreve recursos do aplicativo relevantes principalmente para cientistas ou escritores técnicos.
 
 [🗃️PKMS/Zettelkasten](./pkms/index.md)
 
-: Configure o Zettlr como um sistema de gerenciamento de conhecimento pessoal.
+Configure o Zettlr como um sistema de gerenciamento de conhecimento pessoal.
+
+### Guias e material de referência
 
 [💡 Guias](./guides/index.md)
 
-: Contém guias passo a passo para realizar alguns recursos mais complexos; desde personalizações até modelos completos de diários ou conferências.
+Contém guias passo a passo para realizar alguns recursos mais complexos; desde personalizações até modelos completos de diários ou conferências.
 
 [⚙️ Referência](./reference/index.md)
 
-: inclui descrições sobre atalhos de teclado e configurações disponíveis.
+Inclui descrições sobre atalhos de teclado e configurações disponíveis.
 
 ::: note
 Você sempre pode acessar esta documentação no aplicativo. Para fazer isso, pressione <kbd>F1</kbd> ou escolha “Ajuda” → “Abrir manual do usuário” no menu (requer conexão com a Internet).
 :::
 
-## PERGUNTAS FREQUENTES
+## Comunidade
 
-Esta documentação inclui uma seção abrangente de [Perguntas frequentes](reference/faq.md). Se nem a documentação nem o FAQ puderem responder à sua pergunta, convidamos você a se juntar à nossa comunidade no [Discord](https://go.zettlr.com/discord), no [Fórum da comunidade](https://forum.zettlr.com/) ou no [Reddit](https://www.reddit.com/r/Zettlr/).
+Algumas perguntas que você tem podem não ser respondidas por esta documentação. Isso é completamente normal, especialmente porque você ajusta mais o Zettlr para adaptá-lo aos seus hábitos pessoais. Neste caso, convidamos você a se juntar à comunidade mais ampla do Zettlr e perguntar a outros usuários. Muitas vezes, você não é o primeiro a ter algum problema específico e encontrará ajuda rápida entre os membros de nossas diversas plataformas.
+
+* [O Fórum da Comunidade](https://forum.zettlr.com/): Em nosso fórum da comunidade, você pode fazer perguntas publicamente. Dessa forma, você pode até ajudar outras pessoas que possam encontrar essas perguntas somente depois de você, já que tanto suas perguntas quanto as respostas dos outros se tornam registros públicos.
+* [The Zettlr Discord](https://go.zettlr.com/discord): Em nosso servidor Discord, você pode fazer perguntas curtas e rápidas e normalmente obter uma resposta muito rapidamente. O formato de mensagens curtas às vezes é mais conveniente, especialmente se houver muitas idas e vindas.
+* [The Zettlr Subreddit](https://www.reddit.com/r/Zettlr/): Aqui você pode fazer perguntas para a comunidade mais ampla do Reddit.
 
 A empresa Gurubase oferece [uma integração LLM com esta documentação](https://gurubase.io/g/zettlr) para leitura, permitindo que você “converse” com a documentação.
 

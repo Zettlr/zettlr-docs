@@ -1,4 +1,4 @@
-# Escolhendo quais arquivos exibir
+# Escolhendo Quais Arquivos Exibir
 
 Por padrão, o gerenciador de arquivos exibe apenas um pequeno conjunto de todos os arquivos dentro de seus espaços de trabalho: arquivos Markdown, arquivos de texto simples, arquivos de dados JSON e YAML e arquivos LaTeX.
 
@@ -10,7 +10,7 @@ Para configurar quais arquivos o Zettlr exibe em seu gerenciador de arquivos, vo
 
 A configuração do tratamento de arquivo é dividida em duas partículas. Primeiro, uma enumeração tabular de alguns tipos de arquivos comuns e, segundo, um campo que permite definir extensões arbitrárias de nomes de arquivos. Quaisquer extensões de nome de arquivo definido nessa segunda configuração estarão disponíveis apenas na barra lateral.
 
-## Configurando tipos de arquivos comuns
+## Configurando Tipos de Arquivos Comuns
 
 Tipos de arquivo “comuns” são tipos de arquivo comuns para usuários do Zettlr. Isso inclui, em primeiro lugar, Markdown integrado e arquivos de código. Estes são os arquivos mencionados acima, e sempre serão mostrados no gerenciador de arquivos e sempre abertos com o Zettlr.
 

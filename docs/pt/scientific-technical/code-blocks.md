@@ -1,6 +1,6 @@
 # Blocos de Código
 
-Como muitos outros editores baseados em Markdown, o Zettlr permite inserir código de computador em seus documentos. Você pode usar isso, por exemplo, para adicionar exemplos de código a guias ou documentação técnica, fornecer código R ou Python para documentar pacotes CRAN ou Python, ou para adicionar diagramas a eles. O Zettlr tratará seus blocos de código de maneira especial e fornecerá destaque de sintaxe ao código para facilitar a leitura.
+Como muitos outros editores baseados em Markdown, o Zettlr permite que você insira código de computador em seus documentos. Você pode usar isso, por exemplo, para adicionar exemplos de código a guias ou documentação técnica, fornecer código R ou Python para documentar pacotes CRAN ou Python ou adicionar diagramas a ele. O Zettlr tratará seus blocos de código de forma especial e fornecerá destaque de sintaxe ao código para facilitar a leitura.
 
 ## Inserindo Blocos de Código
 
@@ -15,7 +15,7 @@ Os blocos de código do Zettlr são simplesmente [Blocos de Código Protegidos](
 
 Você precisa usar pelo menos três crases ou três caracteres de til para iniciar e encerrar um bloco de código protegido. Consulte a [especificação](https://spec.commonmark.org/0.31.2/#fenced-code-blocks) para saber todas as regras para criar blocos de código.
 
-## Fornecendo uma tip de Linguagem na Info String
+## Fornecendo uma Dica de Linguagem na Info String
 
 Como você pode ver no exemplo acima, o início do bloco de código pode ser seguido por uma chamada “info string”. Essa info string dá ao aplicativo uma tip sobre qual linguagem de programação o bloco de código contém. Isso ativa o destaque de sintaxe. Se você não fornecer essa info string, o destaque de sintaxe será desativado.
 

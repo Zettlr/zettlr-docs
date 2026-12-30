@@ -1,3 +1,8 @@
+---
+prev: ../language-style/readability.md
+next: ./math.md
+---
+
 # Científico e Técnico
 
 Esta seção descreve as ferramentas técnicas e científicas fornecidas pelo Zettlr.

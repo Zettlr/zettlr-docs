@@ -1,3 +1,8 @@
+---
+prev: ../pkms/tag-manager.md
+next: ./custom-css.md
+---
+
 # Guias
 
 Esta seção contém alguns guias passo a passo para ajudá-lo a começar com algumas partes mais complexas do aplicativo.

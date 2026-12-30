@@ -1,4 +1,8 @@
-# Exportando fluxo de trabalho
+---
+prev: ./index.md
+---
+
+# Exportando Fluxo de Trabalho
 
 Para personalizar sua experiência de exportação, é necessário entender o que acontece durante uma exportação e como os diversos componentes interagem para viabilizar as exportações. Nesta página, orientamos você pelas diversas etapas da exportação e referenciamos outras páginas de documentação conforme necessário para obter mais detalhes.
 
@@ -6,7 +10,7 @@ Para personalizar sua experiência de exportação, é necessário entender o qu
 Este fluxo de trabalho se aplica somente se você executar uma exportação padrão. Se você usar um comando de exportação personalizado, o Zettlr apenas invocará seu comando e fornecerá o(s) caminho(s) para seus arquivos de entrada. Seu comando é responsável por lidar com a exportação nesse caso. Por favor, leia a seção sobre comandos personalizados para obter mais informações.
 :::
 
-## O que acontece durante as exportações de arquivo único?
+## O que acontece durante as Exportações de Arquivo Único?
 
 Assim que você iniciar “Exportar” no pop-up de exportação, o exportador será chamado, fornecendo suas configurações:
 
@@ -16,7 +20,7 @@ Assim que você iniciar “Exportar” no pop-up de exportação, o exportador s
 
 O exportador usa essas informações junto com suas preferências para determinar como exportar seu arquivo, prepara todos os dados necessários e, em seguida, invoca o Pandoc para converter seu documento no formato de destino correto.
 
-## O que acontece durante as exportações do projeto?
+## O que acontece durante as Exportações do Projeto?
 
 As análises de projetos são realizadas deste processo em alguns aspectos centrais:
 
@@ -24,7 +28,7 @@ As análises de projetos são realizadas deste processo em alguns aspectos centr
 2. Eles compreendem vários arquivos de entrada, em vez de apenas um. Você pode configurar quais arquivos serão incluídos na ordem das propriedades do projeto.
 3. As exportações do projeto iniciam uma exportação de matriz na qual o Pandoc é invocado uma vez para cada perfil selecionado.
 
-## O fluxo de trabalho de exportação
+## O Fluxo de Trabalho de Exportação
 
 Assim que o exportador é invocado, três etapas acontecem na sequência: Coleta de informações incluindo arquivos de entrada e saída, gerando um arquivo de padrões correto a partir disso e invocando o Pandoc.
 
@@ -32,7 +36,7 @@ Assim que o exportador é invocado, três etapas acontecem na sequência: Coleta
 Se você selecionar um comando de exportação personalizado, essas etapas serão ignoradas. Em vez disso, o Zettlr invocará seu comando e simplesmente percorrerá o caminho absoluto para o(s) arquivo(s).
 :::
 
-### 1. Determine os arquivos de entrada e saída e o diretório de trabalho
+### 1. Determine os Arquivos de Entrada e Saída e o Diretório de Trabalho
 
 Primeiro, a exportação calculará e verificará os caminhos absolutos para o(s) seu(s) arquivo(s) de entrada e para o arquivo de destino.
 
@@ -40,7 +44,7 @@ O diretório de trabalho do exportador será definido para a pasta correta – o
 
 Por último, o arquivo de padrões gerado na próxima etapa será colocado no diretório temporário, portanto, você deve evitar especificar caminhos relacionados nele. Isto afeta especialmente os arquivos do modelo.
 
-### 2. Gere o arquivo de padrões finais
+### 2. Gere o Arquivo Padrões Finais
 
 A seguir, o extrator lerá o arquivo padrão do perfil selecionado. Em seguida, procederá ao ajuste do arquivo de acordo com suas configurações.
 

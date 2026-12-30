@@ -1,10 +1,14 @@
-# Correção ortográfica
+---
+prev: ./index.md
+---
+
+# Correção Ortográfica
 
 A verificação ortográfica é uma ferramenta tradicional disponível em quase todos os aplicativos voltados para escrita. A maneira mais fácil de verificar a exatidão de seus textos é usar dicionários. Zettlr suporta o padrão comum [Hunspell](https://en.wikipedia.org/wiki/Hunspell).
 
-## Ativar seleção ortográfica
+## Ativar Correção Ortográfica
 
-Para ativar a seleção ortográfica, abra as opções e navegue até a seção “Verificação ortográfica”.
+Para ativar a Correção Ortográfica, abra as opções e navegue até a seção “Verificação ortográfica”.
 
 ![preferences_spellchecking.png](../img/preferences_spellchecking.png)
 
@@ -38,17 +42,17 @@ Assim que você ativar um dicionário com a caixa de seleção em sua linha, o Z
 Carregar um dicionário pode demorar um pouco. Especialmente os maiores podem fazer com que o aplicativo pare de responder por um breve período.
 :::
 
-## Desative a seleção ortográfica
+## Desative a Correção Ortográfica
 
 Para desabilitar a seleção ortográfica, basta desabilitar todos os dicionários através de suas caixas de seleção. Se nenhum dicionário estiver ativado, o Zettlr não tentará a verificação ortográfica ao realizar seus textos.
 
-## Dicionário personalizado
+## Dicionário Personalizado
 
 Você também pode adicionar palavras ao seu próprio dicionário personalizado. Para adicionar uma palavra ao seu dicionário, clique com o botão direito na palavra marcada e selecione “Adicionar ao dicionário”.
 
 Para remover palavras do seu dicionário personalizado, acesse conforme desejar e a seção “Verificação ortográfica”. Aqui você pode remover palavras do seu dicionário do usuário.
 
-## Adicionando novos dicionários
+## Adicionando Novos Dicionários
 
 Para adicionar dicionários adicionais, você precisará procurar dicionários compatíveis com Hunspell. Em essência, tal dicionário consiste em uma pasta contendo dois arquivos – um arquivo `.dic` e um arquivo `.aff`. O arquivo `.dic` contém todas as palavras de um idioma com os chamados afixos, por exemplo, características da palavra. O arquivo `.aff` contém as definições desses sinalizadores.
 

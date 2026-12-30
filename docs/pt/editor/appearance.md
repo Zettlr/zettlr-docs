@@ -19,7 +19,7 @@ Para selecionar o tema, abra as preferências e navegue até “Aparência” �
 * **Frankfurt**: Este tema apresenta um cor de destaque azul e uma fonte serifada.
 * **Bielefeld**: Este tema apresenta um cor de destaque amarela e uma fonte monoespaçada.
 * **Karl-Marx-Stadt**: Este tema se parece com o tema de Berlim, mas usa uma cor vermelha.
-* **Bordéus**: Este tema é semelhante ao de Bielefeld. No entanto, ele usa cores de destaque vermelho e ciano e uma fonte monoespaçada diferente.
+* **Bordeaux**: Este tema é semelhante ao de Bielefeld. No entanto, ele usa cores de destaque vermelho e ciano e uma fonte monoespaçada diferente.
 
 Cada tema vem com uma paleta de cores claras e escuras e alterna de acordo com as configurações de aparência do aplicativo.
 
@@ -38,7 +38,6 @@ Para configurar se e quais elementos serão substituídos pelas versões renderi
 Esta seção oferece muitas opções de como o Markdown é renderizado. Primeiro, você pode escolher entre **WYSIWYG** (o que você vê é o que você obtém) e **WYSIWYM** (o que você vê é o que você quer dizer). O primeiro é chamado de “visualização” e o último é chamado de “bruto”.
 
 Esta configuração determina se a renderização do Markdown está habilitada. Se você selecionar o “modo de visualização”, poderá então, em uma próxima etapa, especificar quais elementos serão pré-renderizados. Algumas pessoas, por exemplo, podem preferir renderizar apenas imagens e links, mas não há restrições. Para obter a experiência de rich text “completa”, marque todas as caixas.
-
 
 ::: tip
 Você não precisa usar as preferências para alternar entre o modo de visualização e o modo bruto. Se você ativar a barra de status do editor, poderá clicar no item "Renderização" da barra de status para alternar entre os dois modos imediatamente.

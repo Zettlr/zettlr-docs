@@ -106,7 +106,7 @@ Neste guia, ative a opção “Usar LanguageTool” e selecione “Servidor pers
 
 Além disso, se você usar a extensão do navegador LanguageTool para verificar sua entrada de texto em sites, também poderá direcionar essa extensão para se conectar à sua configuração local.
 
-## Manutenção e limpeza
+## Manutenção e Limpeza
 
 De tempos em tempos, o LanguageTool receberá atualizações. Para garantir que você execute uma versão mais recente do LanguageTool, siga as instruções no guia para atualizar o LanguageTool. Caso você tenha instalado o LanguageTool via Docker, será necessário excluir o contêiner existente e baixar novamente a imagem mais recente para obter as atualizações mais recentes.
 

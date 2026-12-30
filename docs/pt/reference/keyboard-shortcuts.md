@@ -1,11 +1,23 @@
-# Atalhos de teclado
+---
+prev: ./index.md
+---
+
+# Atalhos de Teclado
 
 Esta página contém uma lista de todos os atalhos disponíveis no aplicativo.
 
 > [!note]
 >A tecla <kbd>Cmd/Ctrl</kbd> deve ser interpretada da seguinte forma: se você estiver no macOS, pressione a tecla <kbd>Cmd</kbd>. Em qualquer outra plataforma, pressione <kbd>Ctrl</kbd>.
 
-## Atalhos para todo o aplicativo
+## Atalhos Personalizados
+
+Embora os atalhos mostrados abaixo sejam padrões que funcionam imediatamente, também é possível aplicar atalhos de teclado personalizados no Zettlr e aplicar atalhos a ações usadas com frequência que não tenham pressionamento de tecla padrão. Por exemplo, se você usa frequentemente uma transformação de texto como "Endireitar citações" ou "Remover quebras de linha", você pode aplicar um atalho para acelerar seu trabalho.
+
+Para adicionar um atalho de teclado personalizado, abra a caixa de diálogo `Preferências` e navegue até a opção `Atalhos`. Lá você encontrará uma lista de diferentes áreas do aplicativo às quais pode aplicar seus atalhos (atualmente: o editor de tabelas, o menu de transformações de texto e a interface mais ampla do aplicativo). Dentro deles, localize a ação específica à qual você gostaria de aplicar um atalho. Se existir um atalho para essa ação, ele aparecerá em texto de dica cinza no campo de formulário abaixo. Para alterar o atalho, basta clicar no campo de formulário abaixo da ação de seu interesse. Quando o campo do formulário entrar em foco, o texto da dica mudará para "Gravação…" e o Zettlr ouvirá o atalho de teclado que você deseja aplicar. Neste ponto, basta digitar o atalho de teclado que deseja usar para essa ação. Você terminou.
+
+Se você decidir que não gosta de um atalho aplicado, basta retornar à seção de preferências `Atalhos` e clicar no botão "Redefinir" à direita do atalho.
+
+## Atalhos para Todo o Aplicativo
 
 Esses atalhos estão disponíveis em todo o aplicativo.
 
@@ -36,7 +48,7 @@ Esses atalhos estão disponíveis em todo o aplicativo.
 | <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>W</kbd> | Fechar a janela atual |
 | <kbd>F1</kbd> | Abrir esta documentação |
 
-## Atalhos do editor compartilhado
+## Atalhos do Editor Compartilhado
 
 Esses atalhos funcionam ao editar arquivos Markdown e arquivos de código.
 
@@ -95,7 +107,7 @@ Esses atalhos funcionam ao editar arquivos Markdown e arquivos de código.
 | <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> | Encontrar anterior |
 | <kbd>Escape</kbd> | Fechar painel de pesquisa |
 
-## Atalhos específicos do Markdown
+## Atalhos Específicos do Markdown
 
 Esses atalhos funcionam ao editar arquivos Markdown.
 
@@ -115,7 +127,7 @@ Esses atalhos funcionam ao editar arquivos Markdown.
 | <kbd>Cmd/Ctrl</kbd>+<kbd>L</kbd> | Inserir ID do Zettelkasten |
 | <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> | Copiar o ID atual do Zettelkasten |
 
-## Atalhos de preenchimento automático e correção automática
+## Atalhos de Preenchimento Automático e Correção Automática
 
 Esses atalhos funcionam quando um prompt de preenchimento automático está aberto e durante o preenchimento automático.
 
@@ -128,7 +140,7 @@ Esses atalhos funcionam quando um prompt de preenchimento automático está aber
 | <kbd>Backspace</kbd> | Se houver uma aspa inteligente antes do cursor, substitua-a por uma aspa normal |
 | <kbd>Space</kbd>, <kbd>Enter</kbd> | Substituir automaticamente se o texto à frente do cursor corresponder a um padrão de substituição |
 
-## Atalhos de trechos
+## Atalhos de Trechos
 
 Esses atalhos funcionam enquanto você insere um trecho com paradas de tabulação.
 
@@ -137,7 +149,7 @@ Esses atalhos funcionam enquanto você insere um trecho com paradas de tabulaç�
 | <kbd>Tab</kbd> | Ir para a próxima parada de tabulação |
 | <kbd>Esc</kbd> | Interromper o processo de inserção de trechos |
 
-## Atalhos específicos de código
+## Atalhos Específicos de Código
 
 Esses atalhos funcionam durante a edição de arquivos de código.
 
@@ -145,7 +157,7 @@ Esses atalhos funcionam durante a edição de arquivos de código.
 |---------------------------------------------|-------------------------------------|
 | <kbd>Cmd/Ctrl</kbd>+<kbd>I</kbd> | Selecionar o elemento sintático pai |
 
-## Modo de depuração
+## Modo de Depuração
 
 Esses atalhos funcionam quando o modo de depuração está ativo.
 
@@ -156,7 +168,7 @@ Esses atalhos funcionam quando o modo de depuração está ativo.
 | <kbd>Cmd/Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> | Abrir logs |
 | <kbd>F5</kbd> | Recarregar janela |
 
-## Atalhos do editor de tabelas
+## Atalhos do Editor de Tabelas
 
 Esses atalhos funcionam enquanto você estiver em tabelas Markdown.
 
@@ -164,14 +176,14 @@ Esses atalhos funcionam enquanto você estiver em tabelas Markdown.
 |----------------|------------------------|
 | <kbd>Tab</kbd> | Mover para a próxima célula (<kbd>Shift</kbd> para a anterior) |
 | <kbd>Enter</kbd> | Mover para a próxima linha (<kbd>Shift</kbd> para a anterior) |
-| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>ArrowUp</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>ArrowUp</kbd>) | Adicionar uma linha antes da atual |
-| <kbd>Alt</kbd>+<kbd>ArrowUp</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>ArrowUp</kbd>) | Trocar a linha atual com a anterior |
-| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>ArrowDown</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>ArrowDown</kbd>) | Adicionar uma linha depois da atual |
-| <kbd>Alt</kbd>+<kbd>ArrowDown</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>ArrowDown</kbd>) | Trocar a linha atual com a próxima |
-| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>ArrowRight</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>ArrowRight</kbd>) | Adicionar uma nova coluna à direita |
-| <kbd>Alt</kbd>+<kbd>ArrowRight</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>ArrowRight</kbd>) | Trocar a coluna atual com a próxima |
-| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>ArrowLeft</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>ArrowLeft</kbd>) | Adicionar uma nova coluna à esquerda |
-| <kbd>Alt</kbd>+<kbd>ArrowLeft</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>ArrowLeft</kbd>) | Trocar a coluna atual com a anterior |
+| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>&uarr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>&uarr;</kbd>) | Adicionar uma linha antes da atual |
+| <kbd>Alt</kbd>+<kbd>&uarr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>&uarr;</kbd>) | Trocar a linha atual com a anterior |
+| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>&darr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>&darr;</kbd>) | Adicionar uma linha depois da atual |
+| <kbd>Alt</kbd>+<kbd>&darr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>&darr;</kbd>) | Trocar a linha atual com a próxima |
+| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>&rarr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>&rarr;</kbd>) | Adicionar uma nova coluna à direita |
+| <kbd>Alt</kbd>+<kbd>&rarr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>&rarr;</kbd>) | Trocar a coluna atual com a próxima |
+| <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>&larr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>&larr;</kbd>) | Adicionar uma nova coluna à esquerda |
+| <kbd>Alt</kbd>+<kbd>&larr;</kbd><br>(macOS: <kbd>Ctrl</kbd>+<kbd>ArrowLeft</kbd>) | Trocar a coluna atual com a anterior |
 | <kbd>Shift</kbd>+<kbd>Cmd/Ctrl</kbd>+<kbd>K</kbd> | Excluir a coluna atual |
 | <kbd>Cmd/Ctrl</kbd>+<kbd>Backspace</kbd> | Limpar a coluna atual (ou seja, inserir espaços em branco) |
 | <kbd>Shift</kbd>+<kbd>Cmd/Ctrl</kbd>+<kbd>Backspace</kbd> | Limpar a linha atual (ou seja, inserir espaços em branco) |

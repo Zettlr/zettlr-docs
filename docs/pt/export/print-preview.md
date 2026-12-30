@@ -1,4 +1,4 @@
-# Impressão e visualização
+# Impressão e Pré-Visualização
 
 Embora a maioria das exportações deva acabar como arquivos no seu computador, às vezes você pode querer visualizar ou até mesmo imprimir um documento. Isso pode ajudá-lo a visualizar a aparência do documento depois de exportado e pode permitir que você imprima rapidamente um rascunho para lê-lo no papel, em vez de no computador.
 

@@ -1,4 +1,4 @@
-# A lista de arquivos
+# A Lista de Arquivos
 
 A lista de arquivos é uma visualização especial de seus espaços de trabalho que permite navegar por todos os seus arquivos como uma lista, em vez de uma árvore.
 
@@ -6,7 +6,7 @@ Você pode controlar o conteúdo da visualização da lista de arquivos selecion
 
 Além disso, como a lista de arquivos tem mais espaço para exibir informações do arquivo, a lista de arquivos permite visualizar mais metadados para cada arquivo e fazer rapidamente a visualização em árvore.
 
-## Informações na lista de arquivos
+## Informações na Lista de Arquivos
 
 A lista de arquivos pode mostrar informações adicionais sobre seus arquivos. Por exemplo, você pode incluir informações sobre a contagem de palavras de um arquivo, como palavras-chave contidas nele ou seu ID Zettelkasten.
 
@@ -24,7 +24,7 @@ Algumas palavras-chave aqui possuem círculos coloridos. Você pode definir quai
 
 Na terceira linha (a segunda linha se o arquivo não contém nenhuma palavra-chave), a lista de arquivos exibe uma contagem de palavras, revelando o tamanho do arquivo. Se você definir um objetivo de gravação para este arquivo, ele mostrará o progresso na direção desse objetivo, além da contagem atual de palavras.
 
-## Como a lista de arquivos exibe o conteúdo da pasta
+## Como a Lista de Arquivos exibe o Conteúdo da Pasta
 
 Em vez de usar uma aparência de árvore para exibir seus arquivos, a lista de arquivos cria uma longa lista de tudo ou conteúdo de uma pasta. Você pode imaginar o processo da seguinte maneira.
 
@@ -74,7 +74,7 @@ A lista de arquivos basicamente **exibe esta mesma estrutura, mas como uma lista
 * Lista de Literatura.md
 :::
 
-## Navegando na lista de arquivos
+## Navegando na Lista de Arquivos
 
 Isso pode ser difícil de navegar. É por isso que você pode **restringir cada vez mais a lista de arquivos, clicando nas pastas dela**. Quando você clica com o mouse em uma pasta (não em um arquivo), isso informa a lista de arquivos que você deseja mover para aquela pasta, ou seja, você move “para baixo” na árvore de pastas.
 
@@ -109,7 +109,7 @@ Se agora você quiser exibir **todos** seus documentos, você pode **manter os b
 Como você pode ver, navegar na lista de arquivos se assemelha a uma forma de “filtragem”. Se precisar se concentrar em um tipo específico de trabalho, você pode navegar "para baixo" na lista de arquivos até que apenas os arquivos de seu interesse sejam exibidos. Ao mesmo tempo, se precisar de uma visão geral mais ampla de seus projetos, você pode navegar "para cima" até ver todos os arquivos necessários.
 :::
 
-## Como a lista de arquivos é complexa
+### Como a Lista de Arquivos é Classificada
 
 Um aspecto importante na lista de arquivos é como ela decide a ordem de classificação dos seus arquivos. Isso é relevante porque há algumas suposições que a lista de arquivos deve fazer.
 
@@ -136,7 +136,7 @@ Além disso, você pode navegar pela árvore de diretórios na lista de arquivos
 Dentro do gerenciador de arquivos, você pode executar a maioria das ações que também podem ser realizadas no Explorer/Finder/navegador de arquivos conforme esperado, como abrir, duplicar, criar e remover arquivos, arrastá-los e muito mais.
 :::
 
-### Propriedades de arquivos e pastas
+### Propriedades de Arquivos e Pastas
 
 Cada arquivo e cada pasta também possuem propriedades. Você pode visualizá-los clicando com o botão direito em qualquer arquivo ou pasta e escolhendo o item de menu correspondente.
 
@@ -154,7 +154,7 @@ Para remover o alvo de gravação de um arquivo, basta definir o contador de gra
 
 Os popovers de propriedades de arquivos e pastas mostram algumas informações gerais, como a hora da última modificação, a hora de criação e o tamanho.
 
-## Implicações estruturais para a lista de arquivos
+## Implicações Estruturais para a Lista de Arquivos
 
 Cada vez que você selecionar um diretório, uma lista de arquivos exibirá _todos_ os arquivos e pastas neste diretório. Simplificando, ele nivela todos os seus diferentes subdiretórios e arquivos da estrutura em forma de árvore que são semelhantes à árvore de arquivos em uma lista unidimensional. A lista sempre mudará seu conteúdo sempre que você selecionar um diretório diferente na visualização em árvore.
 

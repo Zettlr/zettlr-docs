@@ -1,10 +1,14 @@
-# Escrevendo estatísticas
+---
+next: ../export/index.md
+---
+
+# Escrevendo Estatísticas
 
 Zettlr oferece um conjunto de estatísticas básicas de escrita que podem ajudá-lo a entender a maneira como você escreve. Existem estatísticas baseadas em quanto você escreve no dia a dia, bem como estatísticas gerais sobre os espaços de trabalho e arquivos abertos no aplicativo.
 
 O aplicativo rastreia continuamente sua escrita ao longo do dia. Estas estatísticas são relativamente simples e não pretendem ser precisas. Eles servem apenas como indicadores de seu comportamento amplo de escrita e não devem ser considerados nada mais do que isso.
 
-## Como o Zettlr rastreia sua escrita
+## Como o Zettlr Rastreia sua Escrita
 
 Zettlr usa um algoritmo muito simples para lembrar quantas palavras e caracteres você escreve ao longo do dia. Começa quando você abre um documento. À medida que o aplicativo abre um documento, ele calcula uma contagem de palavras como linha de base. Então, quando você salva um documento – usando o salvamento automático ou pressionando manualmente <kbd>Cmd/Ctrl</kbd>+<kbd>S</kbd> – o aplicativo calculará uma nova contagem de palavras. O que ele rastreará é a diferença entre esses dois números. Ele registra apenas valores positivos, portanto, se você excluir mais palavras do que adicionou, não subtrairá nenhum valor dos registrados.
 
@@ -18,7 +22,7 @@ Esta estratégia é bastante simples e direta, mas vem com algumas ressalvas:
 Se quiser adaptar suas estatísticas de escrita manualmente de acordo com o fato, você pode modificar o arquivo `stats.json` no diretório de dados do aplicativo. Observe que o Zettlr deve ser fechado antes que você possa adaptar o arquivo, caso contrário, o aplicativo substituirá suas alterações. Você pode encontrar o diretório de dados nas [instruções de configuração](../getting-started/setup.md).
 :::
 
-## Visualizando suas estatísticas
+## Visualizando suas Estatísticas
 
 Para acessar as estatísticas de escrita, clique no botão “Ver estatísticas” na seção esquerda da barra de ferramentas. Isso abrirá um popover que contém várias informações. Primeiro, algumas contas: a quantidade de palavras que você escreveu nos últimos 30 dias, sua mídia diária móvel nos últimos 30 dias e a quantidade de palavras que você escreveu hoje.
 
@@ -28,7 +32,7 @@ Como motivação adicional para começar a escrever, o popover também inclui um
 
 Por último, o popover contém um pequeno gráfico que representa a quantidade de palavras nos últimos 30 dias para dar uma impressão visual do seu desempenho na escrita. No lado deste gráfico, você encontrará um botão que, ao ser clicado, abrirá uma janela completa de estatísticas.
 
-## Uma janela de estatísticas
+## A Janela de Estatísticas
 
 A janela de estatísticas contém muitos dados abrangentes sobre seus arquivos e seu processo de gravação. É também uma janela que inclui a [visualização do gráfico](../pkms/graph.md).
 

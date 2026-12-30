@@ -1,10 +1,14 @@
-# Outros arquivos
+---
+next: ../editor/index.md
+---
+
+# Outros Arquivos
 
 O último guia da barra lateral mostra outros arquivos que residem nas proximidades do documento atual. Você pode definir quais arquivos aparecem na lista e clicar neles para visualizá-los ou arrastá-los para o editor atual para vinculá-los.
 
 ![barra lateral_outros_arquivos.png](../img/sidebar_other_files.png)
 
-## Determinando quais arquivos exibir
+## Determinando quais Arquivos Exibir
 
 O objetivo principal do nosso guia de arquivos é organizar seu gerenciador de arquivos. Embora o gerenciador de arquivos forneça uma visão dos arquivos em seu sistema de arquivos, ele oculta propositalmente muitos arquivos para ajudá-lo a se concentrar na gravação.
 
@@ -26,7 +30,11 @@ Esta seção oferece dois controles:
 1. Tipos de dados predefinidos (imagens, documentos PDF, documentos do Office e arquivos de dados). Você também pode optar por exibir esses arquivos diretamente no gerenciador de arquivos.
 2. Extensões de nome de arquivo arbitrárias para arquivos personalizados que você considera relevantes. Essas extensões de nome de arquivo adicionais serão mostradas apenas na barra lateral.
 
-## Locais de outros arquivos
+::: tip
+Esta aba é especialmente útil se você quiser adicionar algumas imagens aos seus arquivos Markdown. Basta arrastá-los e soltá-los no editor, e o Zettlr se certificará de envolvê-los em uma tag de imagem.
+:::
+
+## Locais de Outros Arquivos
 
 Como a barra lateral é **sensível ao contexto** e mostra apenas arquivos relacionados ao documento atual, o conteúdo deste guia mudará assim que você alterar o documento atual.
 

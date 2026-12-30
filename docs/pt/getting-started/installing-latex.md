@@ -4,7 +4,7 @@ Zettlr permite exportar para vários formatos de arquivo, incluindo PDF. Existem
 
 Para exportar arquivos PDF mais avançados, você precisa instalar o [LaTeX](https://en.wikipedia.org/wiki/LaTeX). LaTeX é uma linguagem de composição que permite uma grande personalização, mas por ser um programa relativamente grande, não vem junto com o Zettlr. Aqui mostramos como confluí-lo.
 
-:::tip
+::: tip
 Zettlr oferece suporte a vários mecanismos para criar arquivos PDF, não apenas LaTeX. Por exemplo, Zettlr também oferece suporte a Tectonic ou Typst. Nesta documentação, nos concentramos no LaTeX, pois é o sistema mais confiável para a criação de arquivos PDF. Você pode selecionar qual mecanismo PDF deseja usar modificando seu [perfis de exportação ("Arquivos padrão")](../export/defaults-files/). Se você não deseja usar o LaTeX para exportar PDF, não é necessário instalar o LaTeX. Escrevemos um guia fácil para [escolher o mecanismo de PDF correto](../export/pdf-engine.md) aqui na documentação.
 :::
 
@@ -60,7 +60,7 @@ $ sudo dnf install texlive-scheme-medium
 $ sudo dnf install texlive-scheme-full
 ```
 
-### Pacote plano
+### Flatpak
 
 Instale o plugin texlive para Flatpak (atenção, é a versão completa e, portanto, bastante grande):
 
@@ -68,7 +68,7 @@ Instale o plugin texlive para Flatpak (atenção, é a versão completa e, porta
 $ flatpak install org.freedesktop.Sdk.Extension.texlive
 ```
 
-## Instalando pacotes adicionais
+## Instalando Pacotes Adicionais
 
 A maioria dos recursos do LaTeX vem na forma de pacotes. Por padrão, as instalações mínimas vêm apenas com um conjunto básico de pacotes. O modelo padrão usado pelo Zettlr requer a presença de alguns pacotes adicionais em seu sistema. Você precisa instalar esses pacotes, mas eles geralmente têm apenas alguns quilobytes de tamanho, portanto não ocupam muito espaço no disco. Mesmo com instalações grandes ou completas, alguns pacotes podem estar faltando.
 
@@ -85,5 +85,27 @@ No Windows, o LaTeX tentará instalar os pacotes ausentes automaticamente e perg
 5. Em seguida, tente exportar novamente. Repita essas etapas até que todos os pacotes ausentes sejam instalados.
 
 ::: tip
-Às vezes, a pesquisa CTAN não fornece resultados para suas pesquisas. Uma alternativa para pesquisar CTAN diretamente é usar `tlmgr`. Você pode consultar quais pacotes contêm um arquivo chamado `tlmgr info <filename>`. Por exemplo, muitos que Zettlr exibem uma mensagem de erro que diz "Arquivo `biblatex.sty' not found." You can then query `tlmgr` for this file by running `tlmgr info biblatex.sty`. It will provide you several search results, which includes the package `biblatex`. You can then proceed to install it by running `tlmgr install biblatex` e espere até que o comando tenha concluído. Em seguida, tente exportar novamente.
+Às vezes, a pesquisa CTAN não fornece resultados para suas pesquisas. Uma alternativa para pesquisar CTAN diretamente é usar `tlmgr`. Você pode consultar quais pacotes contêm um arquivo executando o comando `tlmgr info`. Por exemplo, para procurar o arquivo "realscripts.sty", execute o seguinte:
+
+```bash
+tlmgr info realscripts.sty
+```
+
+This will output something along these lines:
+
+```
+tlmgr: cannot find package realscripts.sty,
+searching for other matches:
+
+Packages containing `realscripts.sty' in
+their title/description:
+
+Packages containing files matching `realscripts.sty':
+lwarp:
+	texmf-dist/tex/latex/lwarp/lwarp-realscripts.sty
+realscripts:
+	texmf-dist/tex/latex/realscripts/realscripts.sty
+```
+
+Neste caso, ele lhe dirá que há dois pacotes que correspondem à sua pesquisa. Neste caso, você desejaria instalar o pacote `realscripts`.
 :::

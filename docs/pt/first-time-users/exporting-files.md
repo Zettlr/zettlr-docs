@@ -1,10 +1,14 @@
-# Exportando arquivos
+---
+next: ../file-manager/index.md
+---
+
+# Exportando Arquivos
 
 Até agora, você viu como configurar seus fluxos de trabalho, criar arquivos e migrar seus arquivos existentes para Markdown. A etapa final e comum que você pode realizar ao usar o Zettlr é exportar seus documentos para vários formatos de exportação.
 
 O Zettlr pode exportar todos os seus arquivos de várias maneiras, muitas das quais são integradas e totalmente personalizáveis.
 
-## Exportando um único arquivo
+## Exportando um Único Arquivo
 
 O caso de uso mais comum é exportar um único arquivo. Por exemplo, você pode escrever uma carta de apresentação de inscrição, algum documento de reflexão para a aula ou atas de reunião que precisa enviar aos seus colegas de trabalho.
 
@@ -53,3 +57,9 @@ O Zettlr pode “imprimir” arquivos HTML porque é construído no Electron, qu
 Outro formato especial compatível com Zettlr é TextBundle e TextPack. [TextBundle](https://textbundle.org/) é um formato personalizado para compartilhar arquivos Markdown. Ele cria uma pasta que contém seu arquivo Markdown, bem como quaisquer imagens às quais você faz referência no arquivo Markdown. Você pode usar esse formato para criar pastas independentes que contenham tudo o que alguém precisa para visualizar seu arquivo.
 
 TextPack é igual ao TextBundle, mas em um contêiner ZIP, para que seja mais fácil fazê-lo via e-mail, por exemplo.
+
+## Conclusão
+
+Isso é tudo o que há para saber sobre o fluxo de trabalho básico com o Zettlr. Nestas páginas, mostramos como você pode criar arquivos e pastas, importar seus documentos existentes, gravar Markdown e exportar os resultados para vários formatos. Em seguida, recomendamos que você dê uma olhada na introdução aos principais elementos da interface, o [gerenciador de arquivos](../file-manager/index.md), a [split view](../split-view/index.md) e a [barra lateral](../sidebar/index.md). [O editor](../editor/index.md) é abordado em sua própria seção, pois é o componente mais poderoso do aplicativo.
+
+Boa sorte!

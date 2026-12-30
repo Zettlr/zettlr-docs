@@ -1,3 +1,7 @@
+---
+next: ../first-time-users/first-steps.md
+---
+
 # Solução de problemas
 
 Como qualquer software, o Zettlr pode causar problemas de vez em quando. Esta página contém instruções sobre como resolver muitos desses problemas e também como ajudar os desenvolvedores a resolver seus problemas mais rapidamente, caso eles ocorram. Temos anos de experiência e, como tal, as opções abaixo devem funcionar na maioria dos casos.

@@ -1,4 +1,4 @@
-# Modelos personalizados e documentos de referência
+# Modelos Personalizados e Documentos de Referência
 
 Embora os perfis fornecidos pelo Zettlr sejam suficientes para muitos casos de uso, você pode querer ou precisar implementar modelos personalizados. Isso pode significar adaptar um dos [muitos ótimos modelos LaTeX que outras realizações](https://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends) às suas necessidades e usá-lo. Ou pode significar que você deseja adaptar um modelo existente para uma conferência ou jornal para preparar seu artigo para submissão.
 
@@ -10,7 +10,7 @@ Usaremos dois termos nesta seção: “modelo” e “documento de referência�
 Quase todos os formatos de exportação usam modelos, com exceção dos formatos binários complexos. Atualmente, isso inclui arquivos do Word, arquivos do LibreOffice e apresentações do Powerpoint. Leia mais na [documentação do modelo](https://pandoc.org/MANUAL.html#templates) do Pandoc.
 :::
 
-## Sobre modelos personalizados e documentos de referência
+## Sobre Modelos Personalizados e Documentos de Referência
 
 Modelos e documentos de referência são o que impulsionam o mecanismo de exportação do Pandoc. Os modelos permitem que você crie estilos complexos e individuais que transformam seus documentos Markdown em algo bonito. Os documentos de referência funcionam de forma semelhante, com mais algumas limitações, pois suportam apenas a alteração dos estilos do seu conteúdo, não sendo necessária a alteração de todo o layout.
 
@@ -18,9 +18,9 @@ Um **modelo** é qualquer arquivo fonte de texto simples que contenha convençõ
 
 Um **documento de referência** funciona de maneira um pouco diferente dos modelos. Um modelo permite que você especifique diretamente onde deseja que o conteúdo do seu documento Markdown vá; um documento de referência não. Em vez disso, um documento de referência especifica algumas regras de composição e estilo, que o Pandoc copiará para um novo documento que forma o arquivo real que você exportará.
 
-Nascemos a seguir, descrevemos primeiro os princípios básicos da modelagem, a sintaxe do modelo do Pandoc e, finalmente, como funcionam os documentos de referência. Usaremos LaTeX como exemplo de como funciona a modelagem, mas os mesmos princípios se aplicam a todos os outros modelos, como HTML.
+Nas seções a seguir, descrevemos primeiro os princípios básicos da modelagem, a sintaxe do modelo do Pandoc e, finalmente, como funcionam os documentos de referência. Usaremos LaTeX como exemplo de como funciona a modelagem, mas os mesmos princípios se aplicam a todos os outros modelos, como HTML.
 
-## Criando um modelo personalizado
+## Criando um Modelo Personalizado
 
 Cada modelo personalizado consiste aproximadamente em pelo menos dois, às vezes três arquivos, que você precisa criar:
 
@@ -42,15 +42,15 @@ O Zettlr mudará automaticamente o destaque do código de Markdown para LaTeX, e
 
 ![Qual é a aparência de um arquivo TeX no Zettlr](../img/zettlr_tex_file.png)
 
-### Noções básicas de modelagem Pandoc
+### Noções Básicas de Modelagem Pandoc
 
 Você pode usar muitas variações diferentes nos modelos Pandoc, dependendo de suas necessidades. Os modelos padrão do Pandoc já contêm muitas variações de russas que estão documentadas lá. No entanto, você é livre para não usar variáveis ​​que considere não importantes, e pode até introduzir suas próprias variáveis ​​usando o mecanismo de templates do Pandoc. Por exemplo, suponhamos que você queira adicionar informações adicionais a algumas, mas não a todas as suas exportações. Então você poderia definir uma variável `my-variable` e definir se em todos os fronts YAML onde os arquivos exportados devem conter essa informação:
 
 ```markdown
 ---
-title: "My file title"
+title: "Titulo do Meu Arquivo"
 date: 2021-10-18
-my-variable: "Some additional piece of information"
+my-variable: "Algumas informações adicionais"
 ---
 ```
 
@@ -90,7 +90,7 @@ Esta cláusula diz ao Pandoc para incluir algum código que garanta que seu cont
 Com as novas atualizações do Pandoc, as etapas necessárias para garantir que seu modelo funcione com o Pandoc podem mudar. Sempre consulte o [modelo Pandoc LaTeX padrão atual](https://github.com/jgm/pandoc/blob/main/data/templates/default.latex) se algo parecer errado.
 :::
 
-### Crie um perfil para seu modelo
+### Crie um Perfil para seu Modelo
 
 Depois de adaptar seu modelo para funcionar com o Pandoc, você precisará criar um perfil para que ele funcione. Para fazer isso, abra o gerenciador de ações com o atalho do teclado <kbd>/Cmd/Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>,</kbd> ou a entrada de menu correspondente. -se de estar nos perfis de “exportação” e adquirir o perfil de exportação XeLaTeX padrão.
 
@@ -111,7 +111,7 @@ Coloque o caminho para o seu modelo entre aspas, apenas para garantir. Claro, de
 Assim que você especificar `template` em um perfil, não especifique um modelo nas propriedades do seu projeto e não use esse perfil com um projeto que requer um modelo personalizado! Se você especificar um modelo de projeto personalizado nas propriedades do projeto, isso substituirá o modelo definido em seu perfil. Isso significa que o Zettlr usará as configurações do seu perfil personalizado, mas sem o modelo que o acompanha, ou que trará resultados inesperados.
 :::
 
-### Opcional: Defina um novo snippet para este modelo
+### Opcional: Defina um Novo Trecho para este Modelo
 
 Esta etapa é opcional para a maioria dos modelos, mas será útil se você tiver um modelo que defina muitas variáveis, não padrão, úteis que você pode usar. Ao criar um novo snippet que defina todas as novas variáveis ​​possíveis e forneça alguns valores padrão, você não precisa se lembrar de todas as variáveis ​​que pode usar ao exportar com seu modelo personalizado.
 
@@ -138,25 +138,25 @@ to_address:
 
 Isso permite que você use todas as variáveis personalizadas do seu modelo. Idealmente, você nomearia o snippet com algo semelhante ao seu perfil (e ao seu arquivo de modelo!).
 
-## Criando um documento de referência personalizado
+## Criando um Documento de Referência Personalizado
 
 Depois de introduzir os modelos, agora é hora de apresentar o conceito de **documentos de referência** do Pandoc.
 
-### Criando um documento de referência
+### Criando um Documento de Referência
 
 Se você estiver exportando para um formato que requer um documento de referência em vez de um modelo personalizado, como o Microsoft Word (`.docx`), você poderá fazer isso especificando um documento de referência. Este é simplesmente um documento do Word existente que usa suas predefinições de estilo preferido (por exemplo, as fontes ou outros atributos de estilo que você atribuiu a elementos diferentes, como `Title`, `Heading 1`, `Body Text`, etc.). Quando o Zettlr exporta seu documento para um arquivo `.docx`, ele examinará este documento de referência para determinar quais estilos usar.
 
 Se você não tiver certeza de como definir estilos em seu processador de texto, aqui estão alguns guias úteis para fazer isso:
 
 - [Microsoft Word](https://support.microsoft.com/en-us/office/customize-or-create-new-styles-d38d6e47-f6fc-48eb-a607-1eb120dec563)
-- [Páginas da Apple](https://support.apple.com/guide/pages/intro-to-paragraph-styles-tanaa39b0aa3/mac)
+- [Apple Pages](https://support.apple.com/guide/pages/intro-to-paragraph-styles-tanaa39b0aa3/mac)
 - [Escritor do LibreOffice](https://help.libreoffice.org/latest/en-US/text/shared/01/styles.html?&DbPAR=SHARED&System=UNIX)
 - [Somente Editor de Documentos do Office](https://helpcenter.onlyoffice.com/docs/userguides/document_editor/formattingpresets.aspx)
-- [Documentos Google](https://it.umn.edu/services-technologies/how-tos/google-docs-apply-modify-heading-styles)
+- [Google Docs](https://it.umn.edu/services-technologies/how-tos/google-docs-apply-modify-heading-styles)
 
 Se o seu processador de texto salvar na nuvem – ou se salvar por padrão em um formato diferente de `.docx` – lembre-se de que depois de definir seus estilos, você precisará exportar/salvar uma cópia _local_ do seu documento no formato `.docx`.
 
-### Personalizando o documento de referência padrão do Pandoc
+### Personalizando o Documento de Referência Padrão do Pandoc
 
 O conteúdo do seu documento de referência não é importante, pois contém exemplos de estilos que você usará nos documentos de sua autoria no Zettlr. Se precisar de um ponto de partida, você pode começar a usar o documento de referência personalizado do Pandoc. Pandoc permite exportar seu documento de referência (veja abaixo). Este documento de referência contém uma amostra dos diferentes elementos de texto – títulos, corpo do texto, legendas, etc. – que o Zettlr pode exportar. Abra o documento no Microsoft Word ou em seu processador de texto favorito, reformate cada elemento conforme necessário e atualize os estilos do documento de acordo. Lembre-se de salvar o documento como um arquivo `.docx` quando terminar.
 
@@ -179,7 +179,7 @@ Se você estiver usando o Microsoft Word como processador de texto e quiser expo
 
 ![Localização do menu da opção para aplicar os estilos padrão do MS Word.](../img/word-default-styles.png)
 
-### Criando um perfil de exportação personalizado
+### Criando um Perfil de Exportação Personalizado
 
 Depois de criar e salvar seu documento de referência (ou decidir sobre um arquivo `docx` existente que você gostaria de usar para esse específico), você precisará apontar o Zettlr para ele. No Zettlr, abra o Gerenciador de ativos. Na guia “Exportar”, você verá um perfil de exportação “Microsoft Word”.
 
@@ -201,6 +201,6 @@ Os usuários do Windows precisam ter certeza de duas coisas. Primeiro, certifiqu
 	reference-doc: "C:/Users/user/Documents/Custom Templates/custom-reference.docx"
 	```
 
-## Usando seu modelo personalizado
+## Usando seu Modelo Personalizado
 
 Para usar seu modelo personalizado, basta selecionar o perfil correspondente que você criou ao exportar um arquivo individual ou selecionar o perfil nas propriedades do seu projeto. Lembre-se de que para projetos você não deve especificar um modelo personalizado se planeja usar um perfil de exportação especial que vem com seu próprio modelo.

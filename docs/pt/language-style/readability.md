@@ -1,3 +1,7 @@
+---
+next: ../scientific-technical/index.md
+---
+
 # Legibilidade
 
 Outra ferramenta que o Zettlr integra é determinar a “legibilidade” dos seus textos. Ele calcula uma pontuação de “legibilidade” e atribui um cor de fundo para suas frases com base nessa pontuação.
@@ -10,7 +14,7 @@ Legibilidade é um termo científico que se originou em meados do século 20 par
 Como a maior parte dos trabalhos sobre legibilidade vem de pesquisadores educacionais norte-americanos, o modo funciona melhor com textos em inglês. Como esses algoritmos costumam usar contagens de palavras e sílabas, eles também generalizam para outras línguas, mas desabilitam uma escrita latina.
 :::
 
-## Habilitando o modo de legibilidade
+## Habilitando o Modo de Legibilidade
 
 Para ativar o modo de legibilidade de um documento, você precisa ter uma barra de status ativo. Em seguida, clique no ícone “olho” para ativar o modo de legibilidade. O Zettlr dividirá seu documento em frases e calculará uma pontuação de legibilidade para cada frase.
 
@@ -20,14 +24,14 @@ indica essa pontuação usando um fundo colorido atrás das frases. Geralmente, 
 
 Não existe uma métrica única para legibilidade. Nas opções (seção “Editor”), você pode selecionar um dos quatro algoritmos disponíveis para calcular a possibilidade de legibilidade:
 
-* [fórmula de legibilidade Dale-Chall](https://en.wikipedia.org/wiki/Dale%E2%80%93Chall_readability_formula)
+* [Fórmula de Legibilidade Dale-Chall](https://en.wikipedia.org/wiki/Dale%E2%80%93Chall_readability_formula)
 * [Índice de Gunning-Fog](https://en.wikipedia.org/wiki/Gunning_fog_index)
 * [índice Coleman-Liau](https://en.wikipedia.org/wiki/Coleman%E2%80%93Liau_index)
 * [Índice de legibilidade automatizado](http://www.readabilityformulas.com/automated-readability-index.php)
 
 Estes comentários não são considerados uma escrita “difícil” e na “aspereza” das orientações que fornecemos. Nem todos os índices são uma boa escolha para todos os textos. Abaixo, apresentamos todos os quatro algoritmos e fornecemos algumas orientações.
 
-### Fórmula de legibilidade Dale-Chall
+### Fórmula de Legibilidade Dale-Chall
 
 A fórmula Dale-Chall foi criada nos primórdios da pesquisa educacional e foi de autoria de Edgar Dale e Jeanne Chall. Seu objetivo era fornecer uma medida mensurável para determinar a legibilidade de textos para crianças em idade escolar. Ele usa uma lista de 3.000 palavras que são simples de entender para alunos americanos da quarta série e dá uma pontuação que varia aproximadamente de 0 a 10, o que se traduz aproximadamente nos anos de escolaridade necessários para compreender um texto. Isso significa: se uma frase receber nota 10, você precisará de um diploma universitário para entender o texto, enquanto uma frase com nota 1 pode ser entendida por iniciantes.
 
@@ -59,7 +63,7 @@ O Índice de Legibilidade Automatizado está alinhado com Coleman/Liau, pois é 
 Use o ARI se você estiver escrevendo textos mais exigentes, como trabalhos acadêmicos, pois ele dará os melhores resultados mesmo para algumas frases difíceis.
 :::
 
-## Uma nota sobre “palavras difíceis”
+## Uma Nota sobre “Palavras Difíceis”
 
 Em sua própria implementação, o Zettlr não vem com uma lista de palavras simples de compreender que o Dale-Chall exige. Em vez disso, ele usa uma abordagem diferente. Uma lista de palavras simples de entender diferentes tempos em tempos e, obviamente, de idioma para idioma. Portanto, o Zettlr leva em consideração outro mensurável para determinar palavras consideradas graves: a variação do idioma.
 

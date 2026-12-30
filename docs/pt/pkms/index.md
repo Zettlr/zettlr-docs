@@ -1,3 +1,8 @@
+---
+prev: ../export/lua-filters.md
+next: ./zkn-method.md
+---
+
 # PKMS/Zettelkasten
 
 O Zettlr vem com um conjunto de recursos que permite manter seu próprio “Zettelkasten”.

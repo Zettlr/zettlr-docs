@@ -14,23 +14,23 @@ Um poderoso recurso de editores de texto de programação, “Zap gremlins” re
 
 O termo “[gremlins](https://fluffyandflakey.blog/2024/03/21/rooting-out-gremlins/)” refere-se ao fato de que esses caracteres de formatação ocultos não são óbvios – talvez você não consiga saber que eles estão lá apenas olhando o documento. Mas se uma passagem colada em seu documento estiver se comportando ou exportando de maneira estranha, tente aplicar “Zap gremlins” ao texto problemático para ver se isso resolve o problema.
 
-## Remove espaços duplicados
+## Remover Espaços Duplicados
 
 Existem vários cenários em que o texto pode conter espaços extras indesejados. Alguns visualizadores de PDF substituem quebras de linha por espaços duplicados quando você copia o texto deles para a área de transferência. Documentos de texto simples, como arquivos `README`, podem adicionar espaços repetidos para ajustar a aparência do texto. Os autores da era da máquina de escrever podem colocar dois espaços após cada ponto final. “Remover espaços duplicados” remove esses espaços indesejados.
 
-## Itálico para aspas e aspas para itálico
+## Itálico para Aspas e Aspas para Itálico
 
 Algumas guias de estilo colocam os títulos das principais obras, como livros ou filmes, em itálico, enquanto outros pedem que você os coloque entre aspas. Essas transformações permitem alternar facilmente entre os dois.
 
-## Remover quebras de linha
+## Remover Quebras de Linha
 
 O texto colado de PDFs geralmente contém quebras de linha que precisam ser removidas quando uma passagem acima é inserida no documento que você está escrevendo. Isto é particularmente cansativo quando o PDF contém colunas estreitas de texto e, portanto, quebras de linha frequentes. E, claro, o texto colado de outros documentos também pode conter quebras de roda indesejadas. “Remover quebras de linha” elimina-as, ao mesmo tempo que preserva as quebras intencionais entre os parágrafos.
 
-## Endireitar orientações
+## Endireitar Citações
 
-Muitos documentos contêm aspas inteligentes (também conhecidas como aspas curvas) que, na melhor das hipóteses, são inúteis no Zettlr e, na pior das hipóteses, podem interferir na formatação preferida durante a exportação. Essa transformação substitui aspas curvas por aspas retas.
+Muitos documentos contêm aspas inteligentes (também conhecidas como aspas encaracoladas) que, na melhor das hipóteses, são inúteis no Zettlr e, na pior das hipóteses, podem interferir na formatação preferida durante a exportação. Esta transformação substitui aspas encaracoladas por aspas retas.
 
-## Garanta aspas duplas
+## Garanta Aspas Duplas
 
 Alguns designers de páginas substituem aspas duplas por um par de aspas simples para efeito visual. Se você estiver recortando e colando um PDF de um livro ou artigo de jornal com este problema, você pode transformar esses pares de aspas simples novamente em aspas duplas com `Ensure double quotes`. Essa transformação também funciona para texto colado de documentos LaTeX, nos quais a direção das aspas duplas é geralmente especificada usando um par de crases (\`\`) ou aspas simples ('').
 
@@ -46,12 +46,12 @@ Se você estiver citando uma passagem em seu documento que contém o texto citad
 
 Certos guias de estilo também podem especificar uma preferência por aspas simples ou duplas. Essas duas transformações ajudam você a alternar facilmente entre esses cenários.
 
-## Adicione ou remova espaços ao redor dos traços
+## Adicionar ou Remover Espaços ao Redor dos Traços
 
 Acadêmicos e, ocasionais, outros escritores, podem ser prolíficos no uso de hífens ao longo de conhecidos como travessões (`—`), mas as guias de estilo interessantes sobre como esses caracteres devem ser acompanhados por um espaço em cada lado. A maioria dos livros não prefere espaços em torno de travessões (por exemplo, “…ele argumentou – em uma curiosa mistura de metáforas…”), enquanto alguns artigos e muitos sites proeminentes, o _New York Times_ entre eles, usam espaços (por exemplo, “Não é um filme sobre monstros – é um filme sobre nós.”). Essas transformações permitem alternar facilmente entre os dois cenários ao adaptar seu texto para publicação.
 
-## Para autoridades e minuciosas da frase e para autoridades e subsidiárias do título
+## Para o Caso da Frase e para o Caso do Título
 
-Dependendo do editor para o qual você está escrevendo, os títulos dos documentos ou outras passagens em seu texto podem precisar ser alterados de autoridades e subsidiárias (por exemplo, “Resultados e análise”) para níveis secretos e básicos de título (por exemplo, “Resultados e Análise”) ou vice-versa. Essas transformações permitem alternar facilmente entre os dois.
+Dependendo do editor para o qual você está escrevendo, os títulos dos documentos ou outras passagens do seu texto podem precisar ser alterados de caso de frase (por exemplo, “Resultados e análise”) para caso de título (por exemplo, “Resultados e Análise”) ou vice-versa. Essas transformações permitem que você alterne entre os dois facilmente.
 
-Observe que diferentes guias de estilo têm diferentes regras de capitalização para títulos com guardas. Desta forma, você deve verificar se um título foi alterado para os guardiões usando uma transformação compatível com o estilo usado pelo seu editor. Para consistência com outras ferramentas de software comuns, essas duas transformações usam as mesmas regras de capitalização para alternar entre autoridades e empregadas domésticas pelo Zotero.
+Observe que diferentes guias de estilo têm regras de capitalização diferentes para títulos de caixa de título. Dessa forma, você deve verificar se um título alterado para caixa de título usando a transformação está de acordo com o estilo usado pelo seu editor. Para consistência com outras ferramentas de software comuns, essas duas transformações usam as mesmas regras de capitalização para alternar entre o caso da frase e o caso do título empregadas pelo Zotero.

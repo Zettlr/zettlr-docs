@@ -1,12 +1,10 @@
 # Propriedades
 
-Tanto a visualização em árvore quanto a visualização em lista permitem clicar com o botão direito em um arquivo ou pasta para visualizar um conjunto de propriedades. 
+Tanto a visualização em árvore quanto a visualização em lista permitem clicar com o botão direito em um arquivo ou pasta para visualizar um conjunto de propriedades. As propriedades são mostradas em um popover próximo ao arquivo ou pasta e contêm informações variadas com base no arquivo ou pasta selecionado.
 
-As propriedades são mostradas em um popover próximo ao arquivo ou pasta e contêm informações variadas com base no arquivo ou pasta selecionado.
+## Propriedades da Pasta
 
-## Propriedades da massa
-
-Quando você mostra as propriedades de uma massa, o popover contém informações sobre essa massa.
+Quando você mostra as propriedades de uma pasta, o popover contém informações sobre essa pasta.
 
 ![properties_folder.png](../img/properties_folder.png)
 
@@ -22,7 +20,11 @@ A terceira seção é reservada para configurações do projeto. Você pode tran
 
 A última seção do popover permite modificar a aparência da pasta. Você pode escolher entre uma seleção de ícones que serão exibidos no gerenciador de arquivos em vez do ícone de pasta padrão. Você pode usar isso para, por exemplo, fazer com que uma pasta cheia de papéis se destaque mais ou selecionar ícones mais protegidos com base específicas para quem você usa a pasta.
 
-## Propriedades do arquivo
+::: tip
+Você também pode escolher entre uma paleta de cores para distinguir ainda mais pastas importantes no seu gerenciador de arquivos com uma cor.
+:::
+
+## Propriedades do Arquivo
 
 O popover de propriedades do arquivo é semelhante ao popover de propriedades da pasta, mas exibe informações mais adequadas para arquivos.
 
@@ -30,11 +32,11 @@ O popover de propriedades do arquivo é semelhante ao popover de propriedades da
 
 Novamente, a primeira seção exibe o nome do arquivo acima do local de criação e modificação do arquivo. Além disso, mostra uma contagem de palavras do arquivo mais seu tamanho real no seu computador.
 
-Espera-se que as configurações de classificação e projeto estejam ausentes, mas em vez disso você tem a opção de definir um destino de gravação para este arquivo. Se este alvo de escrita for maior que 0, isso ativará o alvo de escrita. Você pode determinar quantas palavras deseja. Você sempre pode adaptar ou redefinir essa meta.
+Em vez de classificar e projetar configurações, você tem a opção de definir uma meta de gravação para este arquivo. Se esta meta de escrita for maior que 0, isso ativará a meta de escrita. Você pode determinar quantas palavras você almeja. Você sempre pode adaptar ou redefinir esse alvo.
 
 Quando um destino de gravação é definido para seu arquivo, esse alvo será exibido com um indicador de progresso na árvore de arquivos e na lista de arquivos, dependendo do modo de gerenciador de arquivos que você usa.
 
-## Ajustando preferências de classificação
+## Ajustando Preferências de Classificação
 
 Se você navegar até opções → “Gerenciador de arquivos”, esta seção contém duas configurações que controlam como o Zettlr classifica os arquivos. Essas configurações influenciam o comportamento da configuração de classificação de pastas.
 
@@ -46,4 +48,4 @@ A segunda é a configuração “Classificação”. Aqui você pode determinar 
 
 Quando você seleciona ASCII, o Zettlr compara dois itens letra por letra e a classificação com base na primeira diferença. “Natural”, por outro lado, examinará grupos lógicos inteiros.
 
-Por exemplo, se você iniciar nomes de arquivos em alguma pasta com números com a intenção de classificá-los em ordem crescente, o arquivo que começa com o número “10” seria classificado não depois do arquivo que começa com “9”, mas antes do arquivo que começa com “2”, já que a primeira letra do nome do arquivo – “1” – é menor que “2”. Porém, quando você classifica naturalmente, ele analisa o número inteiro e regularmente que “10” é provavelmente um único grupo lógico. Como “10” é maior que “9”, ele apareceria depois desse arquivo.
+Por exemplo, com ASCII, se você iniciar nomes de arquivos em alguma pasta com números com a intenção de classificá-los em ordem crescente, o arquivo que começa com o número “10” será classificado não depois do arquivo que começa com “9”, mas antes do arquivo que começa com “2”, já que a primeira letra do nome do arquivo – “1” – é menor que “2” No entanto, quando você classifica naturalmente, ele observará o número inteiro e reconhecerá que “10” é provavelmente um único grupo lógico. Como “10” é maior que “9,” ele apareceria depois desse arquivo.

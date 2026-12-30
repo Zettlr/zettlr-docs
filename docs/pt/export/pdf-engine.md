@@ -1,4 +1,4 @@
-# Selecionando o mecanismo PDF
+# Selecionando o Mecanismo PDF
 
 Embora o Zettlr possa exportar para quase qualquer formato usando o Pandoc incorporado binário, as exportações para PDF são muito mais complexas e, como tal, requerem um programa adicional para serem bem sucedidas.
 
@@ -6,7 +6,7 @@ Em toda esta documentação e no aplicativo, sempre sugerimos o LaTeX, porque ai
 
 O Zettlr vem com um perfil de exportação por padrão que usa LaTeX — mais especificamente, o binário XeLaTeX — para exportar para PDF. No entanto, dependendo de suas necessidades, você pode alterar o mecanismo de PDF usado.
 
-## O perfil PDF padrão
+## O Perfil PDF Padrão
 
 Primeiro, percorreremos as posições relevantes no perfil de exportação de PDF padrão, o “XeLaTeX PDF”. As configurações relevantes aqui são as seguintes:
 
@@ -19,7 +19,7 @@ pdf-engine: xelatex
 
 Isso instrui o Pandoc, ao usar este perfil, a converter um documento Markdown em um arquivo PDF usando o compilador XeLaTeX como mecanismo de PDF. Dependendo do valor de `pdf-engine`, Pandoc utilizará diferentes programas para criar o arquivo PDF. Portanto, você pode simplesmente alterar esta propriedade para instruir o Pandoc a usar um mecanismo PDF diferente.
 
-## Alterando o mecanismo PDF
+## Alterando o Mecanismo PDF
 
 No momento em que este artigo foi escrito (janeiro de 2026), Pandoc suportava os seguintes mecanismos de PDF: `pdflatex`, `lualatex`, `xelatex`, `latexmk`, `tectonic`, `wkhtmltopdf`, `weasyprint`, `pagedjs-cli`, `prince`, `context`, `groff`, `pdfroff` e `typst`.
 

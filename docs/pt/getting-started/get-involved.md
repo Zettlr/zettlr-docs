@@ -12,7 +12,6 @@ Zettlr tem uma comunidade vibrante que ajuda uns aos outros em toda a rede. A li
 * A [conta oficial do Mastodon](https://fosstodon.org/@zettlr) – Aqui você pode acompanhar as atualizações do aplicativo em tempo real. É o único lugar onde anunciamos regularmente tudo o que fazemos. Além disso, participamos da maioria das discussões, portanto, se você tiver dúvidas, pode deixá-las aqui.
 * A [conta oficial Bluesky](https://bsky.app/profile/zettlr.com) — A mesma que nossa conta Mastodon
 * [Nosso canal no YouTube](https://www.youtube.com/c/Zettlr) — Se você é mais do tipo visual, pode encontrar alguns vídeos introdutórios aqui. Observe que não mantemos o canal regularmente, portanto os vídeos podem estar desatualizados.
-* [Discussões no GitHub](https://github.com/Zettlr/Zettlr/discussions) — Uma versão um pouco mais moderna dos fóruns clássicos da Internet.
 * [O rastreador de problemas do GitHub](https://github.com/Zettlr/Zettlr/issues) — Este é o núcleo de nossos esforços para melhorar o aplicativo. Se você detectar um bug, tenha uma sugestão ou queira propor uma funcionalidade, aqui é o lugar certo. No entanto, especialmente quando se trata de dúvidas sobre o fluxo de trabalho do usuário ou novos recursos, **é melhor discutir suas ideias primeiro no fórum ou no Discord**.
 
 ## Contribuições do usuário
@@ -37,7 +36,7 @@ Depois de baixar o arquivo, você precisará de um programa para modificar as tr
 
 Depois de modificar a tradução ao seu gosto, é hora de adicionar as traduções ao aplicativo. Para fazer isso, siga as etapas [este excelente guia sobre como propor alterações no GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files#editing-files-in-another-users-repository).
 
-### Criando uma nova tradução
+### Criando uma Nova Tradução
 
 Se você deseja criar uma tradução para um idioma que ainda não existe, o processo é um pouco mais complicado.
 
@@ -46,9 +45,18 @@ Se você não confia em suas próprias habilidades para criar uma nova traduçã
 :::
 
 1. Para criar um novo arquivo de tradução, certifique-se de que o sistema `gettext` esteja instalado em seu computador
-2. Clone o repositório: `git clone https://github.com/Zettlr/Zettlr.git`
-3. Vá para o diretório: `cd Zettlr`
-4. Execute o comando de inicialização, atualizando `<lang>` pelo código do idioma correspondente, por exemplo, “pt-BR” ou “de-DE”: `msginit --input=static/i18n.pot --locale=<lang> --output=static/lang/<lang>.po`
+2. Clone o repositório: 
+    ```bash
+    git clone https://github.com/Zettlr/Zettlr.git
+    ```
+3. Vá para o diretório: 
+   ```bash
+   cd Zettlr
+   ```
+4. Execute o comando de inicialização, atualizando `<lang>` pelo código do idioma correspondente, por exemplo, “pt-BR” ou “de-DE”:
+   ```bash
+   msginit --input=static/i18n.pot --locale=<lang> --output=static/lang/<lang>.po
+   ```
 5. Um novo arquivo chamado `<lang>.po` deveria ter aparecido no diretório de tradução. Prossiga com a tradução e abra um PR.
 
 ## Desenvolvimento

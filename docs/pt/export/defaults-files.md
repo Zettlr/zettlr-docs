@@ -1,4 +1,4 @@
-# Arquivos padrão (perfis)
+# Arquivos Padrão (Perfis)
 
 Arquivos padrão (que também chamamos de “perfis”) são uma forma de definir valores padrão para muitas das variáveis ​​que o Pandoc usa internamente para facilitar suas e exportações. Os arquivos padrão se assemelham aos [assuntos iniciais do YAML](../editor/yaml-frontmatter.md), mas são mais poderosos e se aplicam a todos os seus arquivos em vez de apenas um único.
 
@@ -8,7 +8,7 @@ Você pode visualizar e modificar todos os arquivos padrão no [gerenciador de a
 Os perfis padrão do Zettlr funcionam imediatamente e devem ser suficientes para a maioria dos casos de uso. Se você sentir necessidade de editá-los, exporte um arquivo de teste várias vezes antes de terminar.
 :::
 
-## O que são arquivos padrão?
+## O que são Arquivos Padrão?
 
 Arquivos padrão, ou perfis, são arquivos YAML que contêm configurações que controlam como o Pandoc exportará seus arquivos. Eles residem na sua pasta de dados do usuário e podem ser editados no [gerenciador de ativos](./assets-manager.md).
 
@@ -22,7 +22,7 @@ Além desses arquivos protegidos, você pode adicionar quantos perfis adicionais
 A documentação completa sobre o que você pode fazer com arquivos padrão pode ser encontrada no [manual Pandoc](https://pandoc.org/MANUAL.html#default-files). -se de consultar esse manual ao editar arquivos padrão.
 :::
 
-## Requisitos para arquivos padrão
+## Requisitos para Arquivos Padrão
 
 Os arquivos padrão (também chamados de “perfis”) usados ​​pelo Zettlr têm um requisito simples que você deve ter em mente ao editá-los: Eles devem possuir uma propriedade válida `reader` e `writer`.
 
@@ -40,7 +40,7 @@ Pandoc suporta extensões Markdown (ou seja, para definições inteligentes, emo
 
 Por exemplo, uma string de leitor completa que permite algumas extensões poderia ser `reader: markdown+definition_lists+mmd_title_block+bracketed_spans+fenced_divs`. Isso usará o leitor Markdown e o configurará para oferecer suporte a listas de definição, blocos de título multi-markdown, intervalos entre colchetes e divs protegidos. As diversas extensões são descritas [na documentação do Pandoc](https://pandoc.org/MANUAL.html#extensions).
 
-## Qual variável substitui qual?
+## Qual Variável Substitui Qual?
 
 Um problema que você pode encontrar ao exportar arquivos é que às vezes as variáveis ​​que você define no front-assunto YAML são ignoradas, enquanto a mesma variável funciona em arquivos padrão e vice-versa.
 

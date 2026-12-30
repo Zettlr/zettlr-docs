@@ -1,4 +1,4 @@
-# Diagramas de sereia
+# Diagramas de Mermaid
 
 Muitas vezes, ter uma maneira de esboçar rapidamente um diagrama pode ser útil tanto para aplicações científicas quanto técnicas. Para isso, o Zettlr vem com suporte integrado para fazer diagramas Mermaid. Mermaid.js é uma alternativa a outras soluções de diagramas, como UML ou draw.io.
 
@@ -6,7 +6,7 @@ Os diagramas Mermaid usam uma linguagem de marcação que permite especificar o 
 
 Isso significa que o Zettlr utiliza blocos de código para criar diagramas Mermaid.
 
-## Renderizando Sereia
+## Renderizando Mermaid
 
 Zettlr pode renderizar um diagrama Mermaid no local. Para isso, certifique-se de que o renderizador correspondente esteja ativo e que o modo de renderização esteja definido como “Visualização” e não “bruto”.
 
@@ -27,7 +27,7 @@ Irá renderizar assim:
 
 O realce de sintaxe para diagramas Mermaid não é suportado.
 
-## Renderizando Sereia na Exportação
+## Renderizando Mermaid na Exportação
 
 Uma dificuldade com o Mermaid é que, embora o Zettlr suporte a renderização de diagramas Mermaid prontos para uso, muitos outros sistemas não. Consulte a documentação do Mermaid sobre como ativar a renderização de diagramas em vários contextos.
 

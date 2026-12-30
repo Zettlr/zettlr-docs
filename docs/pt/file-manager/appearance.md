@@ -1,4 +1,4 @@
-# Aparência do gerenciador de arquivos (modos)
+# Aparência do Gerenciador de Arquivos (Modos)
 
 Você também pode controlar a aparência do gerenciador de arquivos Zettlr para adaptá-lo ao seu formato de trabalho. Existem três modos de exibição disponíveis que alteram sua aparência.
 
@@ -12,7 +12,7 @@ Você tem três configurações, ou modos, que controlam o funcionamento do seu 
 * **Fino**: O modo fino separa seus arquivos de suas pastas. Neste modo, ainda há uma visualização em árvore, mas inclui apenas suas pastas. Assim que você selecionar uma pasta aqui, o gerenciador de arquivos mudará para uma lista que mostra todos os seus arquivos dentro desta pasta.
 * **Expandido**: O modo expandido funciona como uma visualização reduzida. A diferença é que o modo fino se move entre a visualização de pastas e a lista de arquivos, enquanto no modo expandido ambos são mostrados lado a lado.
 
-### O modo combinado
+### O Modo Combinado
 
 O modo combinado é o modo mais próximo de como seu computador exibirá todos os seus arquivos. Ele contém todos os arquivos e pastas em uma visualização unificada. Veja a captura de tela para ver um exemplo:
 
@@ -20,7 +20,7 @@ O modo combinado é o modo mais próximo de como seu computador exibirá todos o
 
 Neste exemplo, você pode ver uma área de trabalho, “Pesquisa” e uma série de subpastas. Na pasta “Palestras e Workshops” → “2025-12-02 - Python Workshop” você pode ver um conjunto de arquivos pertencentes a essa pasta; como uma apresentação em PowerPoint, uma exportação em PDF da apresentação referida e uma planilha, tanto como Markdown quanto como PDF exportado.
 
-### Os modos finos e expandidos
+### Os Modos Fino e Expandido
 
 Os modos fino e expandido separam pastas e arquivos uns dos outros.  Algumas pessoas acham mais simples trabalhar com uma lista de arquivos em vez de uma estrutura de pastas. Se você ativar o modo “fino” do gerenciador de arquivos, seus arquivos desaparecerão da árvore de arquivos.
 

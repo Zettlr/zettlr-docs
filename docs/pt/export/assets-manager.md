@@ -1,4 +1,4 @@
-# Gerente de Ativos
+# Gerenciador de Ativos
 
 O gerenciador de ativos permite editar diretamente muitos dos arquivos necessários para importar e exportar arquivos. Ele pode ser aberto via “Arquivo” → “Preferências” → “Gerenciador de Ativos” (macOS: “Zettlr” → “Gerenciador de Ativos”) ou pressionando <kbd>Cmd/Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>,</kbd>.
 

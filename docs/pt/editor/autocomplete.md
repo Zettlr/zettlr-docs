@@ -20,17 +20,17 @@ Ao fazer perguntas, o preenchimento automático ajuda a identificar a chave da c
 Nas configurações de citação, você pode determinar como o Zettlr preencherá automaticamente a citação. Existem três estilos disponíveis, e o Zettlr adicionará quaisquer caracteres específicos necessários, conforme necessário, e posicionará o cursor de acordo.
 :::
 
-## Preenchimento automático de snippets
+## Preenchimento automático de trechos
 
 Para inserir trechos, insira dois pontos (`:`). Isso oferecerá trechos disponíveis para você escolher.
 
 ::: note
-O personagem também permite inserir Emojis, caso você tenha ativado esta configuração.
+Você pode personalizar qual caractere aciona o preenchimento automático. Especialmente se você estiver escrevendo usando um estilo tipográfico francês, você espaçará seus dois pontos (normais) do seu texto, o que acionará o preenchimento automático. Se isso acontecer com frequência, você poderá alterar o caractere de gatilho de preenchimento automático para outro.
 :::
 
 ## Preenchimento automático de emojis
 
-Zettlr permite inserir emojis com base em valores de string (por exemplo, `:joy:`). Como o recurso de controle para iniciar o preenchimento automático de emoji é o mesmo dos snippets, você pode ativar ou desativar isso nas opções.
+Zettlr permite inserir emojis com base em valores de string (por exemplo, `:joy:`). Como o recurso de controle para iniciar o preenchimento automático de emoji é o mesmo dos trechos, você pode ativar ou desativar isso nas opções.
 
 Ao pesquisar um emoji, você pode digitar várias semelhanças para o personagem.
 

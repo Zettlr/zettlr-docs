@@ -16,7 +16,7 @@ Se você não utilizar o BetterBibTex, suas chaves de citação poderão sofrer 
 
 Portanto, recomendamos fortemente o BetterBibTex e presumimos que você instalou o plugin nas próximas etapas.
 
-## Etapa 2: exportar sua biblioteca
+## Etapa 2: Exportar sua Biblioteca
 
 A próxima etapa é exportar sua biblioteca para um arquivo que o Zettlr possa entender. Para isso, clique com o botão direito em “Minha Biblioteca” no topo da lista de coleções e selecione “Exportar Biblioteca…”
 
@@ -30,7 +30,7 @@ A seguir, o Zotero solicitará um local para este arquivo. Recomendamos que voc�
 Você também pode optar por exportar uma biblioteca como Better BibTeX ou Better BibLaTeX. Esses formatos também são suportados pelo Zettlr. CSL JSON é mais rápido e fácil de carregar, e é por isso que recomendamos este formato, a menos que você tenha um motivo para escolher BibTeX ou BibLaTeX (por exemplo, para suporte com Overleaf).
 :::
 
-## Etapa 3: carregue sua biblioteca
+## Etapa 3: Carregue sua Biblioteca
 
 A etapa final é indicada o Zettlr para sua biblioteca recém-exportada. Para fazer isso, abra as preferências e navegue até “Citações”. Localize o arquivo que você acabou de exportar.
 
