@@ -60,7 +60,7 @@ Since Zettlr workspaces are simply folders on your computer and your notes are s
 If you migrate between the same operating system (e.g., Mac to Mac, Windows to Windows, or Linux to Linux), you can make your life easier by moving the workspaces to the same location on your new computer as they were on your old one. Just make sure that the name of your user account remains the same.
 :::
 
-## 2. Install and Launch Zettlr
+## 3. Install and Launch Zettlr
 
 With the backups at hand, go ahead and install Zettlr on your new computer. Refer to our [setup guide](./setup.md) if you need some guidance.
 
@@ -68,13 +68,13 @@ Once it is installed, launch the app. Zettlr will start and create the correct f
 
 Optionally, if you wish to remove the tutorial that it has created for you, right-click the tutorial workspace before you quit the app and select "Reveal in Finder/Explorer/File Browser" (wording depends on your operating system). Then, quit Zettlr, and remove the tutorial folder.
 
-## 3. Migrate Your Application Settings to the New Machine
+## 4. Migrate Your Application Settings to the New Machine
 
 Now that Zettlr has been launched for the first time, it has created the configuration directory into which you will be able to put the application-settings backups you made. Avoid adding or opening any notes or workspaces in Zettlr until after you've copied over your old application settings.
 
 Once you've quit the app, copy all the application settings backups you wish to keep from your old install into the new configuration directory (see the guidance above on determining the correct application data path for your operating system). If you're prompted whether it's okay to replace existing files, you can confirm. You’ve now copied over the application settings from your old computer.
 
-## 4. Re-open your workspaces
+## 5. Re-open your workspaces
 
 Once you've placed the backups on your new machine, you can add each of the workspaces — and the files within them — to your new Zettlr install simply by going to the `File > Open Workspace …` menu option and selecting that workspace folder (or `File > Open` if you need to import an individual note that's not part of a workspace). Note that this is the same process you would use if you were adding any other folder to Zettlr.
 
@@ -90,6 +90,6 @@ At the same time, if you add any workspaces or notes to the new Zettlr install b
 Lastly, especially when your workspaces have grown large, starting Zettlr for the first time may take some time, as the app will look at each file and extract some information. This information is then cached, so that the workspaces should open much quicker the next time you start Zettlr. If a workspace takes some time before it appears, don't panic!
 :::
 
-## 5. Reconnect Your Reference Manager
+## 6. Reconnect Your Reference Manager
 
-If you're using Zettlr with a reference manager like Zotero, you'll need to go through that software's migration process. Once your reference manager is up and running again on the new machine, you can reconnect it to Zettlr by once again following the steps in the “[Enabling Citations in Zettlr](/en/editor/citations/#enabling-citations-in-zettlr)” portion of this documentation.
+If you're using Zettlr with a reference manager like Zotero, you'll need to go through that software's migration process. Once your reference manager is up and running again on the new machine, you can reconnect it to Zettlr by once again following the steps in the “[Enabling Citations in Zettlr](/editor/citations.md#enabling-citations)” portion of this documentation.

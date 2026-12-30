@@ -1,3 +1,7 @@
+---
+prev: ./index.md
+---
+
 # O método Zettelkasten
 
 A ideia de escrever Zettlr me veio à mente há vários anos, quando estávamos tentando elaborar bons fluxos de trabalho para redação acadêmica. Testamos muitos estilos e ideias de fluxo de trabalho diferentes, e um que escolhemos foi o método Zettelkasten. O problema naquela época era que a maior parte do software não conseguia implementá-lo. Mas hoje em dia existem cada vez mais aplicações que suportam algumas variações deste método.
@@ -14,7 +18,7 @@ Três funções disponíveis no Zettlr para iniciar seu Zettelkasten:
 2. Vinculando pesquisas e arquivos
 3. Marcando arquivos
 
-## IDs do arquivo
+## IDs do Arquivo
 
 Para criar links entre arquivos, considere primeiro se deve usar IDs ou nomes de arquivos. Você pode criar links no Zettlr entre arquivos usando qualquer um deles.
 
@@ -36,11 +40,11 @@ Se você gosta de dar nomes descritivos aos seus arquivos, mas ainda deseja adic
 Zettlr reconhece IDs (usando o padrão de ID nas preferências) tanto no nome do arquivo quanto no conteúdo do arquivo. O primeiro ID encontrado terá precedência. Você também pode gerar IDs ao usar snippets usando a variável `$ZKN_ID`.
 :::
 
-## Vinculando arquivos
+## Vinculando Arquivos
 
 Com a questão da identificação do arquivo respondido, a próxima questão é como conectar os arquivos. Zettlr suporta dois tipos de links: **links implícitos** baseados em palavras-chave compartilhadas e **links explícitos** através de links wiki (ou links Zettelkasten, ou links internos).
 
-### Vinculando arquivos implicitamente por meio de palavras-chave
+### Vinculando Arquivos implicitamente por meio de Palavras-Chave
 
 Ao escrever suas anotações, adicione palavras-chave aos seus arquivos para classificá-los usando essas tags. Você pode adicionar palavras-chave de duas maneiras.
 
@@ -50,7 +54,7 @@ Em segundo lugar, você pode adicionar suas tags ou palavras-chave a um arquivo 
 
 Você pode visualizar todas as suas tags na nuvem de tags. Abra-o clicando no ícone correspondente da barra de ferramentas. Além disso, você pode gerenciar suas tags no gerenciador de tags. Isso inclui renomeá-los ou substituí-los.
 
-### Vinculando arquivos explicitamente por meio de links
+### Vinculando Arquivos explicitamente por meio de Links
 
 A segunda opção para vincular arquivos é criar links explícitos entre eles. Esses links são conhecidos pelos nomes “**links wiki**” (porque usam a mesma sintaxe que a Wikipedia usa), “**links Zettelkasten**” (porque se destinam principalmente ao uso para Zettelkästen) ou “**links internos**” (porque bloqueiam o conhecimento contextual do aplicativo sobre onde encontrar arquivos).
 

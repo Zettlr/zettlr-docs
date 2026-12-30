@@ -1,3 +1,7 @@
+---
+prev: ./index.md
+---
+
 # Índice
 
 O guia do índice contém uma visão estruturada do seu documento. Ele lista os títulos que você pode encontrar e os mostra em uma lista numerada.

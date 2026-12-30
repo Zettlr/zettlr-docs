@@ -1,3 +1,7 @@
+---
+prev: ./index.md
+---
+
 # CSS personalizado
 
 Zettlr permite que você personalize totalmente a aparência do aplicativo usando CSS personalizado ([Cascading Style Sheets](https://en.wikipedia.org/wiki/Cascading_Style_Sheets)). Você pode encontrar o editor CSS personalizado em [gerenciador de ativos](../export/assets-manager.md).
@@ -34,7 +38,7 @@ Então, dependendo de qual janela você está direcionando, existem vários cont
 Como o CSS do Zettlr pode mudar a qualquer momento, não fornecemos nenhum exemplo específico da aparência desses conteúdos e, em vez disso, informaremos como identificar o que mudar abaixo.
 :::
 
-## Encontrando-se seletivo com as ferramentas do desenvolvedor
+## Encontrando Seletores com as Ferramentas do Desenvolvedor
 
 Os estilos do Zettlr estão sujeitos a mudanças constantes. Embora devam permanecer razoavelmente razoáveis, as alterações podem ser alteradas em qualquer versão e, portanto, em vez de fornecer exemplos prontos, esta página aborda como você pode encontrar facilmente as opções corretas.
 
@@ -60,7 +64,7 @@ Como a estrutura em árvore do HTML nem sempre é visualmente óbvia no layout d
 
 Na área inferior das ferramentas do desenvolvedor, você verá as disposições CSS usadas para estilizar todos os elementos desta forma específica.
 
-## Usando a seção de estilos para modificar elementos
+## Usando a Seção de Estilos para Modificar Elementos
 
 Agora que você encontrou o elemento que deseja alterar, é hora de testar algumas alterações no CSS até que funcionem como você deseja. Para isso, você precisa da seção de estilos na aba “Elementos”. Depois de selecionar o elemento de destino, esta seção foi atualizada para mostrar todos os estilos CSS que estão atualmente aplicados ao seu elemento.
 
@@ -94,7 +98,7 @@ Primeiro, o editor é separado em **camadas**. Para garantir que recursos como p
 
 Para saber mais sobre a estrutura geral do editor e poder estilizar os elementos aqui, por favor [veja este guia para a estrutura do CodeMirror](https://codemirror.net/examples/styling/).
 
-Embora o estilo de elementos específicos possa ser difícil devido à estrutura complexa do editor, o Zettlr implementa uma variedade de [variáveis​​CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties). Isso torna o estilo de elementos específicos muito mais simples, pois permite aplicar estilos comuns a elementos específicos simplesmente alterando uma variável CSS, em vez de ter que direcionar especificamente vários elementos no editor.
+Embora o estilo de elementos específicos possa ser difícil devido à estrutura complexa do editor, o Zettlr implementa uma variedade de [variáveis​ ​CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties). Isso torna o estilo de elementos específicos muito mais simples, pois permite aplicar estilos comuns a elementos específicos simplesmente alterando uma variável CSS, em vez de ter que direcionar especificamente vários elementos no editor.
 
 Para usar tal variável, você simplesmente precisa direcionar o elemento `.cm-editor` e alterar as variáveis ​​de acordo, por exemplo:
 
@@ -108,7 +112,6 @@ Variáveis diferentes assumem valores diferentes, como núcleos, fontes ou núme
 
 No momento da redação deste artigo (2 de maio de 2026), as seguintes variações são inovadoras:
 
-* `--zettlr-editor-primary-color`
 * `--zettlr-editor-secondary-color`
 * `--zettlr-editor-scroller-color`
 * `--zettlr-editor-scroller-bg`
@@ -141,13 +144,13 @@ No momento da redação deste artigo (2 de maio de 2026), as seguintes variaçõ
 
 Tal como acontece com qualquer outro estilo, esta lista de variáveis ​​pode mudar a qualquer momento e não garante qualquer estabilidade para ela. Você pode encontrar uma lista atualizada de variáveis ​​CSS disponíveis [este arquivo](https://github.com/Zettlr/Zettlr/blob/develop/source/common/modules/markdown-editor/theme/editor.ts).
 
-## Exemplos de código CSS
+## Exemplos de Código CSS
 
 Nesta seção, mostramos alguns exemplos do que você pode mudar nos estilos do Zettlr. Esta seção não pretende ser exaustiva nem cobrir seus desejos pessoais. O objetivo é apenas dar alguma inspiração e mostrar o que é possível.
 
 Esses exemplos não funcionam imediatamente se tivermos que alterar o CSS e esquecermos de atualizar esta seção. Caso um exemplo não funcione conforme o esperado, informe-nos abrindo um problema no [Repositório de documentos Zettlr](https://github.com/Zettlr/zettlr-docs).
 
-### Usando uma fonte de editor personalizada
+### Usando uma Fonte de Editor Personalizada
 
 Por padrão, o Zettlr vem com algumas fontes para seus temas que funcionam imediatamente e têm boa aparência. No entanto, você pode querer alterar a fonte do editor para algo que considere mais agradável visualmente. Ou, se você sofre de dislexia, pode desejar usar a fonte Dislexia no editor para poder ler melhor o texto.
 
@@ -173,7 +176,7 @@ Para usar a fonte Inter, por exemplo, pode ficar assim:
 }
 ```
 
-### Use números de largura fixa no gerenciador de arquivos
+### Use Números de Largura Fixa no Gerenciador de Arquivos
 
 Se você usar dados em seus nomes de arquivo (por exemplo, `2025-12-03 Meeting Notes` ou `2025-11-01 Meeting Notes`), poderá descobrir que os números não estão totalmente alinhados. Você pode usar números tabulares para alinhá-los. O snippet CSS correspondente é simples:
 
@@ -187,7 +190,7 @@ Se você usar dados em seus nomes de arquivo (por exemplo, `2025-12-03 Meeting N
 A própria fonte deve fornecer números tabulares (largura fixa) para que isso funcione. Muitas fontes modernas sim.
 :::
 
-### Alterar o estilo da linha ativa no modo de máquina de escrever
+### Alterar o Estilo da Linha Ativa no Modo Máquina de Escrever
 
 Você pode alterar o estilo da linha ativa no modo Máquina de escrever. Substitua `top-border-hex-code`, `bottom-border-hex-code` e `background-hex-code` nos trechos CSS abaixo dos núcleos CSS de sua preferência. Você pode querer ter cores diferentes para o modo claro e escuro.
 
@@ -207,7 +210,7 @@ body.dark .main-editor-wrapper .cm-editor .cm-content .typewriter-active-line {
 }
 ```
 
-### Defina uma largura máxima para o texto
+### Defina uma Largura Máxima para o Texto
 
 Se você tiver uma tela grande, poderá descobrir que as linhas do seu texto são muito longas. Se desejar ter linhas mais curtas no editor, com margens em ambos os lados, você pode usar o seguinte snippet CSS (substitua `<preferred-line-width>` por uma largura CSS válida, por exemplo, `50vw` ou `600px`):
 
@@ -226,7 +229,7 @@ Resultado:
 
 ![Uma prévia do Zettlr usando o snippet acima](../img/custom_css_maxwidth.png)
 
-### Personalize como núcleos da fonte
+### Personalize como Núcleos da Fonte
 
 É possível alterar os núcleos da fonte de alguns elementos de marcação para outros para torná-los mais proeminentes. Substitua `body` por `body.dark` para alterar a aparência no modo escuro.
 
@@ -277,7 +280,7 @@ Depois:
 
 ![Uma prévia do Zettlr usando o snippet acima](../img/custom_css_font_colors_md_after.png)
 
-### Personalize a aparência das tags
+### Personalize a Aparência das Tags
 
 Você pode alterar a aparência das tags adicionando núcleos personalizados para cada tag diferente:
 
@@ -310,7 +313,7 @@ Depois:
 
 ![Uma prévia do Zettlr usando o snippet acima](../img/custom_css_tags_after.png)
 
-### Personalize uma barra de rolagem
+### Personalize a Barra de Rolagem
 
 Você pode personalizar a barra de rolagem para minimizar seu tamanho em segurança e expandi-la somente ao passar o mouse sobre ela.
 
@@ -336,22 +339,44 @@ Você pode personalizar a barra de rolagem para minimizar seu tamanho em seguran
 }
 ```
 
-### Personalizar blocos de código
+### Personalizar Blocos de Código
 
 Ao usar o modo escuro, os blocos de código podem ser mais difíceis de ler. Portanto, você pode personalizá-los para torná-los mais legíveis:
 
 ```css
-body.dark .cm-editor .cm-monospace {
-   color: rgba(255, 255, 255, 1);
-   background-color: rgba(70, 70, 70, 1);
-   padding: 2px;
-   padding-right: 5px;
-   padding-left: 5px;
-   border-radius: 5px;
+/* Code blocks */
+/* Div located in .cm-layer in the HTML, after .cm-content */
+body.dark [class*="code-block"] {
+  background-color: rgba(50, 50, 50, 1) !important;
+  margin: -4px;
+}
+body.dark .code-block-line-background.bottom {
+  /* Match the color of your background */
+  border-bottom: 4px solid rgba(50, 50, 50, 1) !important;
+  /* Make sure the border box is added to the element's total size */
+  box-sizing: content-box !important;
 }
 
-.code-block-line {
-   background-color: rgba(70, 70, 70, 1);
+/* Text before code block (e.g. JSON, YAML, etc) */
+.cm-info-string {
+  color: rgba(52, 97, 112, 1);
+  font-family: monospace;
+  font-size: 0.7em;
+}
+
+/* Monospace (inline code) */
+body.dark .cm-editor .cm-monospace {
+  color: rgba(255, 255, 255, 1);
+  background-color: rgba(70, 70, 70, 1);
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+/* Reverts monospace formatting if inside a code block */
+.cm-line:has(> .code:only-child) .code > .cm-monospace:only-child {
+  background-color: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
 }
 ```
 

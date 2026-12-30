@@ -1,4 +1,8 @@
-# Barra da guia do documento
+---
+prev: ./index.md
+---
+
+# Barra da Guia do Documento
 
 Cada elemento dividido individual possui uma barra de guias na parte superior de seu editor de arquivos ou área de visualização. A barra da guia do documento mostra diretamente quais documentos estão abertos neste elemento dividido.
 
@@ -6,7 +10,7 @@ A barra de guias se comporta como qualquer outra barra de guias com a qual você
 
 Além disso, você pode alterar a ordem dos seus documentos arrastando os elementos e soltando-os na posição desejada. As posições serão atualizadas conforme você avança para uma prévia de onde o elemento irá parar.
 
-## Guias fixadas
+## Guias Fixadas
 
 Você também pode fixar guias. Para fazer isso, clique com o botão direito na guia que deseja fixar e selecione a opção correspondente no menu de contexto.
 

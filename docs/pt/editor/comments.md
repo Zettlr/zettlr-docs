@@ -1,4 +1,4 @@
-# Trabalhando com comentários
+# Trabalhando Com Comentários
 
 Ao escrever ou editar seu trabalho – ou deixar outras pessoas – você pode querer comentários em um documento. Para deixar um comentário no Markdown, precede o texto do seu comentário com `<!--` e termina com `-->`. Se você estiver familiarizado com HTML, notará que esta é a mesma marcação usada para comentários HTML – como regra, o markdown oferece suporte à sintaxe HTML.
 
@@ -36,7 +36,7 @@ Se você já escreveu um bloco de texto que gostaria de transformar em um coment
 Como editor Markdown, o Zettlr não oferece suporte nativo a comentários de margem como aqueles usados ​​no Google Docs ou no Microsoft Word. Se você estiver [colaborando com editores ou coautores nessas plataformas](https://docs.zettlr.com/en/core/import/#working-with-co-workers), poderá usar o recurso de exportação do Zettlr para gerar um documento `.docx` ou `.odt` para eles comentarem. Depois de revisar e incorporar os comentários do seu colaborador em um processador de texto, você pode reimportar o documento resultante para o Zettlr para continuar trabalhando nele no aplicativo.
 :::
 
-## Fazendo mais com comentários
+## Fazendo Mais Com Comentários
 
 Embora o Zettlr seja uma ferramenta de escrita detipda, ele empresta recursos úteis aos poderosos editores de texto que os desenvolvedores utilizam para escrever código. Os desenvolvedores não têm um, mas _dois_ usos importantes para comentários. A primeira é, como seria de esperar, deixar comentários úteis no código que está escrevendo. Quando chega a hora de executar o código, esses comentários — agrupados em sua marcação de comentário especial — não são tratados como parte do programa.
 

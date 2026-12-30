@@ -1,4 +1,9 @@
-# Divisão de visualização
+---
+prev: ../file-manager/projects.md
+next: ./document-tab-bar.md
+---
+
+# Visualização Dividida
 
 No coração do Zettlr, no meio da janela e entre o gerenciador de arquivos e a barra lateral, fica a visualização dividida.
 
@@ -6,7 +11,7 @@ Quando você inicia o Zettlr pela primeira vez, o aplicativo já demonstra o pod
 
 ![user_interface_first_start.png](../img/user_interface_first_start.png)
 
-## Compreendendo a visualização dividida
+## Entendendo a Visualização Dividida
 
 A visualização dividida permite que você abra vários arquivos lado a lado. Isso permite, por exemplo, fazer referência a outros arquivos ou imagens enquanto você escreve.
 
@@ -45,6 +50,6 @@ Para fechar um elemento dividido com vários documentos abertos, você também p
 Como a visualização dividida é mais um conceito para organizar documentos e menos uma “coisa” específica, os termos podem ficar confusos. O que chamamos de "Visualização dividida" geralmente significa a totalidade de todos os elementos divididos. Você também pode chamar elementos divididos individuais de "painéis", já que é assim que os chamamos internamente.
 :::
 
-## Redimensionando visualizações divididas
+## Redimensionando Visualizações Divididas
 
 Todas as visualizações divididas podem ser redimensionadas individualmente. Para fazer isso, mova o mouse sobre a borda entre dois elementos divididos. O cursor do mouse mudará de forma para indicar a direção da divisão (horizontal ou vertical). Arraste a borda para redimensionar a visualização dividida.

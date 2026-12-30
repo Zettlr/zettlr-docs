@@ -1,4 +1,4 @@
-# Enviando para um diário usando um modelo LaTeX
+# Enviando para um Diário usando um Modelo LaTeX
 
 Um fluxo de trabalho que muitos usuários do Zettlr precisarão é preparar e enviar um artigo usando um modelo LaTeX fornecido para uma conferência ou jornal. Neste guia, mostraremos como adicionar qualquer modelo LaTeX ao Zettlr para que você possa escrever seu artigo em Markdown e exportá-lo para um arquivo PDF pronto para câmera que você pode enviar de acordo com os requisitos da revista ou conferência.
 
@@ -12,13 +12,13 @@ Muitos modelos LaTeX são como um arquivo Zip que inclui o próprio modelo (um a
 
 Para nossos propósitos, baixaremos o [arquivo Zip](https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip) de proteção e descompactaremos seu conteúdo em nosso computador.
 
-## Mova os arquivos para um local de proteção
+## Mova os Arquivos para um Local de Proteção
 
 Depois de recuperar o modelo, o primeiro passo é encontrar um local adequado para ele. Para facilitar a adaptação do modelo posteriormente, precisamos colocá-lo em uma pasta que o Zettlr possa encontrar. Lembre-se de que o Zettlr também pode abrir arquivos LaTeX, o que será útil mais tarde. Você poderia usar, por exemplo, uma pasta chamada "templates". Copie todo o conteúdo da pasta para lá. Sinta-se à vontade para renomeá-lo com um nome mais adequado.
 
 ![latex_template_move.png](../img/latex_template_move.png)
 
-## Transforme uma amostra em um modelo
+## Transforme uma Amostra em um Modelo
 
 Inspecionando a pasta de modelos, você verá que ela **não contém um único modelo mestre**. Em vez disso, você verá que existe uma pasta "samples" que contém uma variedade de arquivos de exemplos diferentes. Precisamos pegar um desses e criar um modelo real.
 
@@ -40,7 +40,7 @@ Além disso, há uma iteração do modelo ACM que também inclui uma referência
 
 Antes de continuar a adaptar o modelo, é uma boa ideia testá-lo para garantir que funciona. Para isso, vamos agora criar rapidamente um perfil de exportação para isso e testá-lo.
 
-## Crie um novo perfil de exportação
+## Crie um Novo Perfil de Exportação
 
 Embora você possa, em princípio, adicionar o modelo ao modelo de exportação de PDF padrão, isso não é recomendado, pois dessa forma seria exportar outros arquivos para arquivos PDF normais sem um modelo específico.
 
@@ -66,7 +66,7 @@ template: /Users/<username>/Documents/Zettlr Workspace/templates/acmart-primary/
 É importante que você utilize o caminho absoluto, pois o Pandoc sempre funcionará no diretório do arquivo que você está exportando, que pode mudar dependendo do arquivo.
 :::
 
-## Teste o novo perfil
+## Teste o Novo Perfil
 
 Agora vamos testar rapidamente o perfil. Para isso, basta pegar qualquer arquivo da instalação do Zettlr e exportá-lo usando o perfil. Você não precisa usar um arquivo complicado, uma linha simples é suficiente.
 
@@ -217,7 +217,7 @@ zettlr:
 
 ![latex_template_final_export.png](../img/latex_template_final_export.png)
 
-## Garantindo a compatibilidade do Pandoc
+## Garantindo a Compatibilidade do Pandoc
 
 O Pandoc precisa inserir alguns comandos e lógica para garantir que um modelo funcione conforme planejado com o Pandoc. Para habilitar a compatibilidade do Pandoc com seu modelo, você só precisa inserir uma linha de código, que direcionará o Pandoc a inserir suas próprias definições e convenções comuns em seu modelo:
 

@@ -1,4 +1,4 @@
-# Ferramenta de Idioma
+# LanguageTool
 
 Além de uma simples verificação ortográfica usando dicionários, o Zettlr também possui uma ferramenta mais abrangente que verifica erros ortográficos e gramaticais: LanguageTool.
 
@@ -46,7 +46,7 @@ Deixe esses campos vazios se você executar o LanguageTool localmente. Assim que
 
 A outra seção do LanguageTool em “Regras ignoradas” lista qualquer regra que você desativou no LanguageTool. Remova a regra desta lista para reativá-la.
 
-## Usando o LanguageTool e recursos
+## Usando o LanguageTool & Recursos
 
 Uma vez configurado, o Zettlr envia seu texto para o LanguageTool – localmente ou para seus servidores oficiais – e permite que a ferramenta os verifique.
 
@@ -74,7 +74,7 @@ Sempre que o LanguageTool marcar um problema, mova o mouse sobre o trecho de tex
 
 Às vezes, você pode ter uma opinião diferente sobre certas regras. Neste caso, você pode desabilitar a regra com o botão vermelho. Se mudar de ideia ou alterar acidentalmente uma regra, você poderá remover a lista de regras desativadas nas preferências.
 
-## LanguageTool na barra de status
+## LanguageTool na Barra de Status
 
 Se a barra de status estiver ativada, um controle será exibido para indicar o status do LanguageTool.
 
@@ -82,7 +82,7 @@ O controle pode ter três estados diferentes:
 
 1. Enquanto o LanguageTool processa seu texto, o controle mostra uma ampulheta, indicando que está ocupado verificando seu texto.
 2. Enquanto o LanguageTool estiver ocioso, ele mostrará uma marca de seleção, indicando que o linting foi concluído. Ele também mostra um ícone de bandeira baixa qual idioma ele verifica.
-2. Se ocorrer um erro, o controle irá exibi-lo.
+3. Se ocorrer um erro, o controle irá exibi-lo.
 
 Você também pode clicar no controle para visualizar uma lista de todos os idiomas suportados pela ferramenta. Por padrão, a ferramenta detectará automaticamente o idioma, mas você pode substituí-lo aqui.
 

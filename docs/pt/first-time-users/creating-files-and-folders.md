@@ -1,4 +1,4 @@
-# Criando arquivos e pastas
+# Criando Arquivos e Pastas
 
 Com seus espaços de trabalho configurados, você pode finalmente começar a adicionar arquivos e começar a digitar.
 
@@ -8,7 +8,7 @@ Zettlr oferece suporte a três maneiras de criar arquivos:
 2. Utilize o item de menu “Arquivo” → “Novo Arquivo…” ou o atalho <kbd>Cmd/Ctrl</kbd>+<kbd>N</kbd>
 3. Vinculação automática
 
-## 1. Através do gerenciador de arquivos
+## 1. Através do Gerenciador de Arquivos
 
 O método mais simples e direto para criar novos arquivos é clicar com o botão direito em um dos espaços de trabalho recém-adicionados e selecionar “Novo arquivo…”. Isso mostrará uma pequena entrada de texto com texto pré-selecionado. Aceite o nome do arquivo sugerido usando <kbd>Enter</kbd> ou substitua a sugestão por um nome de arquivo personalizado. Zettlr criará o arquivo e o abrirá imediatamente para você começar a trabalhar diretamente.
 
@@ -21,10 +21,10 @@ E então aceite ou altere o nome do arquivo sugerido:
 ![create_file_input.png](../img/create_file_input.png)
 
 ::: tip
-Novas massas podem ser criadas exatamente da mesma maneira e recomendamos fazê-lo desta forma.
+Novas pastas podem ser criadas exatamente da mesma maneira e recomendamos fazê-lo desta forma.
 :::
 
-## 2. Através do menu ou atalho
+## 2. Através do Menu ou Atalho
 
 Criar um arquivo escolhendo o item de menu “Arquivo” → “Novo arquivo…” ou através do atalho <kbd>Cmd/Ctrl</kbd>+<kbd>N</kbd> é a próxima melhor opção. Desta vez, o Zettlr abrirá uma caixa de diálogo que permitirá escolher o local e o nome do arquivo.
 
@@ -32,17 +32,17 @@ Com este método, você também pode criar um arquivo fora dos espaços de traba
 
 ![files_section.png](../img/files_section.png)
 
-## 3. Via vinculação automática
+## 3. Via Vinculação Automática
 
-O último método é criar arquivos automaticamente ao vinculá-los. Este é um recurso que faz parte do PKMS (Personal Knowledge Management System), ou funcionalidade “Zettelkasten” do Zettlr. Para que isso funcione, você precisa ter um espaço de trabalho “Zettelkasten” detipdo e vincular o arquivo.
+O último método é criar arquivos automaticamente ao vinculá-los. Este é um recurso que faz parte da funcionalidade [PKMS](../pkms/index.md) (Sistema de Gestão do Conhecimento Pessoal) ou “Zettelkasten” do Zettlr. Para que isso funcione, você precisará ter um espaço de trabalho dedicado “Zettelkasten” e vincular o arquivo.
 
-Este fluxo de trabalho será apresentado na seção correspondente.
+Este fluxo de trabalho será introduzido na [seção sobre Zettelkästen](../pkms/zkn-method.md).
 
-## Criando Massas
+## Criando Pastas
 
 A criação de pastas funciona de forma quase análoga à criação de arquivos. Você pode escolher o atalho de menu correspondente “Arquivo” → “Novo diretório…”, que solicitará que você insira um novo nome de pasta, ou, o que recomendamos, clicar com o botão direito em uma pasta na qual deseja criar uma nova pasta. O processo é exatamente igual à criação de arquivos através do gerenciador de arquivos (veja acima).
 
-## Alterando o nome do arquivo padrão
+## Alterando o Nome do Arquivo Padrão
 
 Nas abordagens 1 e 2 para criar novos arquivos, o Zettlr irá sugerir automaticamente um nome de arquivo para você. Este nome de arquivo consiste apenas em números e, se você olhar com atenção, consiste na data e hora atual no formato “ano, mês, dia, hora, minuto, segundo”.
 
@@ -52,7 +52,7 @@ Se você não quiser que os arquivos sejam nomeados automaticamente dessa forma,
 
 ![settings_filename_pattern.png](../img/settings_filename_pattern.png)
 
-Procure uma configuração “Padrão para novos nomes de arquivo”. Esta configuração oferece uma entrada de texto, na qual você pode escolher como o Zettlr gera nomes de arquivos. Você pode inserir uma string estática, como “my-awesome-file.md” ou usar um determinado conjunto de variáveis. Essas variáveis ​​são as seguintes:
+Procure uma configuração “Padrão para novos nomes de arquivo”. Esta configuração oferece uma entrada de texto, na qual você pode escolher como o Zettlr gera nomes de arquivos. Você pode inserir uma string estática, como “`my-awesome-file.md`” ou usar um determinado conjunto de variáveis. Essas variáveis ​​são as seguintes:
 
 * `%id`: Insira um novo ID, seguindo outro padrão que você pode definir na seção Zettelkasten das preferências. Por padrão, é apenas o dado atual.
 * `%Y`: O ano, quatro dígitos (por exemplo, 2025).
@@ -67,7 +67,7 @@ Procure uma configuração “Padrão para novos nomes de arquivo”. Esta confi
 * `%X`: O carimbo de dados/hora UNIX (por exemplo, 1764508829)
 * `%uuid4`: Um UUID v4 (por exemplo, 5b6d9b2f-e2f5-4847-a368-4cf5da1e51ae)
 
-## Criando arquivos diferentes do Markdown
+## Criando Arquivos Diferentes de Markdown
 
 Zettlr é um editor Markdown e, como tal, criará arquivos Markdown por padrão. No entanto, de tempos em tempos você pode precisar de outros arquivos. Ao trabalhar com Markdown, às vezes você precisará de arquivos de código para configuração ou modelos. Como iniciante, você geralmente não precisa deles e, mesmo se para um usuário avançado, eles serão relatados explicitamente. Mas se você fizer isso, poderá alterar o tipo de arquivo para uma das seguintes extensões de nome de arquivo:
 

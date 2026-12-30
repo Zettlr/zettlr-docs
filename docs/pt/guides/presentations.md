@@ -28,7 +28,7 @@ Você pode usar classes CSS para informar à apresentação que certos elementos
 
 Isso criará uma lista com três itens. Todos os itens são “fragmentos”, o que significa que ao iniciar o atalho do próximo slide, o primeiro será `fade-in`, como diz a classe. Na próxima vez que você pressionar uma tecla de seta para a direita, o segundo item será destacado em azul. A terceira pressão da tecla de seta para a direita destacará o último item em vermelho. E ao abrir a tecla de seta pela quarta vez, o próximo slide será mostrado.
 
-## Escolhendo um tema
+## Escolhendo um Tema
 
 Por padrão, o Zettlr usará o tema preto para sua apresentação. No entanto, existem vários temas disponíveis que você pode escolher com a variável `theme` frontmatter.
 
@@ -46,7 +46,7 @@ Os temas disponíveis são:
 * `solarized`
 * `white`
 
-## Manipulação de imagens
+## Manipulação de Imagens
 
 Uma das especificações de tais apresentações HTML é que, por padrão, as imagens não estão incluídas no arquivo. Isso significa: se você mover uma apresentação resultante no computador, todas as imagens da apresentação serão quebradas.
 

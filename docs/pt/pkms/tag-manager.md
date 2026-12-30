@@ -1,4 +1,8 @@
-# Gerenciador de tags
+---
+next: ../guides/index.md
+---
+
+# Gerenciador de Tags
 
 Zettlr apresenta um sistema de marcação abrangente para adicionar palavras-chave aos seus arquivos para um sistema de classificação de arquivos horizontal e não hierárquico. No entanto, à medida que a quantidade de arquivos em sua configuração aumenta, pode se tornar difícil manter uma visão geral das tags. Além disso, você pode querer usar algumas tags de uma forma mais funcional, como `#todo` ou `#needs-review`.
 
@@ -6,15 +10,15 @@ Zettlr apresenta um sistema de marcação abrangente para adicionar palavras-cha
 
 ![Janela do Gerenciador de tags](../img/tag_manager.png)
 
-O gerenciador de tags lista todas as tags que o aplicativo encontrou em seus arquivos junto com uma contagem e uma pontuação de [Frequência inversa de documentos (IDF)](https://en.wikipedia.org/wiki/Tf%E2%80%93idf#Inverse_document_frequency). A pontuação IDF é inversamente proporcional à quantidade de arquivos em que uma tag ocorre e oferece uma pontuação informativa sobre a importância de uma tag. Quanto menor o número, menos relevante será a palavra-chave para diferenciar os arquivos uns dos outros. Normalmente, as tags funcionais terão uma pontuação IDF muito pequena, enquanto as tags raramente usadas terão uma pontuação alta.
+O gerenciador de tags lista todas as tags que o aplicativo encontrou em seus arquivos, juntamente com uma contagem e uma pontuação [Inverse Document Frequency (IDF)](https://en.wikipedia.org/wiki/Tf–idf#Inverse_document_frequency). A pontuação IDF é inversamente proporcional à quantidade de arquivos em que uma tag ocorre e oferece uma pontuação informativa sobre a importância de uma tag. Quanto menor o número, menos relevante provavelmente será a palavra-chave para diferenciar arquivos uns dos outros. Normalmente, as tags funcionais terão uma pontuação IDF muito pequena, enquanto as tags raramente usadas terão uma pontuação alta.
 
-## Classificação e filtragem de tags
+## Classificação e Filtragem de Tags
 
 Você tem várias opções para visualizar suas tags. Primeiro, você pode filtrar as tags com o campo de entrada no topo da lista. Isso pode ajudá-lo a encontrar as tags com mais rapidez.
 
 A tabela pode ser definida clicando nos títulos das colunas. Por exemplo, clicando no rótulo da coluna “Contagem”, o Zettlr alternará entre listar arquivos com contagens crescentes e decrescentes.
 
-## Atribuindo núcleos às tags
+## Atribuindo Núcleos às Tags
 
 No meio do gerenciador de tags, você encontrará uma coluna “Cor”. Você pode usar isso para denotar tags “especiais” (às vezes chamadas de tags “funcionais”) que darão aos arquivos que contêm essa tag uma cor especial em locais específicos, como a lista de arquivos.
 
@@ -29,7 +33,7 @@ Para remover a associação de núcleos de uma tag, basta clicar em “Remover c
 
 Ao finalizar, clique em “Salvar” para fechar o gerenciador de tags e aplicar as alterações.
 
-## Renomeando tags
+## Renomeando Tags
 
 Por último, o gerenciador de tags permite renomear tags em massa. Por exemplo, se você usa uma determinada tag com frequência, mas decidiu que ela deveria ter um nome diferente, clique em “Renomear tag”. Escreva uma nova tag no campo de texto e confirme clicando em “Renomear”.
 

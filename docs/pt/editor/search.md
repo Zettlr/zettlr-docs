@@ -8,7 +8,7 @@ Você pode consultar rapidamente o conteúdo do seu documento atual enviado <kbd
 Se você precisar pesquisar vários arquivos simultaneamente, use a [pesquisa de texto completo](../file-manager/search.md) global.
 :::
 
-## Pesquisando termos
+## Pesquisando Termos
 
 Para iniciar uma pesquisa, basta começar a digitar. O editor iniciará imediatamente a pesquisa e destacará todas as correspondências para você. Pressione <kbd>Enter</kbd> para selecionar a primeira correspondência após a posição do cursor. Continue enviando <kbd>Enter</kbd> para percorrer os resultados da pesquisa. Pressione <kbd>Shift</kbd>+<kbd>Enter</kbd> para retroceder pelos resultados. Você também pode usar os botões “próximo” e “anterior”.
 
@@ -22,7 +22,7 @@ Por padrão, a pesquisa não diferenciais de minúsculas (de modo que o termo �
 
 Além disso, a pesquisa também responderá a palavras parciais, portanto, uma pesquisa por “correspondência” destacará tanta “correspondência” quanto a primeira parte de “correspondências”. Ativar “por palavra” garante que apenas as correspondências exatas sejam destacadas (“correspondência”, mas não “correspondências”).
 
-## Substituindo os resultados da pesquisa
+## Substituindo os Resultados da Pesquisa
 
 Além de destacar os resultados da pesquisa, você também pode usar o painel para substituir os resultados da pesquisa por outra coisa. Foque o campo de texto “Substituir” para começar a substituir. Você pode deixar o campo vazio para remover todos os resultados. Depois de iniciar <kbd>Enter</kbd>, isso selecionará a próxima correspondência. Somente quando você pressionar <kbd>Enter</kbd> enquanto uma correspondência estiver selecionada, a substituição será realizada.
 
@@ -45,7 +45,7 @@ Alguns exemplos de expressões regulares para você ter uma ideia de como funcio
 * `\d{4}`: Pesquisa de quatro dígitos consecutivos
 * `^#{2}\s(.+)`: Corresponde ao nível 2 dos títulos. Além disso, contém um “grupo de captura” que corresponde ao conteúdo do título.
 
-## Substituindo por Expressões Regulares
+## Substituindo com  Expressões Regulares
 
 Este último exemplo já sugere o poder das pesquisas regexp. Ele contém um grupo de “captura”.
 

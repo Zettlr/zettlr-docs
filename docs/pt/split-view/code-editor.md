@@ -1,4 +1,4 @@
-# Editor de código
+# Editor de Código
 
 O editor de código funciona de forma semelhante ao editor Markdown, mas para arquivos de código. A partir de agora, o Zettlr oferece suporte apenas a três tipos de arquivos de código: arquivos de dados JSON, arquivos de dados YAML e arquivos de origem LaTeX.
 

@@ -1,4 +1,8 @@
-# Zettlr como um aplicativo portátil
+---
+next: ../reference/index.md
+---
+
+# Zettlr como um Aplicativo pPortátil
 
 Mesmo que a maioria das pessoas simplesmente instale e use o Zettlr como um programa como qualquer outro, alguns de vocês podem querer configurá-lo para ser usado como um aplicativo *portátil*. Aqui descrevemos como isso funciona.
 
@@ -6,7 +10,7 @@ Mesmo que a maioria das pessoas simplesmente instale e use o Zettlr como um prog
 Observe que não podemos fornecer suporte para configurações portáteis, pois o aplicativo foi projetado para ser executado em uma configuração normal. Se você encontrar problemas, tente reproduzi-los em uma instalação normal antes de abrir um problema. Fornecemos este guia como cortesia.
 :::
 
-## O que é um aplicativo portátil?
+## O que é um Aplicativo Portátil?
 
 Um portátil é basicamente um aplicativo do Windows totalmente independente do computador em que o aplicativo é executado. Além disso, as pessoas usam aplicativos de configuração portátil para armazená-los em chaves USB que podem ser conectados a diferentes computadores.
 
@@ -16,7 +20,7 @@ O principal problema para tornar um aplicativo portátil é que muitas coisas, c
 Não recomendamos que você instale o Zettlr como um aplicativo portátil, a menos que você saiba que é necessário.
 :::
 
-## Como configurar o Zettlr como um aplicativo portátil
+## Como Configurar o Zettlr como um Aplicativo Portátil
 
 Em princípio, um aplicativo portátil se distingue por apenas alguns caracteres de uma instalação normal. O que explicamos aqui basicamente faz uso de uma opção de linha de comando que usamos internamente para limpar o aplicativo, mas funciona perfeitamente para manter uma instalação portátil.
 
@@ -46,7 +50,7 @@ Agora, sempre que você iniciar o arquivo em lote, ele deverá abrir o Zettlr e 
 Certifique-se de que o diretório de dados existe *antes* de iniciar o aplicativo.
 :::
 
-## Convertendo uma instalação estática em um aplicativo portátil
+## Convertendo uma Instalação Estática em um Aplicativo Portátil
 
 Também é possível converter uma instalação estática em um aplicativo portátil. Para fazer isso, primeiro copie **todo** o diretório do aplicativo do Zettlr. Todos os arquivos contidos são necessários. Copie-os para qualquer massa que desejar.
 

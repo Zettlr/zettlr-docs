@@ -82,7 +82,7 @@ The control can have three different states:
 
 1. While LanguageTool processes your text, the control shows an hourglass, indicating that it is currently busy checking your text.
 2. While LanguageTool is idling, it will show a checkmark, indicating that it has finished linting. It also shows a flag icon indicating for which language it checks.
-2. If an error occurs, the control will display it.
+3. If an error occurs, the control will display it.
 
 You can also click on the control to view a list of all languages that the tool supports. By default, the tool will automatically detect the language, but you can override this here.
 

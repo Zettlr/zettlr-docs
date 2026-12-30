@@ -1,14 +1,10 @@
-# Visualizador de imagens
+# Visualizador de Imagens
 
-O visualizador de imagens é um componente que pode carregar e mostrar imagens dentro do Zettlr. Este recurso permite, por exemplo, fazer referência a gráficos ou outras imagens enquanto você escreve.
+O visualizador de imagens é um componente que pode carregar e mostrar imagens dentro do Zettlr. Esse recurso permite que você, por exemplo, faça referência a gráficos ou outras imagens enquanto escreve.
 
 ![image_viewer_example.png](../img/image_viewer_example.png)
 
-Zettlr suporta a maioria dos tipos de imagens por padrão, incluindo imagens JPEG e PNG.
-
-::: note
-Para habilitar o visualizador de imagens, você precisa escolher "Zettlr" como o aplicativo para abrir as imagens nas preferências.
-:::
+O Zettlr suporta a maioria dos tipos de imagem por padrão, incluindo imagens JPEG e PNG.
 
 ## Habilitando o Visualizador de Imagens
 
@@ -18,7 +14,7 @@ Para permitir que o Zettlr abra imagens para você, acesse a janela Preferência
 
 ![preferences_file_treatment.png](../img/preferences_file_treatment.png)
 
-## Usando o visualizador de imagens
+## Usando o Visualizador de Imagens
 
 O visualizador de imagens vem com um conjunto de opções de configuração que você pode definir para ajustar a forma como as imagens são mostradas. Ele vem com sua própria pequena barra de ferramentas para permitir isso.
 

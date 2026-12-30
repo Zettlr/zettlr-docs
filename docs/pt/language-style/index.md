@@ -1,3 +1,8 @@
+---
+prev: ../syntax/yaml-frontmatter.md
+next: ./spellchecking.md
+---
+
 # Linguagem e estilo
 
 Como um aplicativo de escrita, o Zettlr oferece uma infinidade de ferramentas para garantir que seu idioma, estilo e gramática sejam corretos. Nesta seção, apresentamos as várias ferramentas que o Zettlr tem a oferecer.

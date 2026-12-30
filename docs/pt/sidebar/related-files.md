@@ -15,11 +15,11 @@ Existem quatro tipos diferentes de relacionamentos, identificados pelos seguinte
 | **Link de saída** | ![](../img/icon_arrow_right.png) | Um arquivo é considerado relevante se os documentos atuais forem vinculados a ele. |
 | **Link bidirecional** | ![](../img/icon_two_way_arrows.png) | Um arquivo é considerado relevante se tanto o documento atual estiver relacionado a ele quanto o arquivo relacionado estiver relacionado de volta ao documento atual. |
 
-## Entendendo como o Zettlr calcula o relacionamento
+## Entendendo como o Zettlr Calcula o Relacionamento
 
 O Zettlr usa uma variedade de sinais para determinar se dois arquivos estão relacionados. Os principais modos de relacionamento que o Zettlr utiliza são links wiki e palavras-chave ou tags.
 
-### Palavras-chave compartilhadas
+### Palavras-chave Compartilhadas
 
 A forma mais comum de relacionamento é quando dois documentos coincidem com as mesmas palavras-chave ou tags. Depois de adicionar pelo menos uma palavra-chave que já existe em algum lugar em seus espaços de trabalho carregados ao documento atual, um guia de arquivos relacionados exibirá todos os outros documentos ou notas que foram marcados com esta palavra-chave.
 
@@ -27,7 +27,7 @@ Cada palavra-chave compartilhada entre dois arquivos aumenta a classificação d
 
 No entanto, palavras-chave são consideradas **sinais fracos** para indicar relacionamento. São relações implícitas que têm seu mérito, mas emergem dos conteúdos que você inseriu em suas anotações.
 
-### Links explícitos
+### Links Explícitos
 
 O único juiz sobre se dois arquivos podem ser relacionados é você, portanto, para tornar um relacionamento explícito, você utilizará links wiki, ou links Zettelkasten, ou links “internos”.
 

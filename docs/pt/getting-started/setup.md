@@ -1,25 +1,30 @@
+---
+prev: ../index.md
+---
+
 # Configurar
 
 Zettlr está disponível para Windows, Linux e macOS. Ele pode ser instalado diretamente do nosso site ou através de um dos vários gerenciadores de pacotes suportados.
 
 ## Requisitos Mínimos do Sistema
 
-* Sistema operacional:
-    *Windows 10 ou mais recente
-    * macOS 11.6.0 ou mais recente
+* Sistema Operacional:
+    * Windows 10 ou mais recente
+    * macOS 13.0 ou mais recente
     * Debian 8 ou mais recente
-    * Ubuntu 12.04 ou mais recente
+    * Ubuntu 17.10 ou mais recente
     * Fedora 24 ou mais recente
-    * ArchLinux
+    * Arco Linux
     * Qualquer distribuição suportada por AppImage ou Flatpak
-* Processador: Intel Dual-Core de 1 GHz de 64 bits ou superior (32 bits não é compatível)
-    * No Linux, um processador ARM equivalente de 64 bits é compatível
-    * No macOS, Apple Silicon (M1, M2, etc.) é compatível
+* Processador: Intel Dual-Core de 1 GHz de 64 bits ou melhor (32 bits não são suportados)
+    * No Linux, um processador ARM equivalente de 64 bits é suportado
+    * No macOS, o Apple Silicon (M1, M2, etc.) é suportado
+    * Windows em ARM (por exemplo, máquinas da marca "Copilot+") **não** é suportado
 * RAM: 1 GB
 * Espaço em disco: pelo menos 500 MB de espaço livre em disco
 
 ::: note
-Observe que as versões do sistema operacional suportadas podem mudar a qualquer momento. A lista mais recente de plataformas suportadas pode ser encontrada [aqui](https://www.electronjs.org/docs/latest/development/build-instructions-gn#platform-prerequisites).
+As versões do sistema operacional suportadas podem mudar a qualquer momento. A lista mais recente de plataformas suportadas pode ser encontrada [aqui] (https://www.electronjs.org/docs/latest/development/build-instructions-gn#platform-prerequisites). Zettlr suporta todos os sistemas operacionais que sua estrutura subjacente, Electron, suporta.
 :::
 
 ## Instalando o Zettlr
@@ -28,10 +33,10 @@ Observe que as versões do sistema operacional suportadas podem mudar a qualquer
 A equipe Zettlr compila e distribui o aplicativo diretamente para:
     
 * macOS (Intel e Apple Silicon, `.dmg`)
-    * Windows (x64, `.exe`)
-    * Linux baseado em Debian ( `.deb` + APT)
-    * Linux baseado em Fedora (`.rpm`)
-    * AppImage (`.AppImage`)
+* Windows (x64, `.exe`)
+* Linux baseado em Debian (`.deb` e via [repositório APT](https://apt.zettlr.com))
+* Linux baseado em Fedora (`.rpm`)
+* AppImage (`.AppImage`)
     
 Todas as outras fontes, como vários gerenciadores de pacotes ou o repositório Arch Linux, são mantidas e fornecidas por voluntários, e não pela equipe Zettlr. Em quase dez anos, nunca recebemos permissão de nenhuma das fontes que listamos aqui na documentação. Nós os listamos aqui porque consideramos seguros.
     
@@ -68,7 +73,7 @@ As distribuições Linux são legiões e muitas têm sua própria forma preferid
 
 Zettlr está disponível como um pacote [AppImage](https://appimage.org/) para Linux. Para encontrá-lo, baixe o pacote em nossa [página de download](https://www.zettlr.com/download). Para instalar o AppImage, coloque o arquivo em um diretório de sua escolha, faça o necessário e comece a usá-lo.
 
-#### Pacote Plano
+#### Flatpak
 
 Zettlr está disponível como [Flatpak](https://flathub.org/home). Para instalar a versão Flatpak, baixe-a na [página FlatHub do Zettlr](https://flathub.org/apps/details/com.zettlr.Zettlr) e siga as instruções de configuração.
 
@@ -103,25 +108,39 @@ Graças aos esforços da comunidade, o Zettlr está disponível como um pacote r
 
 ## Atualizando Zettlr
 
-O aplicativo verifica novas atualizações de tempos em tempos. Você também pode ativar manualmente a busca por atualização clicando em “Ajuda” → “Verificar atualizações”. Se uma nova versão estiver disponível, o Zettlr exibirá um símbolo de “download” na barra de ferramentas. Se você clicar nele, o Zettlr abrirá uma caixa de diálogo que contém o número da nova versão, sua versão atual e um changelog com todos os recursos e correções de bugs que a nova versão contém.
+## Atualizando Zettlr
 
-::: warning Never "jump over" versions!
-**Nunca "pule" versões!** Às vezes, alteramos a configuração do Zettlr durante uma atualização. Isso pode levar à corrupção de dados durante uma atualização se você "deixar de fora" a versão necessária que migrará sua configuração. Se você não atualizar o Zettlr há algum tempo, **não** atualize diretamente para a versão mais recente. Em vez disso, instale cada atualização uma após a outra. Você pode encontrar todas as atualizações – não apenas as mais recentes – no [GitHub](https://github.com/Zettlr/Zettlr/releases).
-:::
+O Zettlr verificará periodicamente se há atualizações. Se uma atualização estiver disponível, será exibido um prompt perguntando se você deseja baixar a nova atualização. Você também pode optar por instalar a atualização mais tarde. Nesse caso, o Zettlr mostrará um botão "Baixar disponível" no canto direito da barra de ferramentas. Por último, você pode verificar manualmente se há uma atualização usando o menu "Ajuda".
 
-Para atualizar, clique no botão de download e aguarde o download terminar. Em seguida, clique em “Iniciar atualização”, que fechará o Zettlr e iniciará o processo de atualização. O atualizador será colocado em sua pasta Downloads. Você pode removê-lo assim que a atualização for bem-sucedida.
+Independentemente do método escolhido, ao clicar no botão correspondente, o Zettlr mostrará uma caixa de diálogo de atualização. A caixa de diálogo mostra uma série de informações:
+
+* Qual versão do Zettlr você está executando atualmente
+* O número da versão da atualização
+* Um changelog com tudo o que mudou desde a última versão
+* Um botão para baixar a nova atualização
+
+Depois de clicar no botão "Download", o Zettlr baixará o arquivo correto para o seu sistema operacional. Durante o download, a caixa de diálogo mostrará uma estimativa do tempo restante até que a atualização seja baixada. Após o download bem-sucedido da atualização, a caixa de diálogo exibirá um botão para iniciar a atualização. Clique nele para iniciar o processo de atualização. O aplicativo primeiro verificará se o arquivo baixado é o correto calculando a soma de verificação do instalador e, em seguida, fechará o aplicativo. Se você tiver alguma alteração não salva, o Zettlr mostrará uma caixa de diálogo permitindo salvar seu progresso antes que o aplicativo seja encerrado. Em seguida, ele inicia o instalador, permitindo que você instale a atualização. O funcionamento da instalação da atualização depende do seu sistema operacional. No Windows, a atualização guiará você por um guia de configuração, enquanto no macOS, ela permitirá que você arraste e solte a atualização na pasta Aplicativos.
+
+Após a conclusão da atualização, você pode iniciar o aplicativo novamente e será recebido por uma caixa de diálogo de integração confirmando a atualização bem-sucedida.
 
 ::: note
-Não use este procedimento de atualização se você instalou o Zettlr por meio de um gerenciador de pacotes, por exemplo, Homebrew. Nesse caso, atualize o acordo com o procedimento do seu gerenciador de pacotes para evitar conflitos. Você pode desativar a configuração "Verificar verificar automaticamente" em suas opções para evitar que o Zettlr verifique automaticamente.
+O atualizador colocará o arquivo de atualização na sua pasta Downloads. Assim que a atualização estiver concluída, você poderá remover o arquivo. Além disso, se você sair do aplicativo antes de iniciar a atualização, poderá iniciá-la manualmente executando o arquivo de atualização.
 :::
 
-Após qualquer atualização, prepare-se para **aguardar alguns minutos** para que o Zettlr seja lançado. Após cada atualização, o cache de arquivos é limpo e, quando a versão mais recente do Zettlr é inicializada pela primeira vez, é necessário recriar esse cache de arquivos. Quanto mais arquivos e pastas você abrir, mais tempo esse processo poderá atrasar.
+Após qualquer atualização, esteja preparado para **esperar alguns minutos** para que o Zettlr seja lançado. Após cada atualização, o cache de arquivos é limpo e, quando a versão mais recente do Zettlr é inicializada pela primeira vez, ele precisa recriar esse cache de arquivos. Quanto mais arquivos e pastas você tiver aberto, mais tempo esse processo pode levar.
+
+Se você instalou o Zettlr por meio de um gerenciador de pacotes, não precisa verificar se há atualizações. Basta atualizar seus pacotes usando seu gerenciador de pacotes, que instalará automaticamente todas as atualizações disponíveis para o Zettlr. Nesses casos, você pode desativar as verificações automatizadas de atualização.
+
+::: warning Never "jump over" versions!
+Às vezes, alteramos a configuração do Zettlr durante uma atualização. Isso pode levar à corrupção de dados durante uma atualização se você "deixar de fora" a versão necessária que migrará sua configuração. Se você não atualiza o Zettlr há algum tempo, **não** atualize diretamente para a versão mais recente. Em vez disso, instale cada atualização uma após a outra. Você pode encontrar todas as atualizações – não apenas as mais recentes – no [GitHub](https://github.com/Zettlr/Zettlr/releases).
+:::
 
 ### Atualizações manuais
 
 Se as atualizações automáticas não funcionarem para você, você pode atualizar manualmente baixando o instalador correto para o seu sistema (veja acima). Não há diferença (técnica) entre a primeira configuração e uma atualização; os arquivos são iguais.
 
 ### Atualizações Beta
+
 Você pode optar por versões beta. Para fazer isso, ative “Notifique-me sobre versões beta” nas configurações.
 
 ## Desinstalando o Zettlr

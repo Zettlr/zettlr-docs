@@ -1,3 +1,8 @@
+---
+prev: ../scientific-technical/writing-statistics.md
+next: ./workflow.md
+---
+
 # Exportar
 
 Zettlr vem com um poderoso ecossistema de exportação, alimentado principalmente pela Pandoc. Esta seção apresenta o sistema e como personalizá-lo de acordo com suas necessidades.
@@ -12,19 +17,19 @@ A segunda forma de invocar o exportar é exportar um projeto. Você pode fazer i
 Leia mais sobre como invocar o exportar em nossas guias sobre [exportação de arquivos individuais](../first-time-users/exporting-files.md) e para [projetos](../file-manager/projects.md).
 :::
 
-## Personalizando perfis de exportação
+## Personalizando Perfis de Exportação
 
 Cada formato de exportação é alimentado pelos chamados “perfis” ou “arquivos padrão”. Esses perfis configurados como o Zettlr exportarão seus arquivos e projetos. Eles podem aplicar modelos específicos, definir certas transformações do Markdown e assim por diante.
 
 Os perfis são escritos usando a sintaxe YAML, que você também pode usar em assuntos iniciais. Como a personalização de perfis é bastante complexa, coletamos a [documentação em uma página separada](./defaults-files.md).
 
-## Adicionando novos perfis
+## Adicionando Novos Perfis
 
 Você também pode adicionar novos perfis. Por exemplo, você pode adicionar várias exportações para PDF, cada uma delas usando um modelo separado. Isto é muito útil se você precisar enviar artigos para várias conferências, cada uma com seu próprio modelo. Ao adicionar esses modelos em seus respectivos perfis, você terá várias conferências disponíveis, para cujos modelos poderá exportar cada arquivo.
 
 Para ver como adicionar modelos personalizados a perfis, acesse [nossa página sobre modelos personalizados](./custom-templates.md).
 
-## Formatos especiais: Textbundle, Textpack e PDF simples
+## Formatos Especiais: Textbundle, Textpack e PDF Simples
 
 Existem três formatos especiais que funcionam de maneira um pouco diferente: Textbundle, Textpack e Simple PDF.
 

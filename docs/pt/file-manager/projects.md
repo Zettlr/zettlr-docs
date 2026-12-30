@@ -1,10 +1,14 @@
+---
+next: ../split-view/index.md
+---
+
 # Projetos
 
 Os projetos são uma forma de agrupar documentos Markdown de forma que você possa dividir trabalhos mais longos em partes menores. Isto é especialmente relevante para projetos em papel ou até mesmo para livros inteiros. Portanto, esta é uma ferramenta perfeita especialmente para acadêmicos e autores.
 
 Os projetos são construídos com base na noção de agregar trabalho para um projeto dentro de sua própria pasta de projeto. Assim, os projetos são essencialmente uma propriedade de uma pasta – você pode “ativar” e “desativar” recursos do projeto por pasta.
 
-## Iniciando um novo projeto
+## Iniciando um Novo Projeto
 
 Como os projetos são basicamente apenas pastas, iniciar um novo projeto é tão simples quanto criar uma nova pasta para ele.
 
@@ -24,7 +28,7 @@ Então, você pode começar a criar arquivos nesta pasta. Para um artigo normal,
 * Conclusão
 * Notas
 
-## Ativando o recurso Projetos
+## Ativando o Recurso Projetos
 
 Depois de criar o scaffold para o seu projeto, você desejará ativar o recurso de projeto para esta pasta. Para fazer isso, clique com o botão direito na pasta e selecione “Propriedades”. Sem popover de propriedades, ativo os projetos.
 
@@ -36,7 +40,7 @@ Depois de implementar projetos para esta massa, algumas coisas mudarão:
 2. A pasta receberá um ícone de “projetos” em vez do ícone de pasta padrão.
 3. O menu de contexto mostrará agora uma entrada adicional, permitindo “exportar” o projeto.
 
-## Configurando seu projeto
+## Configurando Seu Projeto
 
 A próxima etapa é configurar seu projeto. Para fazer isso, selecione “Configurações do projeto…” no popover de propriedades da pasta.
 
@@ -62,7 +66,7 @@ Por exemplo, se um perfil definir como formato de saída “GitHub Markdown”, 
 
 Para obter mais informações sobre os vários leitores, gravadores e suas extensões, consulte a página de documentação correspondente para perfis.
 
-### Opções de arquivo
+### Opções de Arquivo
 
 A segunda aba permite especificar os arquivos que serão incluídos no projeto. Basicamente, isso permite que você mantenha quantos arquivos desejar dentro da pasta do projeto, já que apenas os arquivos que você adicionar explicitamente aqui serão incluídos na exportação final do projeto.
 
@@ -78,23 +82,28 @@ Para ajustar a ordem dos arquivos, use os botões de seta para mover os arquivos
 Esta configuração também influencia a exibição do seu projeto no gerenciador de arquivos. Assim que você modificar a lista de arquivos incluídos, o gerenciador de arquivos exibirá esses arquivos também no topo da pasta do seu projeto. Todos os outros arquivos e pastas ainda obedecerão à ordem de classificação definida, mas os arquivos do projeto substituirão essa configuração e serão listados diretamente abaixo do nome da pasta, na ordem definida aqui.
 :::
 
-A captura de tela a seguir destaca o que isso significa: À esquerda você pode ver a caixa de diálogo de configurações do projeto e quais arquivos estão incluídos na exportação.
-
-À direita, você pode ver como isso é organizado no gerenciador de arquivos: Os arquivos de projeto incluídos estão na parte superior, na ordem correta, enquanto todos os outros arquivos são classificados usando a ordem normal abaixo.
+A captura de tela a seguir destaca o que isso significa: À esquerda você pode ver a caixa de diálogo de configurações do projeto e quais arquivos estão incluídos na exportação. À direita, você pode ver como isso é organizado no gerenciador de arquivos: Os arquivos de projeto incluídos estão na parte superior, na ordem correta, enquanto todos os outros arquivos são classificados usando a ordem normal abaixo.
 
 ![project_settings_file_ordering.png](../img/project_settings_file_ordering.png)
 
-## Outras opções
+## Outras Opções
 
 Abaixo da lista de arquivos incluídos na exportação do projeto, você encontrará três configurações adicionais que permitem fornecer arquivos personalizados adicionais que determinarão como seu projeto será exportado.
 
-* **Folha de estilo CSL**: Isso permite que você especifique uma folha de estilo CSL personalizada para modificação como o Zettlr formatará suas obrigações. Isso é útil se você tiver que enviar um artigo para um jornal que usa um estilo de citação diferente daquele que você costuma usar.
+* **CSL Stylesheet**: Isso permite que você especifique uma CSL Stylesheet personalizada para modificação como o Zettlr formatará suas obrigações. Isso é útil se você tiver que enviar um artigo para um jornal que usa um estilo de citação diferente daquele que você costuma usar.
 * **Modelo LaTeX**: Este arquivo substituirá qualquer convenção `template` de qualquer perfil de exportação que exporte para PDF por meio do mecanismo LaTeX.
 * **Modelo HTML**: semelhante à opção do modelo LaTeX, mas se aplica às exportações HTML.
 
-## Exportando um projeto
+## Exportando um Projeto
 
 A etapa final de cada projeto é a exportação. Para fazer isso, basta clicar com o botão direito na pasta do projeto e clicar na entrada “Exportar projeto”. Isso direcionará o Zettlr para iniciar uma exportação completa do projeto.
+
+> [!caution]
+> Ao exportar um projeto que contém notas de rodapé, você deve considerar habilitar a opção de escopo de arquivo do Pandoc. Leia mais no guia sobre [notas de rodapé](../syntax/footnotes.md#footnotes-and-projects).
+
+::: tip
+Você pode observar o status atual da exportação do seu projeto no indicador de íris no canto superior direito da barra de ferramentas. Ele mostrará todas as conversões que aconteceram ao mesmo tempo, quanto tempo levaram e, clicando nele, você poderá abrir o arquivo correspondente diretamente.
+:::
 
 Durante cada exportação de projeto, o Zettlr seguirá o mesmo processo de exportação de arquivo único, mas com algumas diferenças importantes:
 

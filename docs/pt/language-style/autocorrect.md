@@ -1,4 +1,4 @@
-# Autocorreção e mágicas
+# Autocorreção e Magic Quotes
 
 A correção automática é uma ferramenta que permite corrigir erros comuns e expandir o texto conforme você digita. Pode ser usado, por exemplo, para inserir caracteres tipograficamente corretos ou expandir abreviações.
 
@@ -32,7 +32,7 @@ Por último, por padrão, a Autocorreção também substituirá partes de palavr
 A AutoCorreção funciona apenas em texto Markdown. Não se aplica em código ou comentários.
 :::
 
-## Citações Mágicas
+## Magic Quotes
 
 Magic Quotes é uma extensão que ajuda você a escrever aspas tipograficamente corretas, em vez do padrão (`"` e `'`). Zettlr inclui aspas tipograficamente corretas para muitos idiomas.
 
@@ -48,7 +48,7 @@ Para entender as aspas, é útil definir três termos:
 
 Nas opções → “Autocorreção” você pode selecionar quais aspas primárias e secundárias que deseja usar separadamente.
 
-### Trocando interferências como escritor bilíngue
+### Trocando interferências como Escritor Bilíngue
 
 Muitos autores escrevem em pelo menos duas línguas diferentes. Para esses usuários, é complicado usar as preferências para trocar as aspas sempre que o idioma muda. Assim, o Zettlr oferece um controle para alternar rapidamente.
 
@@ -58,6 +58,6 @@ Para usá-lo, você precisa ativar a barra de status. A barra de status inclui u
 A barra de status tem como objetivo alternar entre aspas rapidamente. Isso significa que você não pode alterar as aspas primárias e secundárias de forma independente.
 :::
 
-### Transformando instruções mágicas em instruções regulares
+### Transformando Citações Mágicas em Citações Regulares
 
 Às vezes, é necessário usar aspas regulares (não tipográficas). Para transformar um aspa inteligente em aspa normal, coloque o cursor próximo à marca e pressione <kbd>Backspace</kbd>. Em vez de excluir as aspas, o Zettlra irá convertê-las em seu pingente não tipográfico. Somente quando você pressionar <kbd>Backspace</kbd> uma segunda vez ou o Zettlr excluirá as aspas.
